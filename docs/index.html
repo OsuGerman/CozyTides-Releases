@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cozy Tides · A little fishing game for two</title>
+<meta name="description" content="Catch the last light on the pier, sail to six islands and share a boat with a friend. A free fishing game for Windows, in German.">
+<meta name="theme-color" content="#123c43">
+<meta property="og:title" content="Cozy Tides"><meta property="og:type" content="website">
+<meta property="og:description" content="Meet me at the pier. A quiet fishing adventure for one or two, on Windows.">
+<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/images/cover.jpg">
+<link rel="icon" type="image/svg+xml" href="images/float.svg"><link rel="stylesheet" href="tides.css">
+<link rel="preload" href="images/cover.jpg" as="image"><link rel="preload" href="fonts/Display.ttf" as="font" type="font/ttf" crossorigin>
+<script src="tides.js" defer></script></head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" class="icons" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4q0-2 2-1l12 8q1 1 0 2L9 21q-2 1-2-1z"/></symbol>
+<symbol id="arrow" viewBox="0 0 32 22"><path d="M1 11h29m-10-9c2 4 5 7 10 9-5 2-8 5-10 9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/></symbol>
+</defs></svg>
+<a class="skip" href="#islands">Skip to the islands</a>
+<header><nav aria-label="Main"><a class="brand" href="#top"><img alt="" src="images/float.svg"> Cozy Tides</a><div class="navlinks"><a href="#islands">Islands</a><a href="#crew">Co-op</a><a href="#start">How to play</a></div>
+<a class="navdown" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip">Download <svg><use href="#down"/></svg></a></nav></header>
+<main><section class="hero" aria-label="Cozy Tides">
+<img class="hero-art" alt="Sunset on the pier in Clover Bay, with a fishing rod and a puffin for company" fetchpriority="high" src="images/cover.jpg">
+<div class="intro">
+<h1><img alt="Cozy Tides" src="images/logo.png" width="640" height="368"></h1>
+<p>Find a quiet spot, cast a line<br>and save a seat for a friend.</p>
+<div class="controls"><a class="button" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#down"/></svg> Get it for Windows</a>
+<a class="movie" id="watch" href="seeglas.mp4"><i><svg><use href="#play"/></svg></i>Watch the film</a></div>
+<small>Free download <b>·</b> 1–2 players <b>·</b> Game in German</small></div>
+<a class="scroll" aria-label="Explore the islands" href="#islands"><span></span></a>
+<svg class="wave" viewBox="0 0 1440 74" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5C206 81 410 14 634 37S924 78 1140 30Q1335-8 1440 13V74H0Z"/></svg>
+</section>
+<section class="coast" id="islands"><div class="sheet">
+<div class="journal"><p class="kicker">The island logbook</p><h2>Six islands.<br>Where to first?</h2>
+<p>Start in Clover Bay with a wooden rod and a pocketful of bait. A few good catches and a helping hand around town will take you farther out to sea.</p>
+<div class="turns"><button id="prev" aria-label="Previous island"><svg><use href="#arrow"/></svg></button><span id="counter">01 / 06</span><button id="next" aria-label="Next island"><svg><use href="#arrow"/></svg></button></div>
+</div>
+<figure class="postcard"><img id="scene" src="images/island-0.webp" loading="lazy" alt="Clover Bay" width="1280" height="720"><img id="map" src="images/map-0.webp" alt="" loading="lazy">
+<figcaption aria-live="polite"><h3 id="port">Clover Bay</h3><span id="note">Meet Minze by the lanterns and look for the lighthouse across the water.</span></figcaption></figure>
+</div>
+<div class="catch"><div><p class="kicker" id="local">Fish of Clover Bay</p><p id="fishnote">Pick a fish to learn its name in the game.</p></div><div class="fish" aria-label="Local species"></div></div>
+</section>
+<section class="crew" id="crew">
+<div class="pair"><img src="images/boat.webp" width="1280" height="720" loading="lazy" alt="Two friends fishing from the same boat"><img src="images/house.webp" width="1280" height="720" loading="lazy" alt="The fisher’s cottage on the water"></div>
+<div class="together"><p class="kicker">Room for two</p><h2>One more cast<br>before we go?</h2>
+<p>Take turns at the helm, share a fishing spot or see who can land the biggest catch. If the rain rolls in, head home and show your friend the fish in your aquarium.</p>
+<a class="pencil" href="#two">How to join a friend <svg><use href="#arrow"/></svg></a></div></section>
+<section class="start" id="start"><div class="end"><p class="kicker">Your first evening</p><h2>Meet me at the pier.</h2><p>For Windows 64-bit. In-game text is in German.</p>
+<a class="button" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#down"/></svg> Download the game</a><a class="version" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Latest release notes ↗</a></div>
+<div class="help">
+<details open><summary>Getting started</summary><p>Extract the entire ZIP into its own folder, then run <strong>CozyTides.exe</strong>. Choose a save slot. The launcher checks for signed updates when you open it. Your progress lives in <code>CozyTides/Saved/SaveGames</code>.</p></details>
+<details><summary>Catching your first fish</summary><p>Press <kbd>Space</kbd> at the pier to cast. When the float dips, press again to hook the fish. Hold to reel in and ease off as the line gets tight. Open your logbook with <kbd>Esc</kbd> and your backpack with <kbd>Tab</kbd>.</p></details>
+<details id="two"><summary>Fishing together on two PCs</summary><p>Start the same version on both computers. Press <kbd>F</kbd>. The host chooses <strong>Steg öffnen</strong>. The other player selects <strong>Mit IP beitreten</strong> and enters the host’s IPv4 address. You’ll need a shared network or a host reachable over UDP port 7777.</p></details>
+<details><summary>Making it your own</summary><p>Choose <strong>Einstellungen</strong> to change the controls, turn down the piano or adjust display settings. Press <kbd>F7</kbd> to cycle graphics presets. Ultra is available on compatible DirectX 12 hardware.</p></details>
+</div></section>
+</main><footer><a class="brand" href="#top"><img alt="" src="images/float.svg"> Cozy Tides</a>
+<span>Captured in Unreal Engine 5</span>
+<a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></footer>
+<dialog id="film" aria-label="In-game footage"><span class="caption">Seeglas · In-game footage from 0.11</span><button type="button" aria-label="Close film">×</button><video aria-label="Fishing and sailing around the six islands, with sounds of the sea and no speech" controls playsinline preload="none" poster="images/cover.jpg" src="seeglas.mp4"></video></dialog>
+</body></html>
