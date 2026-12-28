@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 154" stroke-linecap="round" stroke-linejoin="round">
+<!-- Each headland is a 200-unit plate. Its outer two washes give the depth of the shoal. -->
+<defs>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#fbc680"/><stop offset="1" stop-color="#a97357"/></linearGradient>
+ <linearGradient id="snow" x2="0" y2="1"><stop stop-color="#fdfff6"/><stop offset="1" stop-color="#a2cde1"/></linearGradient>
+ <linearGradient id="sun" x2=".7" y2=".6"><stop stop-color="#ffd075"/><stop offset="1" stop-color="#d86836"/></linearGradient>
+ <path id="foam" d="M20 97q-9-17 19-25T89 61q30-8 39 5 38-1 48 20 21 9 2 24-15 17-44 15-6 10-53 6-57-1-51-13-25-3-10-21Z"/>
+ <g id="shoal">
+  <use href="#foam" fill="#6ec1b8" stroke="#fffeda" stroke-width="2.5"/>
+  <use href="#foam" fill="none" stroke="#278e92" stroke-opacity=".44" stroke-dasharray="14 5 20 5 8 9" stroke-width="1.5" transform="translate(-8 -10) scale(1.08 1.12)"/>
+  <path d="M21 103h24m-15 6h33m44 14h21m27-14h26m-68 9h52m-86 7h17" fill="none" stroke="#e0fff3" stroke-width="3"/>
+  <path d="M34 93q-3-9 12-10 5-24 34-21 17-4 38-1 24-1 25 14 29 1 24 19 2 13-27 12-9 12-41 8-53-1-50-11-18 2-15-10Z" fill="url(#stone)" stroke="#835643" stroke-width="2"/>
+  <path d="M34 92q-1-9 13-11 5-24 34-21 17-5 38-1 24-1 25 14 25 1 22 17-7 11-27 8-10 9-45 8-36-3-42-10Z" fill="currentColor"/>
+  <path d="M40 95l13-1 6 6 24 4m34-1 26-6m7-3 9-1" stroke="#ffedac" stroke-width="3" fill="none"/>
+ </g>
+ <g id="pine" stroke="#15594f" stroke-width="2"><path fill="#814930" d="M-2-2v-16h4V0Z"/>
+ <path fill="#197564" d="M0-57-10-29h5l-11 16 7-1-11 7q18 5 40-2l-10-11h5L6-29l4-1Z"/>
+ <path d="M0-55-1-12l-15 4 10-11h-7l10-13-4 2Z" fill="#64ac76" stroke="none"/></g>
+ <g id="tree"><path stroke="#694134" stroke-width="5" d="M2-3-1-26"/>
+ <path fill="currentColor" stroke="#985342" stroke-width="1.8" d="M-17-25q-8-10 3-14 3-13 18-9 10-6 16 10 11 8 1 15-2 8-15 5-14 9-23-7"/>
+ <path fill="#ffffbf" opacity=".52" d="M-16-30q-5-7 6-8 0-10 13-7-8 4-6 8Z"/></g>
+ <g id="palm"><path fill="none" stroke="#884f33" stroke-width="6" d="M7 0Q-7-32 0-54"/>
+ <path d="M0-54q-25-17-35 9l8-5-1 3 19-6q-18 5-14 24 4-9 12-12l1-6 2 4 8-9 7 11 1-3 5 10 5 2q-1-17-12-22 12-1 26 10-3-21-26-12 9-10 17-11-16-6-23 13Z" fill="#369566" stroke="#186859" stroke-width="2"/></g>
+ <g id="home" stroke="#743e32" stroke-width="2.6"><path d="M-21-29 1-45l22 18v27h-44Z" fill="#ffe5ab"/>
+ <path d="M3-40v38h20v-27" fill="#db9956" stroke="none"/>
+ <path d="M-30-28Q-7-41 0-51q11 13 29 23l-5 5L0-39l-25 16Z" fill="#cb4e32"/>
+ <path fill="#4a715f" d="M-5-21h11V0H-5Z"/><circle cx="0" cy="-30" r="3.1" fill="#ffb747"/>
+ <path d="M-15-18v6m30-6v6" stroke-width="5"/></g>
+ <g id="fungus"><path fill="#ffe5ba" stroke="#3b385f" stroke-width="2" d="M-8 0q6-23 4-35h9Q4-8 11 0Z"/>
+ <path fill="#9469b1" stroke="#3b385f" stroke-width="2.5" d="M-30-34q11-31 31-31 18 2 29 29-19 10-60 2"/>
+ <path d="M-26-35q26 3 52-2" stroke="#94fff5" stroke-width="4"/><g fill="#fff49c"><circle cx="-11" cy="-47" r="4"/><circle cx="8" cy="-54" r="3"/><circle cx="16" cy="-45" r="2"/></g></g>
+</defs>
+<g color="#94bd65">
+ <use href="#shoal"/>
+ <use href="#pine" transform="translate(134 77) scale(.96)"/><use href="#pine" transform="translate(152 88) scale(.64)"/>
+ <use href="#pine" transform="translate(57 82) scale(.72)"/>
+ <g stroke="#643930" stroke-width="2.6"><path fill="#ffedc5" d="M94 88 102 28h16l10 60Z"/>
+ <path fill="#d6513e" stroke="none" d="m101 38 18-1 2 13-22 1ZM97 63l26-1 3 11-31 3Z"/>
+ <path d="M103 88V77q6-10 12 0v11M94 30h32v5H94zm6 0V15l10-7 11 7v15Z" fill="#26465c"/>
+ <path d="M95 16l15-11 16 11Z" fill="#e54937"/><path stroke="#ffda6f" stroke-width="8" d="M105 23h10"/></g>
+ <use href="#home" transform="translate(77 91) scale(.81)"/>
+</g>
+<g transform="translate(200)" color="#f0c581">
+ <use href="#shoal"/><use href="#tree" color="#f68d9c" transform="translate(44 84) scale(.82)"/>
+ <use href="#tree" color="#ffa0ac" transform="translate(69 74) scale(1.23)"/><use href="#tree" color="#f68d9c" transform="translate(147 83) scale(1.22)"/>
+ <path fill="#fa9760" stroke="#832d2d" stroke-width="2.6" d="M92 75V28h8v45m21 2V28h8v47M84 38h52v6H84Zm-3-16q32 5 58-1l-6 9H88Z"/>
+ <path d="M79 20q32 6 62-1" fill="none" stroke="#363244" stroke-width="6"/>
+ <path fill="#d14731" stroke="#802f31" stroke-width="2" d="M51 92q44-55 94 0l-4 7Q94 66 54 99Z"/>
+ <path d="M54 82q43-53 88 0m-74-11v11m29-23v14m29-4v12" fill="none" stroke="#ab352c" stroke-width="4"/>
+</g>
+<g transform="translate(400)" color="#ffda7e">
+ <use href="#shoal"/><path fill="#53b7af" d="M75 100q42-42 61-1-30 20-61 1"/>
+ <path fill="#cd9064" stroke="#774533" stroke-width="2.5" d="m66 87 4-33 10-18 24-12 24 5 16 19 5 22-4 17-17-2-4-26-8-8-12-3-12 9-7 26Z"/>
+ <path fill="#ffe0a2" d="m71 55 10-18 23-11 23 5 15 18-20-10-20-1-11 6-9 11Z"/>
+ <use href="#palm" transform="translate(54 91) rotate(-12)"/><use href="#palm" transform="translate(146 92) scale(.84) rotate(19)"/>
+ <path d="M74 91l2-15m-2 9-8-8m9 6 8-11m50 21 3-14m-1 9 9-7" stroke="#eb5f4a" stroke-width="4" fill="none"/>
+</g>
+<g transform="translate(600)" color="#fffced">
+ <use href="#shoal"/><path stroke="#345573" stroke-width="2.6" fill="#618aa6" d="M45 77 76 29l13 15L112 4l46 76Z"/>
+ <path fill="#c6e4ec" d="M48 75 75 31l-4 43 41-66-8 69Z"/>
+ <path fill="#fffcef" d="M62 54 76 31l12 16L112 7l28 47-19-13-5 8-10-19-21 33 1-13-12-5Z"/>
+ <use href="#pine" transform="translate(57 94) scale(.69)"/><use href="#pine" transform="translate(139 89) scale(.63)"/>
+ <use href="#home" transform="translate(100 94) scale(.79)"/><path fill="none" stroke="#fff9ef" stroke-width="5" d="m80 71 20-14 21 14"/>
+</g>
+<g transform="translate(800)" color="#e4af3e">
+ <use href="#shoal"/><use href="#tree" color="#e57c2c" transform="translate(60 78) scale(1.08)"/><use href="#tree" color="#ffbe47" transform="translate(46 92) scale(.68)"/>
+ <use href="#home" transform="translate(91 91) scale(.92)"/>
+ <path d="m123 49 6 16h10l6-17" stroke="#8e452a" stroke-width="2" fill="none"/>
+ <path d="M119 45C80-6 183-11 150 44l-10 12h-12Z" stroke="#8e452a" stroke-width="2" fill="url(#sun)"/>
+ <path d="M130 54Q103 15 134 6q-15 12 0 48m4 0Q151 15 135 6q33 15 5 48" fill="#ffedac"/>
+ <path d="M127 63h14l-2 8h-10Z" fill="#874232"/><use href="#tree" color="#ec8540" transform="translate(151 96) scale(.6)"/>
+</g>
+<g transform="translate(1000)" color="#73659b">
+ <use href="#shoal"/><use href="#pine" transform="translate(77 80) scale(.95)"/><use href="#pine" transform="translate(130 83) scale(.74)"/>
+ <path stroke="#5d4c77" fill="#ffde88" stroke-width="2.5" d="M108 5q-26 33 16 33c-33 30-58-22-16-33Z"/>
+ <use href="#fungus" transform="translate(53 94) scale(.77)"/><use href="#fungus" transform="translate(145 91) scale(1.08)"/>
+ <use href="#fungus" transform="translate(107 104) scale(.52)"/>
+ <path d="M75 24h7m-3-4v8m55-11v6m-3-3h6m-45 50v7m-3-3h6" stroke="#fffdd5" stroke-width="3"/>
+</g>
+</svg>

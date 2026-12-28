@@ -47,20 +47,22 @@ const islands=[
  ['Honeymead','Honigau','Walk past the clock tower to the orchards. Even on a grey day, the trees hold on to their gold.','Honey loach|Honigschmerle','Apple carp|Apfelkarpfen','Amber pike|Bernsteinhecht','Dragon sturgeon|Drachenstör'],
  ['Moonwood','Mondhain','The path runs between giant mushrooms. Follow the glow down to the crescent at the water’s edge.','Mushroom goby|Pilzgrundel','Mothfish|Nachtfalterfisch','Crescent eel|Mondsichel-Aal','Forest leviathan|Waldleviathan']
 ];
+const connection=navigator.connection;
+const conserve=connection?.saveData||/^(slow-2g|2g|3g)$/.test(connection?.effectiveType)||connection?.downlink<1.6;
 const audioMix=createHarbor();
 if(byId('islands')){
     setUpBay();
     setUpFishing();
     setUpGuide();
+    evening();
 }
 setUpGallery();
 
 // On a slow connection native lazy loading can fetch several screens at
 // once. Give the first view and explicit choices priority over distant
 // thumbnails. Without JS or an observer each original src still works.
-const connection=navigator.connection;
-if(('IntersectionObserver' in window) && (connection?.saveData ||
-    /^(slow-2g|2g|3g)$/.test(connection?.effectiveType) || connection?.downlink<1.6)){
+
+if(('IntersectionObserver' in window) && conserve){
     const ashore=new IntersectionObserver(entries=>{
         for(const entry of entries){
             const photo=entry.target;
@@ -121,7 +123,8 @@ function setUpBay(){
         for(const t of dial) t.setAttribute('aria-pressed',String(t===button));
         const old=all('img',landscape);
         const loaded=!landscape.classList.contains('waiting');
-        landscape.insertBefore(next,one('.beacon',landscape));
+        landscape.insertBefore(next,byId('harbor'));
+        scene.dispatchEvent(new Event('weather'));
         landscape.classList.remove('waiting');
         const transition=loaded && motion(next,[{opacity:0},{opacity:1}],{duration:570,easing:'ease-in-out'});
         if(transition) await transition.finished.catch(()=>{});
@@ -185,8 +188,10 @@ function setUpFishing(){
         clearTimeout(biteTimer);
         island=(where+ports.length)%ports.length;
         const [name,local,tip,...species]=islands[island];
+        byId('fishing').dataset.place=island;
         const src='images/island-'+island+'.webp';
         ports.forEach((b,i)=>b.setAttribute('aria-pressed',String(island===i)));
+        delete byId('scene').dataset.onshore;
         if(byId('scene').getAttribute('src')!==src){
             byId('scene').src=src;
             motion(one('.print'),[{transform:'translateY(7px) rotate(0deg)'},{transform:'translateY(-3px) rotate(-3deg)'},{}],{duration:460,easing:'ease-out'});
@@ -208,6 +213,17 @@ function setUpFishing(){
             b.onclick=()=>inspect(j);
             fish.append(b);
         });
+        const box=one('.route');
+        const boat=one('.sailing');
+        const heading=ports[island];
+        function dock(){
+            const w=heading.offsetWidth;
+            const x=heading.offsetLeft+w*(island%3===2 ? .08 : .92)-boat.offsetWidth*.5;
+            const y=heading.offsetTop+one('i',heading).offsetHeight*.53;
+            boat.style.transform='translate('+x+'px,'+y+'px)';
+        }
+        dock();
+        box.dock=dock;
         setState('idle','Cast a line','Try fishing right here in your browser.');
         updateScore();
     }
@@ -218,6 +234,13 @@ function setUpFishing(){
         const state=byId('fishing').dataset.game;
         if(state==='wait')return;
         if(state==='idle'){
+            const options=[0,1,2,3];
+            const fresh=options.filter(i=>!caught.has(island*4+i));
+            const pool=fresh.length?fresh:options;
+            const idx=pool[Math.floor(Math.random()*pool.length)];
+            const swimmer=byId('swimmer');
+            swimmer.dataset.index=idx;
+            swimmer.src='images/fish-'+(island*4+idx)+'.webp';
             audioMix.effect('cast');
             setState('wait','Waiting…','Keep an eye on the float.');
             biteTimer=setTimeout(()=>{
@@ -228,8 +251,7 @@ function setUpFishing(){
         }
         audioMix.effect('land');
         const allLocal=[0,1,2,3],missing=allLocal.filter(i=>!caught.has(island*4+i));
-        const pool=missing.length?missing:allLocal;
-        const idx=pool[Math.floor(Math.random()*pool.length)];
+        const idx=Number(byId('swimmer').dataset.index);
         caught.add(island*4+idx);
         try{localStorage.setItem(ledger,JSON.stringify([...caught]))}catch{}
         updateScore();
@@ -246,6 +268,9 @@ function setUpFishing(){
         setState('idle','Cast again',phrase);
     };
     visit(0);
+    const route=one('.route');
+    if('ResizeObserver' in window)new ResizeObserver(()=>route.dock()).observe(route);
+    else addEventListener('resize',()=>route.dock());
 
     // Show two facing pages on wide screens, or one thumb-friendly page on a phone.
     const book=byId('pocketbook');
@@ -320,7 +345,9 @@ function setUpGallery(){
     const film=byId('film'),album=byId('album'),video=film?.querySelector('video');
     let slide=0;
     const photos=islands.map(([name],i)=>['island-'+i,name]);
-    photos.push(['boat','Two friends aboard a red boat'],['house','The fisher’s cottage']);
+    photos.push(['friends','Fishing together in Clover Bay'],['house','The fisher’s cottage'],
+        ['minze','Minze washing up on the pier'],['honig','A quiet bench in Honeymead'],
+        ['frost','The northern lights over Frost Fjord'],['hearth','A fire at the cottage']);
     if(!film){
         photos.length=0;
         all('[data-photo]').forEach(button=>photos.push([button.dataset.photo,one('img',button).alt]));
@@ -329,7 +356,7 @@ function setUpGallery(){
         slide=(i+photos.length)%photos.length;
         const [file,name]=photos[slide];
         const photo=byId('photo'),caption=byId('caption');
-        const index=String(slide+1).padStart(2,'0')+' / 0'+photos.length;
+        const index=String(slide+1).padStart(2,'0')+' / '+String(photos.length).padStart(2,'0');
         photo.setAttribute('aria-busy','true');
         photo.onload=()=>{
             photo.setAttribute('aria-busy','false');
@@ -351,18 +378,42 @@ function setUpGallery(){
     if(film){
         const message=byId('movie-error');
         video.onerror=()=>{video.hidden=true;message.hidden=false};
-        byId('watch').onclick=event=>{
+        let take=0;
+        const description=byId('film-description');
+        const trailer=description.textContent;
+        const direct=one('a',message);
+        const title=one('.toolbar span',film);
+        all('[data-film],[data-tour]').forEach(link=>link.addEventListener('click',event=>{
+            if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
             event.preventDefault();
+            const tour=link.hasAttribute('data-tour');
+            const label=tour?'Heimathafen · Island tour':'The long way home · Gameplay trailer';
+            title.textContent=label;
+            description.textContent=tour?'A view from the pier on each of the six islands. Natural sounds, no speech.':trailer;
+            video.setAttribute('aria-label',label);
+            const clip=new URL(link.href);
+            direct.href=clip.href;
+            clip.hash='';
+            // Keep the original link and error fallback in full HD.
+            if(!tour && (conserve || innerWidth<830)){
+                clip.pathname=clip.pathname.replace(/the-long-way-home\.mp4$/, 'the-long-way-home-720.mp4');
+            }
+            message.hidden=true;
+            video.hidden=false;
             film.showModal();
             audioMix.film(true);
-            if(video.error){
-                message.hidden=true;
-                video.hidden=false;
-                video.load();
-            }
-            video.play().catch(()=>{});
+            one('.hero').dispatchEvent(new Event('weather'));
+            const id=++take;
+            if(video.src!==clip.href || video.error)video.src=clip.href;
+            video.currentTime=Number(link.dataset.film)||0;
+            video.play().catch(()=>{if(id===take && video.error)video.onerror()});
+        }));
+        film.onclose=()=>{
+            take++;
+            video.pause();
+            audioMix.film(false);
+            one('.hero').dispatchEvent(new Event('weather'));
         };
-        film.onclose=()=>{video.pause();audioMix.film(false)};
     }
     for(const popup of [film,album].filter(Boolean)){
         one('.toolbar button',popup).onclick=()=>popup.close();
@@ -544,4 +595,83 @@ if(byId('letters')){
         motion(one('.line1'),[{opacity:0,transform:'translateY(7px)'},{opacity:1}],{duration:380,easing:'ease-out'});
         if(opened.size===3)byId('reading').classList.add('complete');
     }));
+}
+
+// A walk from the late afternoon pier to the last light in the cottage.
+// The clock belongs to this page. No web analytics, account or game-save access.
+function evening(){
+    const scene=one('.hero'), water=byId('harbor'), still=byId('still');
+    const dial=byId('sunmark'), clock=byId('clock');
+    let onPier=true,hold=reduced.matches,failed=false,ready=document.readyState==='complete';
+    const wide=matchMedia('(min-width:830px)');
+    water.muted=true;
+    const sync=()=>{
+        const animate=!hold;
+        document.body.classList.toggle('at-rest',!animate);
+        still.title=hold?'Play motion':'Pause motion';
+        still.setAttribute('aria-label',still.title);
+        const path=one('path',still);
+        path.setAttribute('d',hold?'M7 5L19 12L7 19Z':'M8 5v14m8-14v14');
+        path.setAttribute('stroke-width',hold?'2':'4');
+        const sunny=scene.dataset.time==='sunset';
+        still.hidden=reduced.matches&&(!sunny||conserve||failed);
+        if(!sunny)water.classList.remove('flow');
+        if(!animate||!sunny||conserve||!ready||!onPier||document.hidden||byId('film').open||failed){
+            water.pause();return;
+        }
+        if(!water.hasAttribute('src') || (wide.matches && water.getAttribute('src')==='bay-small.mp4')){
+            water.src=wide.matches?'bay.mp4':'bay-small.mp4';
+        }
+        water.play().catch(err=>{if(err.name!=='AbortError')water.classList.remove('flow')});
+    };
+    wide.addEventListener('change',sync);
+    water.addEventListener('playing',()=>{if(!water.paused&&scene.dataset.time==='sunset')water.classList.add('flow')});
+    water.addEventListener('error',()=>{failed=true;water.classList.remove('flow')});
+    if ('IntersectionObserver' in window)new IntersectionObserver(items=>{
+        onPier=items[0].isIntersecting;sync();
+    }).observe(scene);
+    addEventListener('load',()=>{ready=true;sync()},{once:true});
+    document.addEventListener('visibilitychange',sync);
+    addEventListener('pageshow',sync);
+    still.onclick=()=>{hold=!hold;sync()};
+    reduced.addEventListener('change',()=>{hold=reduced.matches;sync()});
+    scene.addEventListener('weather',sync);
+    sync();
+
+    let frame,ambience;
+    function travel(){
+        frame=0;
+        const u=Math.min(1,Math.max(0,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));
+        const minutes=330+5*Math.round(u*54);
+        const mix=u<.16?scene.dataset.time:u>.66?'night':'sunset';
+        if(mix!==ambience){ambience=mix;audioMix.mix(mix)}
+        clock.textContent=Math.floor(minutes/60)+':'+String(minutes%60).padStart(2,'0')+' pm';
+        const moon=byId('moonmark');
+        const late=u>.66;
+        const rad=late ? .22+(u-.66)*3.2 : 1.55+u*2.1;
+        const x=32-27*Math.cos(rad),y=25-22*Math.sin(rad);
+        dial.setAttribute('cx',String(x));
+        dial.setAttribute('cy',String(y));
+        dial.setAttribute('opacity',late?'0':'1');
+        moon.setAttribute('transform','translate('+x+' '+y+')');
+        moon.setAttribute('opacity',late?'1':'0');
+        document.documentElement.style.setProperty('--passage',String(u));
+    }
+    const queue=()=>{if(!frame)frame=requestAnimationFrame(travel)};
+    addEventListener('scroll',queue,{passive:true});
+    addEventListener('resize',queue);
+    scene.addEventListener('weather',queue);
+    document.addEventListener('toggle',queue,true);
+    travel();
+
+    // The download link stays available even if release metadata is rate limited.
+    const pkg=byId('package');
+    fetch('https://api.github.com/repos/OsuGerman/CozyTides-Releases/releases/latest',{credentials:'omit',referrerPolicy:'no-referrer'})
+        .then(reply=>{if(!reply.ok)throw Error();return reply.json()})
+        .then(release=>{
+            const zip=release.assets.find(asset=>asset.name==='CozyTides-Windows.zip');
+            if(zip && /^v[0-9.]+$/.test(release.tag_name)&&Number.isSafeInteger(zip.size)){
+                pkg.textContent=release.tag_name+' · '+Math.round(zip.size/1e6)+' MB · Windows 64-bit · German';
+            }
+        }).catch(()=>{});
 }

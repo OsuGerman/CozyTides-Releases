@@ -1,22 +1,54 @@
-[![Minze and an angler watch the lighthouse across Clover Bay](docs/images/sunset-share.jpg)](https://osugerman.github.io/CozyTides-Releases/)
+<p align="center">
+  <a href="https://osugerman.github.io/CozyTides-Releases/"><img src="docs/images/at-dusk.jpg" width="100%" alt="Cozy Tides — a quiet fishing game for one or two, set across six islands"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><img src="docs/images/link-download.svg" width="32%" alt="Download Cozy Tides for Windows"></a>
+  <a href="https://osugerman.github.io/CozyTides-Releases/the-long-way-home.mp4"><img src="docs/images/link-film.svg" width="32%" alt="Watch the gameplay trailer"></a>
+  <a href="https://osugerman.github.io/CozyTides-Releases/"><img src="docs/images/link-charted.svg" width="32%" alt="Explore the islands and try fishing in your browser"></a>
+</p>
+<p align="center">
+  <strong>Windows 64-bit &nbsp; · &nbsp; Solo or co-op on two PCs &nbsp; · &nbsp; Game in German</strong>
+</p>
+<p align="center">
+  <a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/OsuGerman/CozyTides-Releases?style=flat&amp;label=release&amp;labelColor=113b42&amp;color=ffc66c"></a>
+  <a href="https://github.com/OsuGerman/CozyTides-Releases/releases"><img alt="Windows ZIP downloads" src="https://img.shields.io/github/downloads/OsuGerman/CozyTides-Releases/CozyTides-Windows.zip?style=flat&amp;label=windows%20downloads&amp;labelColor=113b42&amp;color=8dd7bb"></a>
+</p>
 
 # Cozy Tides
 
-Find a quiet spot, cast a line and save a seat for a friend. Visit six islands, follow the tide and bring a little of the sea home to your aquarium.
+Minze’s ears twitch just before the float goes under. One quick tug and you’re reeling in your first fish. Stay on the pier as long as you like, or follow the path up to the lighthouse. Lene has a story to tell.
 
-**Windows 64-bit · 1–2 players on separate PCs · Game in German**
+[**Try a cast in your browser**](https://osugerman.github.io/CozyTides-Releases/#fishing) &nbsp; · &nbsp; [Auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) &nbsp; · &nbsp; [Play together](https://osugerman.github.io/CozyTides-Releases/#two)
 
-[Explore the islands](https://osugerman.github.io/CozyTides-Releases/) · [Download for Windows](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/latest)
+<p align="center">
+<a href="https://osugerman.github.io/CozyTides-Releases/#islands"><img src="docs/images/ports.svg" width="94%" alt="From left to right — Clover Bay, Blossom Harbor, Coral Reef, Frost Fjord, Honeymead and Moonwood"></a>
+</p>
 
-### [A Light for Kleebucht · 0.13.0](https://osugerman.github.io/CozyTides-Releases/light.html)
+## One more cast before dark?
 
-Lene’s father once sailed home through the fog with no lighthouse to guide him. Step ashore to find three letters and help Lene bring the light back.
+Visit six islands and fill a field guide with 24 species. Stop at a village shop for fresh bait, watch the weather turn or take a friend out in the rowboat. Bring a favorite catch home to the aquarium.
 
-### Your first cast
+<a href="docs/images/friends.webp"><img src="docs/images/friends.webp" width="49%" alt="Two friends fishing from the same boat"></a>
+<a href="docs/images/hearth.webp"><img src="docs/images/hearth.webp" width="49%" alt="Warming up at the cottage hearth"></a>
+<a href="docs/images/minze.webp"><img src="docs/images/minze.webp" width="49%" alt="Minze taking a break by the water"></a>
+<a href="docs/images/frost.webp"><img src="docs/images/frost.webp" width="49%" alt="The northern lights above Frost Fjord"></a>
 
-Extract the entire ZIP into a writable folder and run **CozyTides.exe**. The launcher checks for signed updates. You can play offline or [invite a friend](https://osugerman.github.io/CozyTides-Releases/#two).
+## Harbor post  ·  [A Light for Kleebucht](https://osugerman.github.io/CozyTides-Releases/light.html)
 
-Choose **Ab ans Wasser** to begin or **Weiterspielen** to continue. At the pier, press **Space** to cast and press again when the float dips. Hold to reel in and ease off when the line gets tight. The [English field guide](https://osugerman.github.io/CozyTides-Releases/#start) explains the basics. For the full illustrated German guide, open **Hafenhandbuch.html** in the game folder.
+*“Dad, I can see your sail from the window.”*
+
+Three letters lead from the village to the tower. Head ashore in Clover Bay and help Lene light the beacon. [Read the letters](https://osugerman.github.io/CozyTides-Releases/light.html#letters) or [see what changed in 0.13.0](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.13.0).
+
+## Your first evening
+
+1. [Download the Windows ZIP](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip). Extract the entire folder somewhere writable, then open **CozyTides.exe**. The launcher checks for signed updates. You can play offline.
+2. Choose **Ab ans Wasser** to begin or **Weiterspielen** to continue. Press **Space** to cast. Press it again when the float dips. Hold and release to keep the marker in the green zone.
+3. Press **W** to step ashore. Try **E** near a neighbor, **B** for the catch book or **Z** by Minze to give her a treat.
+
+For co-op, both players need the same version on separate PCs. The host opens the pier with **F → Steg öffnen**. The guest uses **Mit IP beitreten** and the host’s IPv4 address. Share it privately. [Connection and boat guide](https://osugerman.github.io/CozyTides-Releases/#two)
+
+[Field guide](https://osugerman.github.io/CozyTides-Releases/#start) &nbsp; · &nbsp; [All releases](https://github.com/OsuGerman/CozyTides-Releases/releases) &nbsp; · &nbsp; [Report a bug](https://github.com/OsuGerman/CozyTides-Releases/issues/new) &nbsp; · &nbsp; [Press kit](https://osugerman.github.io/CozyTides-Releases/press.html)
 
 <details>
 <summary>Auf Deutsch · Installation, Steuerung und Spielstände</summary>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" preserveAspectRatio="none">
+<defs>
+<linearGradient id="depth" x2="0" y2="1"><stop stop-color="#4cc7c0"/><stop offset=".44" stop-color="#15878d"/><stop offset="1" stop-color="#082f4a"/></linearGradient>
+<linearGradient id="light" x2=".18" y2="1"><stop stop-color="#ffffce" stop-opacity=".5"/><stop offset="1" stop-color="#9bf2e0" stop-opacity="0"/></linearGradient>
+<g id="leaf" fill="currentColor"><path d="M-5 0Q-25-30-13-72T-19-146Q9-115 0-82T6-5M-5 0Q18-10 14-50T45-118Q28-99 31-52T-5 0M-5 0Q-11-31-39-45T-65-84Q-50-67-35-66T0-12M-6 0Q28-5 43-27T73-62Q68-10-6 0"/></g>
+<g id="reef" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="9"><path d="M3 0q2-17-13-24t-17-47m13 43 2-23M2-4q-3-15 17-28t23-41M21-36l2-31M1-16q2-21 7-26t0-47m4 30 10-34M-24-50q-22-10-19-21"/></g>
+<path id="shoal" d="M2 5q16-10 30 0l6-4v8l-6-3Q21 15 2 5"/>
+</defs>
+<path fill="url(#depth)" d="M0 0h880v350H0z"/>
+<path fill="url(#light)" d="M0 0h70L0 160ZM140 0h36L30 284H0ZM193 0h124L96 350H20ZM327 0h37L126 346ZM530 0h58L388 340H240ZM612 0h104L478 340H367ZM760 0h120L646 340H543Z"/>
+<g fill="#eaffcc" opacity=".28"><path d="M0 8Q130 20 240 7T510 9T880 2V0H0Z"/><path d="M5 20q110 0 185 5-91 8-185-5m254 12q120-21 194-6-160 0-194 6m268-11q90-5 151-2-75 7-151 2m179 10Q830 14 880 17v4Z"/></g>
+<g color="#11666f"><use href="#leaf" transform="translate(127 340) scale(1.2)"/><use href="#reef" transform="translate(200 332) scale(1.15)"/><use href="#leaf" transform="translate(655 319) scale(-.8 .86)"/><use href="#leaf" transform="translate(755 289) scale(1 1.21)"/></g>
+<g fill="#075068" opacity=".54"><use href="#shoal" x="159" y="130"/><use href="#shoal" x="208" y="128"/><use href="#shoal" x="197" y="146"/><use href="#shoal" x="183" y="113"/><use href="#shoal" x="275" y="113"/><use href="#shoal" x="232" y="104"/><use href="#shoal" x="252" y="130"/></g>
+<path fill="#134a59" d="M0 248q35-45 100 8t124 50 211 9 166-18q93-26 128-17t151-47v125H0Z"/>
+<g color="#38b59b"><use href="#leaf" transform="translate(71 316) scale(-1.4 1.54)"/><use href="#leaf" transform="translate(838 300) scale(1.5 1.6)"/></g>
+<g color="#fa916a"><use href="#reef" transform="translate(129 316) scale(.71 .84)"/><use href="#reef" transform="translate(770 319) scale(-.8 1.1)"/></g>
+<g color="#0b3645"><use href="#leaf" transform="translate(13 340) scale(-1.4 1.07)"/><use href="#leaf" transform="translate(823 347) scale(1.2)"/></g>
+<path fill="#0b3645" d="M0 297q70-11 138 10t143 18q87 1 173 10t174-9q101-38 145-24t107-5v53H0Z"/>
+</svg>

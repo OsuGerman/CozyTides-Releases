@@ -1,0 +1,9 @@
+<svg viewBox="0 0 328 108" width="328" height="108" role="img" aria-label="Play for free" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="t" x2="0" y2="1"><stop stop-color="#ffdf94"/><stop offset="1" stop-color="#ffba4a"/></linearGradient></defs>
+<rect x="3" y="6" width="322" height="100" rx="19" fill="#824220"/>
+<rect x="3" y="2" width="322" height="99" rx="19" fill="url(#t)" stroke="#ffedbc" stroke-width="2"/>
+<rect x="10" y="9" width="308" height="85" rx="13" fill="none" stroke="#12373c" opacity=".36"/>
+<g fill="#12373c"><path d="M29 36 51 32v18H29Zm26-5 25-4v23H55ZM29 54h22v18l-22-4Zm26 0h25v23l-25-4Z"/>
+<path d="m294 22 2 6 6 2-6 2-2 6-2-6-6-2 6-2zM20 70l2 5 5 2-5 1-2 5-2-5-5-1 5-2z" opacity=".8"/>
+<text x="99" y="51" font-size="27" font-family="Georgia,DejaVu Serif,serif" font-weight="bold" letter-spacing="-1">Play for free</text>
+<text x="100" y="73" font-size="12" font-family="Arial,DejaVu Sans,sans-serif" letter-spacing="1.2" font-weight="bold">WINDOWS 64-BIT</text></g></svg>

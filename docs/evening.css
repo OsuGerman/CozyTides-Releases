@@ -1,0 +1,247 @@
+/* One evening, from the end of the pier to the light in the cottage. */
+.voyage header:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:#ffca66;transform-origin:left;transform:scaleX(var(--passage,0));pointer-events:none}
+.almanac{margin-left:clamp(23px,3vw,60px);display:flex;align-items:center;gap:10px;font-size:.81rem;line-height:1;font-weight:800;font-variant-numeric:tabular-nums;color:#ffe4a8}
+.almanac svg{overflow:visible;width:48px;height:auto;stroke-width:1.55}
+.almanac circle{fill:#ffcb6b;stroke:#ffdd9e}
+.voyage .hero .hero-copy p:first-of-type{font-size:clamp(29px,2.52vw,46px);margin-top:.64em}
+.voyage .hero-copy p+p{color:#fff3da}
+.voyage #links{gap:clamp(21px,2.35vw,41px)}
+.voyage #sound{min-width:auto}
+.voyage .brand{white-space:nowrap}
+.voyage .hero .primary,.nightfall .primary{padding-inline:1.7em}
+#harbor{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;object-position:calc(var(--focal-x) * 100%) calc(var(--focal-y) * 100%);opacity:0;transition:opacity .8s}
+#harbor.flow{opacity:1}
+#harbor.flow~.beacon{opacity:0}
+#still{border-right:1px solid #ffdc9144;border-radius:33px 8px 8px 33px}
+#still[hidden]{display:none}
+#still svg{width:17px}
+.at-rest *,.at-rest *:before,.at-rest *:after{animation-play-state:paused!important}
+.at-rest .spray{display:none!important}
+.voyage .hero .wave{fill:#d7ede2}
+.voyage .chart{isolation:isolate;background:linear-gradient(#d7ede2,#b6e2d9 35%,#9ad5cc 86%,#7dc5bf);padding-block:clamp(48px,4.2vw,80px) clamp(86px,8vw,130px)}
+.chart:before{content:"";position:absolute;inset:0;z-index:-1;background:url(images/chart.svg) 44% 15% / max(100%,1340px) repeat-y;opacity:.5;mix-blend-mode:multiply}
+.chart:after{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 38% 42%,#fffbe560,transparent 60%),repeating-linear-gradient(90deg,transparent 0 calc(25% - 2px),#23515608 25%,#fffdf21a calc(25% + 1px),transparent calc(25% + 3px))}
+.voyage .chart .overline{color:#226368}
+.voyage .route{margin:clamp(27px,2.35vw,49px) auto clamp(55px,5vw,81px);align-items:start;gap:0}
+.voyage .route button{gap:0;top:auto;color:#18494e;position:relative;font-size:clamp(.83rem,1.18vw,1.03rem)}
+.route button i{display:block;width:90%;aspect-ratio:200/154;background:url(images/ports.svg) calc(var(--column) * 20%) center / 600% auto no-repeat;transition:transform .35s;filter:drop-shadow(0 6px 6px #36675f2b)}
+.route button:hover i,.route button:focus-visible i{transform:translateY(-5px)}
+.voyage .route button span{padding:7px 12px;border-radius:1.2em;position:relative}
+.voyage .route button[aria-pressed=true]:after{display:none}
+.voyage .route button[aria-pressed=true] span{background:#104d54;color:#fff4d7;box-shadow:0 3px #fff3c994}
+.voyage .route button:nth-of-type(even){margin-top:-17px}
+.route .sailing{position:absolute;top:0;left:0;z-index:2;pointer-events:none;width:5.3%;transition:transform 1.05s cubic-bezier(.44,.03,.24,1)}
+.sailing img{width:100%;animation:drift 4.5s ease-in-out infinite;filter:drop-shadow(0 4px 3px #0f505143)}
+@keyframes drift{0%,100%{transform:rotate(3deg)}50%{transform:translateY(3px) rotate(-5deg)}}
+.channel{position:absolute;inset:0;width:100%;height:89%;stroke:#266d70;stroke-dasharray:3 8;stroke-width:2.5;opacity:.75}
+.voyage .leaf{scroll-margin-top:clamp(16px,50vh - 292px,200px);padding:clamp(30px,3vw,54px);gap:4.7%;position:relative;isolation:isolate}
+.voyage .leaf:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#ffefd2,#fff9e6 50%,#f8eaca 50.1%,#fff8df 51%,#fff9e8 80%,#fff4d8);border-radius:8px 14px 10px 9px;box-shadow:0 2px #c09961,0 5px #f6e8c3,0 7px #cba571,0 9px #fff2cf,0 24px 37px -7px #0d434735}
+.voyage .leaf:after{content:"";position:absolute;inset:9px;z-index:-1;border:1px dashed #aa6e4161;border-radius:6px;pointer-events:none}
+.voyage .leaf .print{width:100%}
+.voyage .species h3{font-size:clamp(40px,3.8vw,63px)}
+.voyage .species>p:first-of-type{min-height:3em;line-height:1.42;margin:.5em 0 .85em}
+.voyage .species{min-width:0}
+.voyage .fish button{overflow-wrap:anywhere}
+.voyage #ledger{order:2;display:flex;align-items:center;gap:6px;padding:.42em 0;color:#155f60}
+.voyage #ledger:hover{text-decoration:underline}
+#ledger svg{width:19px;height:19px}
+.cove{position:absolute;inset:0;background:#187177 url(images/kelp.svg) center/100% 100% no-repeat;transform:translateY(100%);transition:transform .63s cubic-bezier(.5,0,.2,1);pointer-events:none;overflow:hidden}
+[data-game=wait] .cove,[data-game=bite] .cove{transform:none}
+.voyage .line{left:54%;top:23%;width:11%}
+.cove i{position:absolute;left:19%;bottom:-10%;width:9px;height:9px;border-radius:50%;border:1px solid #ffffff96;box-shadow:inset 1px 2px #fff9}
+.cove i:nth-child(2){left:28%;animation-delay:-.8s!important;width:6px;height:6px}
+.cove i:nth-child(3){left:82%;animation-delay:-2.2s!important}
+[data-game]:not([data-game=idle]) .cove i{animation:bubbles 3.2s linear infinite}
+@keyframes bubbles{to{transform:translate(19px,-460px);opacity:.2}}
+#swimmer{position:absolute;width:37%;height:44%;object-fit:contain;top:40%;left:28%;filter:drop-shadow(0 9px 5px #042c4870)}
+[data-game=wait] #swimmer{animation:swim-past 1.15s ease-out both}
+@keyframes swim-past{from{transform:translate(-190%,10%) rotate(-12deg)}to{transform:translate(-10%,0)}}
+[data-game=bite] #swimmer{animation:pull 1.5s ease-in-out infinite}
+@keyframes pull{0%,100%{transform:rotate(-8deg)}50%{transform:translate(1%,6%) rotate(5deg)}}
+[data-game]:not([data-game=idle]) .zoom{visibility:hidden}
+.cinema{position:relative;isolation:isolate;background:linear-gradient(#093849,#0b3542);color:var(--cream);padding-block:clamp(64px,6.6vw,112px) clamp(48px,5vw,96px)}
+.cinema:before{content:"";background:url(images/chart.svg) left 88%/100% auto;position:absolute;inset:0;opacity:.12;z-index:-1}
+.cinema .overline,.nightfall .overline{color:var(--gold)}
+.filmheading,.screenings,.albumtitle{display:flex;align-items:end;justify-content:space-between;gap:20px}
+.filmheading h2,.dispatch h2{font-size:clamp(49px,4.65vw,80px)}
+.filmheading .movie{margin:0 0 4px 1em;color:var(--gold)}
+.chapters,.albumprints{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(15px,1.6vw,32px);margin-top:42px}
+.chapters a,.albumprints button{min-width:0;position:relative;display:block;text-align:left}
+.still{position:relative;display:block;overflow:hidden;isolation:isolate;border-radius:5px;outline:1px solid #fbce802e}
+.still em{position:absolute;display:flex;align-items:center;gap:6px;left:10px;bottom:10px;color:var(--cream);background:#042a36da;padding:5px 9px 5px 6px;border-radius:4px;font:800 .77rem/1 Book,sans-serif}
+.still svg,.screenings .link svg{width:16px;height:16px}
+.still img,.albumprints img,.photoletter>img:first-child{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.chapters a:hover img{transform:scale(1.055)}
+.chapters a:hover{color:var(--gold)}
+.chapters strong{display:block;font:800 clamp(21px,1.82vw,31px)/1.14 Bay,Georgia,serif;letter-spacing:-.03em;margin-top:16px}
+.screenings{align-items:center;font-size:.87rem;font-weight:600;margin-top:40px;padding-top:22px;border-top:1px solid #b5caba42}
+.screenings p{color:#b0d7d1}
+.screenings .link{border:0;gap:8px}
+.screenings .link:hover{text-decoration:underline;text-underline-offset:4px}
+.voyage .crew{background:radial-gradient(ellipse at 64% 77%,#287575,transparent 66%),linear-gradient(#0b3542,#105663);padding-top:clamp(30px,3.5vw,65px)}
+.voyage .crew:before{opacity:.13}
+.voyage .crew .frame{gap:6%}
+.voyage .duet{aspect-ratio:1.44}
+.voyage .duet button{right:4%}
+.voyage .duet button+button{left:1%;width:80%}
+.journal{padding-block:clamp(73px,7vw,136px) 0}
+.dispatch{display:grid;grid-template-columns:1.06fr 1fr;gap:9%;align-items:center}
+.words p{font-size:1.08rem;line-height:1.6;margin:1.2em 0 .7em;max-width:39ch}
+.words .link,.booklinks a{color:var(--russet)}
+.photoletter{display:block;position:relative;transform:rotate(-3deg);border:12px solid #fffdf5;border-bottom-width:26px;box-shadow:0 3px #d0b680,0 10px 28px #5c371637;transition:transform .3s}
+.photoletter:hover{transform:none}
+.stamp{position:absolute;bottom:-13%;right:-6%;width:28%;transform:rotate(14deg);filter:drop-shadow(2px 6px 4px #39271140)}
+#photos{padding-top:clamp(84px,8vw,143px)}
+.albumtitle{align-items:center}
+.albumtitle:before{content:"";height:1px;background:#b69c7170;flex:auto;order:1}
+.albumtitle span{order:2;font-weight:800;color:#936039;font-size:.84rem}
+.albumtitle h3{font-size:clamp(32px,3vw,53px)}
+.albumprints{margin-top:30px}
+.albumprints button{cursor:zoom-in;transition:transform .35s;box-shadow:0 2px #d6bb84,0 7px 16px #6744111c;padding:8px 8px 0;background:#fffef6}
+.albumprints button:hover{transform:rotate(1.5deg) translateY(-4px)}
+.albumprints span{display:block;padding:12px 3px 14px;font-weight:800;font-size:.84rem}
+.voyage .guide{margin-top:clamp(62px,6vw,118px);border-top:1px dashed #cdae7f;padding-block:clamp(65px,6vw,121px)}
+.booklinks{display:grid;justify-items:start;gap:.45em;font-size:.89rem;font-weight:800}
+.booklinks a:hover{text-decoration:underline}
+.nightfall{position:relative;background:var(--deep);color:var(--cream);isolation:isolate;overflow:hidden}
+.nightfall .frame{padding-block:clamp(72px,8.5vw,196px)}
+.nightfall .landscape{position:absolute;left:7%;inset-block:0;height:auto;--focal-x:.6;--focal-y:.29}
+.nightfall .landscape:after{background:linear-gradient(90deg,#082d38,#082d38c2 18%,#082d3821 59%,transparent),linear-gradient(transparent 62%,#082d38)}
+.nightfall .beacon{opacity:1}
+.nightfall .primary{display:inline-flex;margin-block:1.9em 1.3em}
+#package{font-weight:700;font-size:.84rem}
+.voyage footer .frame{gap:clamp(18px,2vw,40px);flex-wrap:wrap}
+.plain .almanac,.plain #still{display:none}
+.plain .cove{display:none}
+@media(min-width:1061px) and (max-width:1250px){
+  .almanac svg{width:35px}
+  .almanac{margin-left:24px}
+  .voyage #links{gap:20px}
+  .voyage #sound span{display:none}
+}
+@media(max-width:1060px){
+  .almanac{display:none}
+  .voyage .hero .primary{padding-inline:1.24em}
+  .voyage #links{gap:15px}
+  .voyage .hero .hero-copy p:first-of-type{font-size:26px}
+  .voyage .route button span{font-size:.77rem;padding-inline:.63em}
+  .voyage .leaf{gap:30px}
+  .screenings{font-size:.8rem}
+  .voyage .duet{aspect-ratio:1.12}
+  .voyage .duet button{width:87%}
+  .voyage .duet button+button{width:88%}
+  .words p{font-size:1rem}
+  .filmheading h2,.dispatch h2{font-size:50px}
+  .albumprints span{font-size:.8rem}
+}
+@media(max-width:950px){
+  .voyage .species>p:first-of-type{margin-inline:auto}
+  .voyage .leaf{scroll-margin-top:1rem;background:none}
+  .voyage .leaf:before{background:#fff8e4}
+  .voyage .route{margin-bottom:40px}
+  .filmheading .movie{font-size:15px}
+}
+@media (max-width:800px),(max-width:1060px) and (max-aspect-ratio:1/1){
+  .voyage .hero .hero-copy p:first-of-type{font-size:clamp(23px,5.75vw,32px);margin-top:.33em}
+  .voyage .hero .primary{padding-inline:1.15em}
+  .voyage #links.open{gap:7px}
+  .voyage #links.open a:last-child{grid-column:1/-1}
+  .voyage .route{gap:24px 2px;max-width:590px;margin-top:34px}
+  .voyage .route button i{width:96%;max-width:148px}
+  .voyage .route button:nth-of-type(even){margin-top:0}
+  .route .sailing{width:9.5%}
+  .channel{display:none}
+  .voyage .leaf{padding:23px}
+  .voyage .duet{aspect-ratio:1.3}
+  .chapters,.albumprints{grid-template-columns:1fr 1fr;gap:25px 16px;margin-top:27px}
+  .dispatch{grid-template-columns:1fr;gap:48px}
+  .mailprint{width:89%;margin:auto}
+  .photoletter{border-width:8px 8px 17px}
+  .filmheading,.screenings{flex-direction:column;align-items:start}
+  .filmheading .movie{margin:5px 0 0 .3em}
+  .filmheading .movie small{display:inline;margin-left:10px}
+  .screenings{gap:9px;margin-top:30px;font-size:.88rem}
+  .chapters strong{margin-top:11px}
+  .voyage .crew .frame{gap:40px}
+  .albumtitle span{display:none}
+  .albumtitle:before{display:none}
+  .nightfall .landscape{left:0;--focal-x:.67;height:100%}
+  .nightfall .landscape:after{background:linear-gradient(90deg,#082d38d9,transparent 86%),linear-gradient(transparent 22%,#082d38c9 80%,#082d38)}
+  .nightfall .frame{padding:34vw 0 42px}
+  .voyage #sound{width:43px;min-height:44px}
+  .nightfall h2{font-size:clamp(48px,9vw,66px)}
+  .nightfall .primary{margin-block:1.2em}
+  .voyage .crew h2{font-size:clamp(44px,9vw,64px)}
+}
+@media(max-width:520px){
+  .voyage .route{width:104%;margin-left:-2%;gap:16px 0}
+  .voyage .route button span{font-size:clamp(10.5px,3.25vw,15px);padding:6px .39em}
+  .voyage .leaf{padding:19px;gap:25px}
+  .voyage .chart{padding-block:38px 65px}
+  .voyage .fish button{font-size:clamp(11px,3vw,15px)}
+  .voyage .species>p:first-of-type{font-size:15px;min-height:4.2em}
+  .voyage .game{gap:12px}
+  .voyage .cast{white-space:nowrap;font-size:14px;gap:7px;margin-bottom:3px}
+  .voyage .label{gap:8px}
+  .voyage .label strong,.voyage #score{font-size:.7rem}
+  .voyage .page>span{gap:.65em}
+  .page button{padding-inline:7px}
+  .voyage .page small{letter-spacing:.1em}
+  .cinema{padding-block:55px 45px}
+  .filmheading h2,.dispatch h2{font-size:clamp(39px,10.6vw,52px)}
+  .chapters,.albumprints{gap:22px 12px}
+  .still em{border-radius:3px;bottom:4px;left:4px;font-size:.67rem;padding:3px 6px}
+  .chapters strong{font-size:clamp(18px,5vw,28px);margin-top:8px}
+  .albumprints button{padding:5px 5px 0}
+  .albumprints span{padding:8px 2px;font-size:13px}
+  .voyage footer .frame{gap:4px 16px}
+  #package{font-size:.73rem}
+  .nightfall .landscape{--focal-x:.64;--focal-y:.2}
+}
+@media(max-width:360px){
+  .voyage .hero .hero-copy p:first-of-type{font-size:20px}
+  .voyage .hero .primary{padding-inline:.88em}
+  .voyage .game{flex-direction:column}
+  .voyage .leaf{padding:16px}
+  .voyage .route button span{padding-inline:3px}
+  .voyage .page small{font-size:.58rem}
+  .voyage .label strong,.voyage #score{font-size:.66rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .cove{transition:none}
+}
+
+
+/* Tides at each pier. Keep the markings of the fish true to the book. */
+.cove:before{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:color}
+[data-place="0"] .cove:before{background:#159a76;opacity:.36}
+[data-place="1"] .cove:before{background:#9768ca;opacity:.42}
+[data-place="3"] .cove:before{background:#2174d9;opacity:.7}
+[data-place="4"] .cove:before{background:#de9b21;opacity:.4}
+[data-place="5"] .cove:before{background:#4332aa;opacity:.68}
+[data-place="5"] .cove{box-shadow:inset 0 30px 140px #08254fb8}
+.voyage .news{white-space:nowrap}
+#still{min-width:36px}
+@media (max-width:380px){
+  .voyage .news{border-color:transparent;padding-inline:0;width:38px;justify-content:center}
+  .voyage .news svg{display:block;width:21px}
+  .voyage .news i{right:4px;top:3px}
+  .voyage .news span{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+  .voyage #menuButton{margin-left:3px}
+  .voyage .actions{gap:12px}
+  .voyage .actions .movie{gap:8px}
+  .voyage .actions .primary{padding-inline:.9em}
+}
+@media(max-width:350px){
+  .voyage .actions{font-size:13px}
+  .voyage .movie i{height:2.55em;width:2.55em}
+  .voyage .meta{font-size:11px}
+}
+@media(max-width:800px){
+ .plain .voyage header{position:static}
+ .plain .voyage nav{flex-wrap:wrap}
+ .plain .voyage #links{gap:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .voyage .at-rest .line{animation:none}
+}

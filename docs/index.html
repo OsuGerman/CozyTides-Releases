@@ -9,18 +9,19 @@
 <meta property="og:title" content="Cozy Tides · A fishing game for one or two">
 <meta property="og:type" content="website">
 <meta property="og:description" content="Fish from a lantern-lit pier, sail to six islands and share a boat with a friend. A free fishing game for Windows, in German.">
-<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/images/sunset-share.jpg">
-<meta property="og:image:alt" content="The lighthouse at Clover Bay in Cozy Tides">
+<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/images/at-dusk.jpg">
+<meta property="og:image:alt" content="Cozy Tides over a moonlit fishing pier">
 <meta property="og:url" content="https://osugerman.github.io/CozyTides-Releases/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://osugerman.github.io/CozyTides-Releases/">
 <link rel="icon" type="image/svg+xml" href="images/float.svg">
 <link rel="stylesheet" href="tides.css" fetchpriority="high">
+<link rel="stylesheet" href="evening.css">
 <link rel="preload" href="images/lantern.svg" as="image">
 <link rel="preload" href="images/sunset.webp" as="image" imagesrcset="images/compact-sunset.webp 1440w, images/sunset.webp 2560w" imagesizes="(max-width: 800px) 100vw, max(100vw, 145vh, 1180px)" fetchpriority="high">
-<script src="tides.js" defer></script>
+<script src="tides.js?v=evening" defer></script>
 </head>
-<body id="top">
+<body id="top" class="voyage">
 <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="book" viewBox="0 0 24 24"><path d="M12 6q-4-3-10-2v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
 <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.5 10 3v8H1zm10.4-1.7L23 1v10H11.4zM1 12.5h9v8l-9-1.4zm10.4 0H23V23l-11.6-2.2z"/></symbol>
@@ -44,11 +45,14 @@
 <a class="skip" href="#main">Skip to content</a>
 <header><nav aria-label="Main">
 <a class="brand" href="#top"><img width="42" height="46" alt="" src="images/float.svg"> Cozy Tides</a>
+<div class="almanac" aria-hidden="true">
+<svg viewBox="0 0 64 29"><path d="M5 25a27 22 0 0 1 54 0" stroke-dasharray="1 4"/>
+<path d="M2 25h60M18 28h28"/><circle id="sunmark" cx="32" cy="3" r="4.3"/><path id="moonmark" d="M2-5A5.2 5.2 0 1 0 5 3Q-2 2 2-5Z" fill="#ffdd9e" stroke="none" opacity="0"/></svg><span id="clock">5:30 pm</span></div>
 <div id="links">
-<a href="#islands">Islands</a><a href="#fishing">Fishing</a><a href="#crew">Co-op</a><a href="#start">Field guide</a>
+<a href="#islands">Islands</a><a href="#fishing">Fishing</a><a href="#filmstrip">Trailer</a><a href="#crew">Co-op</a><a href="#start">Field guide</a>
 </div>
 <button disabled id="sound" aria-label="Sound off · Harbor sounds" title="Play harbor sounds" aria-pressed="false"><svg><use href="#mute"/></svg><span>Sound off</span></button>
-<a class="news" href="light.html"><svg><use href="#mail"/></svg> What’s new<i></i></a>
+<a class="news" aria-label="What’s new" href="light.html"><svg><use href="#mail"/></svg> <span>What’s new</span><i></i></a>
 <button disabled id="menuButton" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><svg><use href="#menu"/></svg></button>
 </nav></header>
 
@@ -56,17 +60,18 @@
 <section class="hero" aria-label="Cozy Tides" data-time="sunset">
 <div class="landscape waiting" aria-hidden="true">
 <img src="images/sunset.webp" srcset="images/compact-sunset.webp 1440w, images/sunset.webp 2560w" sizes="(max-width: 800px) 100vw, max(100vw, 145vh, 1180px)" width="2560" height="1440" fetchpriority="high" decoding="async" alt="">
+<video id="harbor" muted playsinline loop preload="none" tabindex="-1" disablepictureinpicture></video>
 <span class="beacon"></span>
 <div class="spray"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
 <div class="frame title">
 <div class="hero-copy">
 <h1 class="wordmark waiting"><span aria-hidden="true">Cozy<br>Tides</span><img alt="Cozy Tides" src="images/logo.webp" width="640" height="368" fetchpriority="high" decoding="async"></h1>
-<p>Find your quiet corner of the sea.</p>
-<p>Fish from the pier, sail to six islands<br>and save a seat for a friend.</p>
+<p>One more cast before dark?</p>
+<p>Fish the waters of six little islands.<br>Save a spot on the pier for a friend.</p>
 <div class="actions">
 <a class="button primary" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#windows"/></svg>Download free</a>
-<a class="movie" id="watch" href="heimathafen.mp4"><i><svg><use href="#play"/></svg></i><span>Watch trailer<small>0:24</small></span></a>
+<a class="movie" id="watch" data-film="0" href="the-long-way-home.mp4"><i><svg><use href="#play"/></svg></i><span>Watch trailer<small>1:00</small></span></a>
 </div>
 <small class="meta">Windows 64-bit <b>·</b> 1–2 players <b>·</b> <a href="#de" aria-label="Game in German · Open the German quick start">Game in German</a></small></div></div>
 <div class="frame rail">
@@ -75,6 +80,7 @@
 <div class="times" role="group" aria-label="Change the view from the pier">
 <div class="when"><small>Clover Bay</small><span id="time" aria-live="polite">Golden hour</span></div>
 <div class="dial">
+<button id="still" disabled aria-label="Pause motion" title="Pause motion" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
 <button disabled data-scene="day" aria-label="Daylight" aria-pressed="false"><svg><use href="#day"/></svg></button>
 <button disabled data-scene="sunset" aria-label="Golden hour" aria-pressed="true"><svg><use href="#sunset"/></svg></button>
 <button disabled data-scene="night" aria-label="Moonlight" aria-pressed="false"><svg><use href="#night"/></svg></button>
@@ -83,21 +89,23 @@
 <svg class="wave" viewBox="0 0 1600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 31 Q165 0 350 32T706 34T1105 29T1610 16V71H-5Z"/><path d="M-5 20Q140-8 350 22T695 23T1095 19T1610 3" fill="none" stroke="currentColor" opacity=".55" stroke-width="1.5"/></svg></section>
 <section class="chart" id="islands">
 <div class="frame">
-<div class="heading"><span class="overline">The island logbook</span><h2>Where shall we cast?</h2></div>
+<div class="heading"><span class="overline">Pick an island</span><h2>Where shall we cast?</h2></div>
 <div class="route" role="group" aria-label="Choose an island">
-<svg class="trail" preserveAspectRatio="none" viewBox="0 0 1200 100" aria-hidden="true"><path d="M92 60 Q211 118 300 48 T500 55 T700 45 T900 60 T1100 45"/></svg>
-<button disabled data-port="0" aria-pressed="true"><img width="112" height="112" alt="" src="images/map-0.webp" loading="lazy" fetchpriority="low"><span>Clover Bay</span></button>
-<button disabled data-port="1" aria-pressed="false"><img width="112" height="112" alt="" src="images/map-1.webp" loading="lazy" fetchpriority="low"><span>Blossom Harbor</span></button>
-<button disabled data-port="2" aria-pressed="false"><img width="112" height="112" alt="" src="images/map-2.webp" loading="lazy" fetchpriority="low"><span>Coral Reef</span></button>
-<button disabled data-port="3" aria-pressed="false"><img width="112" height="112" alt="" src="images/map-3.webp" loading="lazy" fetchpriority="low"><span>Frost Fjord</span></button>
-<button disabled data-port="4" aria-pressed="false"><img width="112" height="112" alt="" src="images/map-4.webp" loading="lazy" fetchpriority="low"><span>Honeymead</span></button>
-<button disabled data-port="5" aria-pressed="false"><img width="112" height="112" alt="" src="images/map-5.webp" loading="lazy" fetchpriority="low"><span>Moonwood</span></button>
+<svg class="channel" viewBox="0 0 1200 132" preserveAspectRatio="none" aria-hidden="true"><path d="M99 62 Q179 18 287 45 T471 63 T690 44 T911 64 T1100 41"/></svg>
+<span class="sailing" aria-hidden="true"><img src="images/cutter.svg" width="72" height="62" alt=""></span>
+<button disabled data-port="0" aria-pressed="true"><i style="--column:0" aria-hidden="true"></i><span>Clover Bay</span></button>
+<button disabled data-port="1" aria-pressed="false"><i style="--column:1" aria-hidden="true"></i><span>Blossom Harbor</span></button>
+<button disabled data-port="2" aria-pressed="false"><i style="--column:2" aria-hidden="true"></i><span>Coral Reef</span></button>
+<button disabled data-port="3" aria-pressed="false"><i style="--column:3" aria-hidden="true"></i><span>Frost Fjord</span></button>
+<button disabled data-port="4" aria-pressed="false"><i style="--column:4" aria-hidden="true"></i><span>Honeymead</span></button>
+<button disabled data-port="5" aria-pressed="false"><i style="--column:5" aria-hidden="true"></i><span>Moonwood</span></button>
 </div>
 <div class="leaf" id="fishing">
 <div class="print">
 <div class="view">
 <img id="scene" src="images/island-0.webp" alt="Clover Bay pier" width="1280" height="720" loading="lazy" fetchpriority="low">
 <button disabled class="round zoom" aria-label="Enlarge island photo" data-gallery="0"><svg><use href="#expand"/></svg></button>
+<div class="cove" aria-hidden="true"><i></i><i></i><i></i><img id="swimmer" alt="" width="174" height="100"></div>
 <div class="line" aria-hidden="true"><img src="images/float.svg" width="65" height="76" alt=""></div>
 </div>
 <div class="page"><button disabled id="prev" aria-label="Previous island"><svg><use href="#right"/></svg></button>
@@ -115,23 +123,54 @@
 </div></div></div>
 <noscript><p>Turn on JavaScript to visit the islands and try the fishing game.</p></noscript>
 </section>
+<section class="cinema" id="filmstrip">
+<div class="frame"><div class="filmheading">
+<div><span class="overline">Gameplay trailer</span><h2>The long way home.</h2></div>
+<a href="the-long-way-home.mp4" data-film="0" class="movie"><i><svg><use href="#play"/></svg></i><span>Play from the start<small>1:00</small></span></a>
+</div>
+<div class="chapters">
+<a href="the-long-way-home.mp4#t=4" data-film="4"><span class="still"><img src="images/chapter-0.webp" width="720" height="405" loading="lazy" alt="An angler holding a rainbow trout"><em><svg><use href="#play"/></svg>0:04</em></span><strong>From bite to catch</strong></a>
+<a href="the-long-way-home.mp4#t=18" data-film="18"><span class="still"><img src="images/chapter-1.webp" width="720" height="405" loading="lazy" alt="A fox family in Blossom Harbor"><em><svg><use href="#play"/></svg>0:18</em></span><strong>Meet the locals</strong></a>
+<a href="the-long-way-home.mp4#t=31" data-film="31"><span class="still"><img src="images/chapter-2.webp" width="720" height="405" loading="lazy" alt="Two anglers on deck in Clover Bay"><em><svg><use href="#play"/></svg>0:31</em></span><strong>Share a boat</strong></a>
+<a href="the-long-way-home.mp4#t=39" data-film="39"><span class="still"><img src="images/chapter-3.webp" width="720" height="405" loading="lazy" alt="An angler warming up by the fireplace"><em><svg><use href="#play"/></svg>0:39</em></span><strong>Back at the cottage</strong></a>
+</div>
+<div class="screenings"><p>Choose a scene to jump straight in.</p>
+<a class="link" data-tour href="heimathafen.mp4"><svg><use href="#play"/></svg>Six islands in 24 seconds</a></div>
+</div></section>
 <section class="crew" id="crew">
 <div class="frame">
 <div class="invite"><span class="overline">Co-op on two PCs</span><h2>Room for two.</h2>
-<p>Challenge a friend to a three-cast duel. Or fish together from opposite piers. Land your fish within six seconds of each other and you’ll each earn 20 extra coins.</p>
+<p>Take a friend out in your boat. While you steer, they can cast a line. Stop to fish together, or see who wins a three-cast duel back at the pier.</p>
 <a class="link" href="#two">How to join a friend <svg><use href="#right"/></svg></a></div>
 <div class="duet">
 <button disabled data-gallery="7" aria-label="See the fisher’s cottage"><img width="1280" height="720" loading="lazy" fetchpriority="low" src="images/house.webp" alt="The fisher’s cottage on the water"></button>
-<button disabled data-gallery="6" aria-label="See two friends aboard a red boat"><img width="1280" height="720" loading="lazy" fetchpriority="low" src="images/boat.webp" alt="Two friends in straw hats sitting together on a red boat"></button>
+<button disabled data-gallery="6" aria-label="See two friends aboard a fishing boat"><img width="1280" height="720" loading="lazy" fetchpriority="low" src="images/friends.webp" alt="Two friends fishing from the same boat near the lighthouse"></button>
 </div>
 </div>
 <svg class="wave" viewBox="0 0 1600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 31 Q165 0 350 32T706 34T1105 29T1610 16V71H-5Z"/><path d="M-5 20Q140-8 350 22T695 23T1095 19T1610 3" fill="none" stroke="currentColor" opacity=".55" stroke-width="1.5"/></svg></section>
+<section class="journal frame" id="post">
+<div class="dispatch">
+<div class="mailprint">
+<a class="photoletter" href="light.html" aria-label="Open Lene’s letters"><img src="images/ashore.webp" width="1280" height="720" loading="lazy" alt="The path into Clover Bay"><img class="stamp" src="images/post.svg" alt="" width="90" height="75"></a></div>
+<div class="words"><span class="overline">Harbor post &nbsp; / &nbsp; 0.13.0</span>
+<h2>A light for Kleebucht.</h2>
+<p>When the fog rolled in, Lene’s father used to look for a candle in the window. Three letters tell the story of his voyage home.</p>
+<a class="link" href="light.html">Open Lene’s letters <svg><use href="#right"/></svg></a></div>
+</div>
+<div id="photos">
+<div class="albumtitle"><h3>From the island album</h3><span>In-game photographs</span></div>
+<div class="albumprints">
+<button disabled data-gallery="8"><img width="720" height="405" src="images/thumb-minze.webp" alt="Minze having a wash at the pier" loading="lazy"><span>Morning wash</span></button>
+<button disabled data-gallery="9"><img width="720" height="405" src="images/thumb-honig.webp" alt="An angler resting on a bench in Honeymead" loading="lazy"><span>Apple country</span></button>
+<button disabled data-gallery="10"><img width="720" height="405" src="images/thumb-frost.webp" alt="The northern lights over Frost Fjord" loading="lazy"><span>After the snow</span></button>
+<button disabled data-gallery="11"><img width="720" height="405" src="images/thumb-hearth.webp" alt="A fire burning in the cottage hearth" loading="lazy"><span>Last log of the night</span></button>
+</div></div></section>
 <section id="start" class="guide frame">
 <div class="intro">
 <span class="overline">Field guide</span>
-<h2>Meet me<br>at the pier.</h2>
-<p>Free for Windows 64-bit.<br>The game is in German.<br><a class="local-guide" lang="de" href="#de">Kurzstart auf Deutsch</a></p>
-<a class="button primary" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#windows"/></svg>Download free</a></div>
+<h2>Your first<br>evening.</h2>
+<p>Windows 64-bit · Free<br>German in-game text<br><a class="local-guide" lang="de" href="#de">Kurzstart auf Deutsch</a></p>
+<div class="booklinks"><a href="https://github.com/OsuGerman/CozyTides-Releases/releases">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases/issues/new">Report a bug ↗</a></div></div>
 <div class="help">
 <details open><summary>Getting started</summary><p>Extract the full ZIP into a writable folder and run <strong>CozyTides.exe</strong>. Pick a save slot under <strong lang="de">Spielstände</strong>. Choose <strong lang="de">Ab ans Wasser</strong> to start or <strong lang="de">Weiterspielen</strong> to continue. Open <strong>Hafenhandbuch.html</strong> in the same folder for the illustrated guide, even offline.</p></details>
 <details id="de" lang="de"><summary>Kurzstart auf Deutsch</summary>
@@ -146,17 +185,25 @@
 <details><summary>Exploring on foot</summary><p>Press <kbd>W</kbd> to step off the pier, then use <kbd>WASD</kbd> to walk. Press <kbd>E</kbd> to talk, <kbd>Tab</kbd> for your backpack and <kbd>Esc</kbd> for the harbor book.</p></details>
 <details id="two"><summary>Fishing together on two PCs</summary><p>Start the same version on both computers and press <kbd>F</kbd>. The host chooses <strong lang="de">Steg öffnen</strong> and shares their IPv4 address privately with the other player. The guest selects <strong lang="de">Mit IP beitreten</strong>, enters the address and presses <kbd>Enter</kbd>.</p>
 <p>The game connects directly over UDP port 7777. At home, use the host’s local address. If you’re on different networks, the guest still needs a direct connection to the host. The host chooses among the islands they’ve unlocked.</p>
-<p>Ready to share a boat? You’ll need a rowboat (<strong lang="de">Ruderboot</strong>) or larger. Open the shipyard (<strong lang="de">Werft</strong>) on the same island. The boat owner presses <kbd>F</kbd> to invite, then the passenger presses <kbd>F</kbd> to accept.</p>
+<p>Land your catches within six seconds of each other and you’ll both earn 20 extra coins.</p>
+<p>Ready to share a boat? You’ll need a rowboat (<strong lang="de">Ruderboot</strong>) or larger. Open the shipyard (<strong lang="de">Werft</strong>) on the same island. The boat owner presses <kbd>F</kbd> to invite, then the passenger presses <kbd>F</kbd> to accept. The owner steers. Press <kbd>V</kbd> at the helm to stop and fish together.</p>
 <p>To visit a friend’s aquarium, meet at the cottage in Clover Bay. One of you chooses <strong lang="de">Nach Hause</strong> and the other chooses <strong lang="de">Einen Freund besuchen</strong>.</p></details>
 <details><summary>Sound, controls and graphics</summary><p>Open <strong lang="de">Einstellungen</strong> to remap keys and adjust the piano or footstep volume. Use <strong lang="de">Anzeige testen</strong> to try a display mode for 15 seconds. Press <kbd>F7</kbd> to cycle graphics presets. Ultra requires DirectX 12 hardware with ray tracing.</p></details>
 <details><summary>Updates and save files</summary><p>The launcher checks for signed updates at startup. Offline, it starts the version you have. Each slot shares your progress across solo play and hosting. When you join as a guest, you have a separate save on your own PC.</p>
 <p>Find your saves in <code>CozyTides/Saved/SaveGames</code>. When moving an installation, back up the entire <code>Saved</code> folder to keep your photos too.</p>
 <p>The pocket logbook on this page remembers which fish you’ve caught here in your browser. Those catches stay separate from the game.</p></details>
 </div></section>
+<section class="nightfall" id="download"><div class="landscape waiting" aria-hidden="true">
+<img src="images/compact-night.webp" width="1440" height="810" loading="lazy" alt="">
+<span class="beacon"></span></div><div class="frame">
+<span class="overline">Clover Bay</span><h2>See you<br>at the pier.</h2>
+<a class="button primary" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#windows"/></svg>Download free</a>
+<p id="package">Windows 64-bit &nbsp; · &nbsp; Game in German</p>
+</div></section>
 </main>
 <footer><div class="frame"><a class="brand" href="#top"><img width="40" height="44" alt="" src="images/float.svg"> Cozy Tides</a>
 <span>Captured in Unreal Engine 5</span>
-<a href="sounds/credits.txt">Sounds</a><a href="light.html">Update 0.13.0</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
+<a href="press.html">Press kit</a><a href="sounds/credits.txt">Sounds</a><a href="light.html">Update 0.13.0</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
 <dialog id="pocketbook" aria-labelledby="booktitle">
 <div class="toolbar"><span id="booktitle">Pocket logbook</span><button disabled aria-label="Close logbook"><svg><use href="#cross"/></svg></button></div>
 <div class="spread"></div>
@@ -165,10 +212,10 @@
 <button disabled class="forward" aria-label="Next islands"><svg><use href="#right"/></svg></button></div>
 </dialog>
 <dialog id="film" aria-label="Cozy Tides trailer">
-<div class="toolbar"><span>Heimathafen &nbsp; · &nbsp; In-game footage from 0.12</span><button disabled aria-label="Close film"><svg><use href="#cross"/></svg></button></div>
-<p hidden id="film-description">An angler casts from six piers. The lighthouse gives way to cherry trees, a stone arch, snowy mountains, a hot-air balloon and moonlit ruins. The soundtrack features the sounds of the sea and no speech.</p>
-<video aria-label="Fishing around the six islands" aria-describedby="film-description" controls playsinline preload="none" src="heimathafen.mp4"></video>
-<p id="movie-error" hidden role="status">The trailer couldn’t load. <a href="heimathafen.mp4">Open the video directly</a></p>
+<div class="toolbar"><span>The long way home &nbsp; · &nbsp; Gameplay trailer</span><button disabled aria-label="Close film"><svg><use href="#cross"/></svg></button></div>
+<p hidden id="film-description">An angler casts, explores the islands, meets wildlife, shares a boat and comes home to the aquarium. Piano and natural sounds, no speech.</p>
+<video aria-label="The long way home" aria-describedby="film-description" controls playsinline preload="none"></video>
+<p id="movie-error" hidden role="status">The trailer couldn’t load. <a href="the-long-way-home.mp4">Open the video directly</a></p>
 </dialog>
 <dialog id="album" aria-label="In-game photos">
 <div class="toolbar"><span id="caption" aria-live="polite"></span><button disabled aria-label="Close photo"><svg><use href="#cross"/></svg></button></div>

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 328 108" width="328" height="108" role="img" aria-label="Explore" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="t" x2="0" y2="1"><stop stop-color="#287b72"/><stop offset="1" stop-color="#145251"/></linearGradient></defs>
+<rect x="3" y="6" width="322" height="100" rx="19" fill="#0a4140"/>
+<rect x="3" y="2" width="322" height="99" rx="19" fill="url(#t)" stroke="#ffedbc" stroke-width="2"/>
+<rect x="10" y="9" width="308" height="85" rx="13" fill="none" stroke="#fffada" opacity=".36"/>
+<g fill="#fffada"><g transform="translate(53 52) rotate(24)"><circle r="23" stroke="#ffe0a2" stroke-width="2.5" fill="none"/><path fill="#ffc962" d="M0-29 8 0 0 29-8 0Z"/><path d="M0-29 0 29-8 0Z"/><circle r="4" fill="#144d50"/></g>
+<path d="m294 22 2 6 6 2-6 2-2 6-2-6-6-2 6-2zM20 70l2 5 5 2-5 1-2 5-2-5-5-1 5-2z" opacity=".8"/>
+<text x="99" y="51" font-size="27" font-family="Georgia,DejaVu Serif,serif" font-weight="bold" letter-spacing="-1">Explore</text>
+<text x="100" y="73" font-size="12" font-family="Arial,DejaVu Sans,sans-serif" letter-spacing="1.2" font-weight="bold">VISIT THE ISLANDS</text></g></svg>
