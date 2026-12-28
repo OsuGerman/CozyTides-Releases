@@ -27,19 +27,22 @@ Minze’s ears twitch just before the float goes under. One quick tug and you’
 
 ## One more cast before dark?
 
-Visit six islands and fill 34 pages of your catch book. Stop at a village shop for fresh bait, watch the weather turn or take a friend out in the rowboat. Bring a favorite catch home to the aquarium.
+Visit six islands and follow clues to find 600 species. Stop at a village shop for fresh bait, watch the weather turn or take a friend out in the rowboat. Bring a favorite catch home to the aquarium.
 
 <a href="docs/images/friends.webp"><img src="docs/images/friends.webp" width="49%" alt="Two friends fishing from the same boat"></a>
 <a href="docs/images/hearth.webp"><img src="docs/images/hearth.webp" width="49%" alt="Warming up at the cottage hearth"></a>
 <a href="docs/images/minze.webp"><img src="docs/images/minze.webp" width="49%" alt="Minze taking a break by the water"></a>
 <a href="docs/images/frost.webp"><img src="docs/images/frost.webp" width="49%" alt="The northern lights above Frost Fjord"></a>
 
-## Harbor post  ·  [What the Tide Brought](https://osugerman.github.io/CozyTides-Releases/tide.html)
+## Harbor post  ·  [Whispers of the Tide](https://osugerman.github.io/CozyTides-Releases/whispers.html)
 
-<a href="https://osugerman.github.io/CozyTides-Releases/tide.html"><img src="docs/tide/tea.webp" width="49%" alt="Tea by the hearth"></a>
-<a href="https://osugerman.github.io/CozyTides-Releases/tide.html#together"><img src="docs/tide/duet.webp" width="49%" alt="A keepsake photo of two friends at the pier"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/whispers.html#fishing"><img src="docs/whispers/whale.webp" width="49%" alt="A whale shark circles the pier at Coral Reef"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/whispers.html#together"><img src="docs/whispers/bench.webp" width="49%" alt="Two friends sitting together in the snow at Frost Fjord"></a>
 
-**0.14.0** brings online lobbies, a carpenter’s catalog of 30 pieces and upgrades, six island records and eight stories that unfold over several visits. Try a crab pot, go magnet fishing or look for the local legend. [Listen to the records](https://osugerman.github.io/CozyTides-Releases/tide.html#records) · [Read the release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.14.0) · [Previous harbor post](https://osugerman.github.io/CozyTides-Releases/light.html)
+**0.17.0** lets you name a fish, let it go and watch for its return. There are 100 species around each island. Try a lighter touch on the reel, help a friend land a heavy catch, or follow a little trail of paw prints to your front door.
+
+[Read the illustrated harbor post](https://osugerman.github.io/CozyTides-Releases/whispers.html) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.17.0) · [Updating from the preview](https://osugerman.github.io/CozyTides-Releases/whispers.html#update) · [Previous issue](https://osugerman.github.io/CozyTides-Releases/tide.html)
+
 
 ## Your first evening
 
@@ -74,6 +77,8 @@ Entpacke das ZIP vollständig in einen eigenen, beschreibbaren Ordner. Starte do
 Öffnet **Mit Freunden** auf beiden PCs. Der Gastgeber wählt **Lobby öffnen**. Der Gast wählt den automatisch angezeigten Steg. Vergleicht den Gastnamen und wählt **Gast hereinlassen**. Ihr könnt über verschiedene Internetanschlüsse spielen. Fürs Heimnetz bleibt die direkte Verbindung über **L** erreichbar.
 
 ## Updates
+
+Wenn du die lokale 0.17.0-Vorschau gespielt hast, brauchst du einmal die [öffentliche Fassung](https://osugerman.github.io/CozyTides-Releases/whispers.html#update) für die neuen Internetstege. Bei älteren öffentlichen Versionen reicht ein Neustart mit Internetverbindung.
 
 Der Starter prüft beim Öffnen, ob es eine neue Ausgabe gibt. Die Datei `Hafenstand.txt` im Release ist dafür gedacht. Du brauchst nur das Windows-ZIP. Bei einer Aktualisierung lädt der Starter das neue Paket und prüft dessen Signatur und Prüfsumme vor der Installation. Ohne Verbindung startet deine vorhandene Version.
 

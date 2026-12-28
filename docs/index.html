@@ -4,11 +4,11 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cozy Tides · A fishing game for one or two</title>
-<meta name="description" content="Fish from a lantern-lit pier, sail to six islands and share a boat with a friend. A free fishing game for Windows, in German.">
+<meta name="description" content="Name a fish and watch it return. Discover 600 species on six islands, catch fish with a friend and build a home by the water. Free on Windows, in German.">
 <meta name="theme-color" content="#092f37">
 <meta property="og:title" content="Cozy Tides · A fishing game for one or two">
 <meta property="og:type" content="website">
-<meta property="og:description" content="Fish from a lantern-lit pier, sail to six islands and share a boat with a friend. A free fishing game for Windows, in German.">
+<meta property="og:description" content="Name a fish and watch it return. Discover 600 species on six islands, catch fish with a friend and build a home by the water. Free on Windows, in German.">
 <meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/images/at-dusk.jpg">
 <meta property="og:image:alt" content="Cozy Tides over a moonlit fishing pier">
 <meta property="og:url" content="https://osugerman.github.io/CozyTides-Releases/">
@@ -52,7 +52,7 @@
 <a href="#islands">Islands</a><a href="#fishing">Fishing</a><a href="#filmstrip">Trailer</a><a href="#crew">Co-op</a><a href="#start">Field guide</a>
 </div>
 <button disabled id="sound" aria-label="Sound off · Harbor sounds" title="Play harbor sounds" aria-pressed="false"><svg><use href="#mute"/></svg><span>Sound off</span></button>
-<a class="news" aria-label="What’s new" href="tide.html"><svg><use href="#mail"/></svg> <span>What’s new</span><i></i></a>
+<a class="news" aria-label="What’s new" href="whispers.html"><svg><use href="#mail"/></svg> <span>What’s new</span><i></i></a>
 <button disabled id="menuButton" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><svg><use href="#menu"/></svg></button>
 </nav></header>
 
@@ -68,14 +68,14 @@
 <div class="hero-copy">
 <h1 class="wordmark waiting"><span aria-hidden="true">Cozy<br>Tides</span><img alt="Cozy Tides" src="images/logo.webp" width="640" height="368" fetchpriority="high" decoding="async"></h1>
 <p>One more cast before dark?</p>
-<p>Fish the waters of six little islands.<br>Save a spot on the pier for a friend.</p>
+<p>Meet 600 fish across six little islands.<br>Save a spot on the pier for a friend.</p>
 <div class="actions">
 <a class="button primary" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#windows"/></svg>Download free</a>
 <a class="movie" id="watch" data-film="0" href="the-long-way-home.mp4"><i><svg><use href="#play"/></svg></i><span>Watch trailer<small>1:00</small></span></a>
 </div>
 <small class="meta">Windows 64-bit <b>·</b> 1–2 players <b>·</b> <a href="#de" aria-label="Game in German · Open the German quick start">Game in German</a></small></div></div>
 <div class="frame rail">
-<a class="post" href="tide.html"><img src="images/post.svg" alt="" width="90" height="75"><span><small>Harbor post &nbsp; / &nbsp; 0.14.0</small>What the Tide Brought</span><svg><use href="#right"/></svg></a>
+<a class="post" href="whispers.html"><img src="images/post.svg" alt="" width="90" height="75"><span><small>Harbor post &nbsp; / &nbsp; 0.17.0</small>Whispers of the Tide</span><svg><use href="#right"/></svg></a>
 <a class="scroll" href="#islands" aria-label="Scroll to explore"><svg viewBox="0 0 30 40"><path d="M15 0v34m-8-7 8 8 8-8"/><path d="m9 15 6 6 6-6" opacity=".55"/></svg></a>
 <div class="times" role="group" aria-label="Change the view from the pier">
 <div class="when"><small>Clover Bay</small><span id="time" aria-live="polite">Golden hour</span></div>
@@ -115,7 +115,7 @@
 <div class="species">
 <h3 id="port" aria-live="polite">Clover Bay</h3>
 <p id="note">Meet Minze by the pier. Three letters lead to the lighthouse in the village.</p>
-<div class="label"><strong>Local fish</strong><button disabled id="ledger" aria-label="Open your website catch book" title="Open the pocket logbook"><svg><use href="#book"/></svg><span id="score">0 of 24 caught</span></button></div>
+<div class="label"><strong>Local fish · a taste of 100</strong><button disabled id="ledger" aria-label="Open your website catch book" title="Open the pocket logbook"><svg><use href="#book"/></svg><span id="score">0 of 24 caught</span></button></div>
 <div class="fish" role="group" aria-label="Discover fish names in English and German"></div>
 <p id="fishnote" aria-live="polite">Pick a fish to see its name in the game.</p>
 <div class="game"><button disabled class="button cast" id="cast"><svg><use href="#hook"/></svg><span>Cast a line</span></button>
@@ -140,7 +140,7 @@
 <section class="crew" id="crew">
 <div class="frame">
 <div class="invite"><span class="overline">Online co-op for two</span><h2>Room for two.</h2>
-<p>Open a pier and your friend can see it from home, even a whole ocean away. Take turns at the fishing spot, share a picnic or snap a photo for your friendship book.</p>
+<p>Open a pier and your friend can see it from home, even a whole ocean away. Offer a hand with the landing net, fish side by side and finish your trip with a picnic. There’s a postcard to take home from each island.</p>
 <a class="link" href="#two">How to join a friend <svg><use href="#right"/></svg></a></div>
 <div class="duet">
 <button disabled data-gallery="7" aria-label="See the fisher’s cottage"><img width="1280" height="720" loading="lazy" fetchpriority="low" src="images/house.webp" alt="The fisher’s cottage on the water"></button>
@@ -151,11 +151,11 @@
 <section class="journal frame" id="post">
 <div class="dispatch">
 <div class="mailprint">
-<a class="photoletter" href="tide.html" aria-label="Read the harbor post"><img src="tide/tea.webp" width="1920" height="1080" loading="lazy" alt="An angler warming up with a mug of tea by the fire"><img class="stamp" src="images/post.svg" alt="" width="90" height="75"></a></div>
-<div class="words"><span class="overline">Harbor post &nbsp; / &nbsp; 0.14.0</span>
-<h2>What the tide brought.</h2>
-<p>Put a record on, pull a chair up to the fire and leave a little room for Minze. Six island tunes, eight stories and a whole cottage to make your own.</p>
-<a class="link" href="tide.html">Read the harbor post <svg><use href="#right"/></svg></a></div>
+<a class="photoletter" href="whispers.html" aria-label="Read the harbor post"><img src="whispers/bench.webp" width="1920" height="1080" loading="lazy" alt="Two friends sharing a bench in Frost Fjord"><img class="stamp" src="images/post.svg" alt="" width="90" height="75"></a></div>
+<div class="words"><span class="overline">Harbor post &nbsp; / &nbsp; 0.17.0</span>
+<h2>Whispers of the Tide.</h2>
+<p>Name a fish and let it go. One morning, it might swim back with its young. Meet 600 species across six islands, or bring a friend along to hold the net.</p>
+<a class="link" href="whispers.html">Read the harbor post <svg><use href="#right"/></svg></a></div>
 </div>
 <div id="photos">
 <div class="albumtitle"><h3>From the island album</h3><span>In-game photographs</span></div>
@@ -175,7 +175,7 @@
 <details open><summary>Getting started</summary><p>Extract the full ZIP into a writable folder and run <strong>CozyTides.exe</strong>. Pick a save slot under <strong lang="de">Spielstände</strong>. Choose <strong lang="de">Ab ans Wasser</strong> to start or <strong lang="de">Weiterspielen</strong> to continue. Open <strong>Hafenhandbuch.html</strong> in the same folder for the illustrated guide, even offline.</p></details>
 <details id="de" lang="de"><summary>Kurzstart auf Deutsch</summary>
 <p>Entpacke die ZIP-Datei vollständig in einen Ordner, in dem du Dateien speichern kannst. Starte dort <strong>CozyTides.exe</strong>. Am Titelbild öffnest du mit <kbd>F1</kbd> oder <kbd>Y</kbd> auf dem Controller die Einführung. Wähle unter <strong>Spielstände</strong> einen der drei Plätze und dann <strong>Ab ans Wasser</strong> oder <strong>Weiterspielen</strong>.</p>
-<p>Wirf mit der <kbd>Leertaste</kbd> aus. Taucht der Schwimmer unter, drück noch einmal. Halte die Taste gedrückt und lass zwischendurch los, um den Zeiger im grünen Feld zu halten. Lass nach dem Fang die Taste los und wähle, was mit dem Fisch geschehen soll.</p>
+<p>Wirf mit der <kbd>Leertaste</kbd> aus. Taucht der Schwimmer unter, drück noch einmal. Halte die Taste gedrückt und lass zwischendurch los, um den Zeiger im grünen Feld zu halten. Lass nach dem Fang die Taste los. Mit <kbd>N</kbd> kannst du einem passenden Fisch einen Namen geben und ihn freilassen. Im Hafenbuch findest du unter <strong>Mein Buch → Ausrüstung</strong> den Naturmodus und die Option <strong>Entspannt angeln</strong>.</p>
 <p>Mit <kbd>W</kbd> gehst du an Land. Suche die goldenen Punkte auf der Karte und sammle dort mit <kbd>E</kbd> Lenes drei Briefe ein. Am Turm im Dorf kannst du dann das Licht entzünden. <kbd>J</kbd> zeigt deine Aufträge und <kbd>K</kbd> die Inselziele. Für die Reise zum Blütenhafen brauchst du außerdem drei erledigte Aufträge und 15 Fänge aus mindestens drei Arten.</p>
 <p>Öffnet auf beiden PCs <strong>Mit Freunden</strong> oder drückt am Steg <kbd>F</kbd>. Einer wählt <strong>Lobby öffnen</strong>. Der andere wählt den Stegnamen, der automatisch erscheint. Vergleicht kurz den Gastnamen und wählt <strong>Gast hereinlassen</strong>. Das klappt über unterschiedliche Anschlüsse, ganz ohne IP-Eingabe.</p>
 <p>Deine Solo-Partien und deine Ausflüge als Gastgeber teilen sich einen Spielstand. Als Gast spielst du mit einem eigenen Spielstand auf deinem PC. Alle Schritte findest du auch offline in der Datei <strong>Hafenhandbuch.html</strong> neben dem Spiel.</p>
@@ -186,11 +186,12 @@
 <details id="two"><summary>Fishing together online</summary><p>Use the same game version on both PCs. Choose <strong lang="de">Mit Freunden</strong> or press <kbd>F</kbd> at the pier. The host picks <strong lang="de">Lobby öffnen</strong>. Tell your friend the name on the sign. It appears automatically in their list, even on a different network.</p>
 <p>Your friend selects the pier. Compare the temporary guest name, then choose <strong lang="de">Gast hereinlassen</strong> to let them in. Open piers are visible to everyone on this version. Only accept someone you know. There is no IP address to type or router port to open.</p>
 <p>The online pier uses a Cloudflare relay. If you both play at home, you can still press <kbd>L</kbd> in this menu for a direct local connection. Solo play works offline.</p>
-<p>Land your catches within six seconds of each other and you’ll both earn 20 extra coins.</p>
+<p>At the same pier or in one boat, press <kbd>,</kbd> to offer the landing net. It helps in the last third of a heavy catch when the line is steady.</p>
 <p>Ready to share a boat? You’ll need a rowboat (<strong lang="de">Ruderboot</strong>) or larger. Open the shipyard (<strong lang="de">Werft</strong>) on the same island. The boat owner presses <kbd>F</kbd> to invite, then the passenger presses <kbd>F</kbd> to accept. The owner steers. Press <kbd>V</kbd> at the helm to stop and fish together.</p>
 <p>To visit a friend’s aquarium, meet at the cottage in Clover Bay. One of you chooses <strong lang="de">Nach Hause</strong> and the other chooses <strong lang="de">Einen Freund besuchen</strong>.</p></details>
-<details><summary>Sound, controls and graphics</summary><p>Open <strong lang="de">Einstellungen</strong> to remap keys and adjust the music or footstep volume. Use <strong lang="de">Anzeige testen</strong> to try a display mode for 15 seconds. Press <kbd>F7</kbd> to cycle graphics presets. Ultra requires DirectX 12 hardware with ray tracing.</p></details>
-<details><summary>Updates and save files</summary><p>The launcher checks for signed updates at startup. Offline, it starts the version you have. Each slot shares your progress across solo play and hosting. When you join as a guest, you have a separate save on your own PC.</p>
+<details><summary>Sound, controls and graphics</summary><p>Open <strong lang="de">Einstellungen</strong> to remap keys and adjust the music or footstep volume. Use <strong lang="de">Anzeige testen</strong> to try a display mode for 15 seconds. Press <kbd>F7</kbd> to cycle graphics presets. In <strong lang="de">Bild abstimmen</strong>, compare water reflections, anti-aliasing, brightness and color in the scene. Hardware ray-traced sun shadows are available on supported PCs.</p></details>
+<details><summary>Updates and save files</summary><p>The launcher checks for signed updates at startup. Close the game and start <strong>CozyTides.exe</strong> again while online to get 0.17.0. Offline, it starts the version you have. Each slot shares your progress across solo play and hosting. When you join as a guest, you have a separate save on your own PC.</p>
+<p>If you played the local 0.17.0 preview, <a href="whispers.html#update">follow the preview instructions</a> to join public piers.</p>
 <p>Find your saves in <code>CozyTides/Saved/SaveGames</code>. When moving an installation, back up the entire <code>Saved</code> folder to keep your photos too.</p>
 <p>The pocket logbook on this page remembers which fish you’ve caught here in your browser. Those catches stay separate from the game.</p></details>
 </div></section>
@@ -204,7 +205,7 @@
 </main>
 <footer><div class="frame"><a class="brand" href="#top"><img width="40" height="44" alt="" src="images/float.svg"> Cozy Tides</a>
 <span>Captured in Unreal Engine 5</span>
-<a href="press.html">Press kit</a><a href="sounds/credits.txt">Sounds</a><a href="tide.html">Update 0.14.0</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
+<a href="press.html">Press kit</a><a href="sounds/credits.txt">Sounds</a><a href="whispers.html">Update 0.17.0</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
 <dialog id="pocketbook" aria-labelledby="booktitle">
 <div class="toolbar"><span id="booktitle">Pocket logbook</span><button disabled aria-label="Close logbook"><svg><use href="#cross"/></svg></button></div>
 <div class="spread"></div>
