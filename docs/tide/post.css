@@ -94,3 +94,8 @@ footer{padding:2.2em 0;font-size:.86em;font-weight:800;flex-wrap:wrap}
 #progress:not([hidden]){display:flex;align-items:center;font-size:.81em;font-variant-numeric:tabular-nums;gap:12px;color:#c1d5ca}
 #point{accent-color:var(--gold);flex:1;min-width:0;height:26px;cursor:pointer}
 #sound:not([controls]){display:none}
+
+#menus figure{margin-top:1.2em}
+#menus figure img{border-radius:8px;cursor:zoom-in}
+#menus figcaption{font:600 .92em/1.5 Book,sans-serif;letter-spacing:normal;max-width:none;padding:.55em 0}
+#together:has(details[open]){align-items:start}
