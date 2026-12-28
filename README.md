@@ -27,18 +27,19 @@ Minze’s ears twitch just before the float goes under. One quick tug and you’
 
 ## One more cast before dark?
 
-Visit six islands and fill a field guide with 24 species. Stop at a village shop for fresh bait, watch the weather turn or take a friend out in the rowboat. Bring a favorite catch home to the aquarium.
+Visit six islands and fill 34 pages of your catch book. Stop at a village shop for fresh bait, watch the weather turn or take a friend out in the rowboat. Bring a favorite catch home to the aquarium.
 
 <a href="docs/images/friends.webp"><img src="docs/images/friends.webp" width="49%" alt="Two friends fishing from the same boat"></a>
 <a href="docs/images/hearth.webp"><img src="docs/images/hearth.webp" width="49%" alt="Warming up at the cottage hearth"></a>
 <a href="docs/images/minze.webp"><img src="docs/images/minze.webp" width="49%" alt="Minze taking a break by the water"></a>
 <a href="docs/images/frost.webp"><img src="docs/images/frost.webp" width="49%" alt="The northern lights above Frost Fjord"></a>
 
-## Harbor post  ·  [A Light for Kleebucht](https://osugerman.github.io/CozyTides-Releases/light.html)
+## Harbor post  ·  [What the Tide Brought](https://osugerman.github.io/CozyTides-Releases/tide.html)
 
-*“Dad, I can see your sail from the window.”*
+<a href="https://osugerman.github.io/CozyTides-Releases/tide.html"><img src="docs/tide/tea.webp" width="49%" alt="Tea by the hearth"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/tide.html#together"><img src="docs/tide/duet.webp" width="49%" alt="A keepsake photo of two friends at the pier"></a>
 
-Three letters lead from the village to the tower. Head ashore in Clover Bay and help Lene light the beacon. [Read the letters](https://osugerman.github.io/CozyTides-Releases/light.html#letters) or [see what changed in 0.13.0](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.13.0).
+**0.14.0** brings online lobbies, a carpenter’s catalog of 30 pieces and upgrades, six island records and eight stories that unfold over several visits. Try a crab pot, go magnet fishing or look for the local legend. [Listen to the records](https://osugerman.github.io/CozyTides-Releases/tide.html#records) · [Read the release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.14.0) · [Previous harbor post](https://osugerman.github.io/CozyTides-Releases/light.html)
 
 ## Your first evening
 
@@ -46,7 +47,7 @@ Three letters lead from the village to the tower. Head ashore in Clover Bay and 
 2. Choose **Ab ans Wasser** to begin or **Weiterspielen** to continue. Press **Space** to cast. Press it again when the float dips. Hold and release to keep the marker in the green zone.
 3. Press **W** to step ashore. Try **E** near a neighbor, **B** for the catch book or **Z** by Minze to give her a treat.
 
-For co-op, both players need the same version on separate PCs. The host opens the pier with **F → Steg öffnen**. The guest uses **Mit IP beitreten** and the host’s IPv4 address. Share it privately. [Connection and boat guide](https://osugerman.github.io/CozyTides-Releases/#two)
+For online co-op, choose **Mit Freunden** on both PCs with the same version. The host selects **Lobby öffnen**. The guest picks the pier that appears automatically. Check the temporary guest name together, then select **Gast hereinlassen**. Open piers are public. Accept only the person you expect. No IP entry or port forwarding needed. [Connection and boat guide](https://osugerman.github.io/CozyTides-Releases/#two)
 
 [Field guide](https://osugerman.github.io/CozyTides-Releases/#start) &nbsp; · &nbsp; [All releases](https://github.com/OsuGerman/CozyTides-Releases/releases) &nbsp; · &nbsp; [Report a bug](https://github.com/OsuGerman/CozyTides-Releases/issues/new) &nbsp; · &nbsp; [Press kit](https://osugerman.github.io/CozyTides-Releases/press.html)
 
@@ -70,7 +71,7 @@ Entpacke das ZIP vollständig in einen eigenen, beschreibbaren Ordner. Starte do
 | **Tab** Rucksack | **L** Ausrüstung und darin **G** für den Weg zum Laden |
 | **F** mit Freunden angeln | **Esc** Hafenbuch und Hauptmenü |
 
-Für einen gemeinsamen Ausflug brauchen beide PCs dieselbe Version. Mit **F** öffnet ihr das Freundesmenü. Der Gastgeber wählt **Steg öffnen** und gibt dem Gast privat seine IPv4-Adresse. Über **Mit IP beitreten** verbindet sich der Gast direkt mit dem Gastgeber (UDP-Port 7777). Landet ihr innerhalb von sechs Sekunden beide einen Fisch, bekommt ihr je 20 Münzen extra.
+Öffnet **Mit Freunden** auf beiden PCs. Der Gastgeber wählt **Lobby öffnen**. Der Gast wählt den automatisch angezeigten Steg. Vergleicht den Gastnamen und wählt **Gast hereinlassen**. Ihr könnt über verschiedene Internetanschlüsse spielen. Fürs Heimnetz bleibt die direkte Verbindung über **L** erreichbar.
 
 ## Updates
 

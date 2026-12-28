@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the Tide Brought · Cozy Tides 0.14.0</title>
+<meta name="description" content="Invite a friend to an online pier, furnish your cottage and hear all six island records in the latest Cozy Tides harbor post.">
+<meta name="theme-color" content="#113c40">
+<meta property="og:title" content="What the Tide Brought · Cozy Tides 0.14.0">
+<meta property="og:type" content="article">
+<meta property="og:description" content="A cottage of your own, six island records and a pier for two.">
+<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/tide/pier.webp">
+<meta property="og:image:alt" content="The cottages and lighthouse of Clover Bay at sunset">
+<meta property="og:url" content="https://osugerman.github.io/CozyTides-Releases/tide.html">
+<link rel="canonical" href="https://osugerman.github.io/CozyTides-Releases/tide.html">
+<link rel="icon" type="image/svg+xml" href="images/float.svg">
+<link rel="preload" href="fonts/Display.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="tide/post.css">
+<script defer src="tide/records.js"></script>
+</head>
+<body>
+<header>
+<nav><a class="brand" href="./"><img src="images/float.svg" alt="" width="44" height="48">Cozy Tides</a>
+<div class="navlinks"><a href="#together">Online co-op</a><a href="#home">Your cottage</a><a href="#records">Listen</a></div>
+<a class="download" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download<span> for Windows</span></a></nav>
+</header>
+<main>
+<section class="cover">
+<img src="tide/pier.webp" fetchpriority="high" alt="Soft sunlight on the pier, lighthouse and glass-roofed homes of Clover Bay">
+<div class="intro"><div class="eyebrow">Harbor post &nbsp; / &nbsp; Update 0.14.0</div>
+<h1>What the<br>tide brought</h1>
+<p>Someone’s knocking at the pier. Put the kettle on and save them a seat.</p>
+<a class="turn" href="#together">Read the post <span>↓</span></a></div>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 35Q199 -10 347 30T770 30T1140 30T1450 30V75H-1Z"/></svg>
+</section>
+<section class="spread" id="together">
+<div class="letter"><div class="eyebrow">A pier for two</div>
+<h2>See you at<br>the water’s edge.</h2>
+<p>Two PCs, two homes, one small boat. Now you can meet online without typing an IP address or changing your router settings.</p>
+<ol>
+<li>Choose <b lang="de">Mit Freunden</b> on both PCs, or press <kbd>F</kbd> at the pier. Use the same game version.</li>
+<li>One player chooses <b lang="de">Lobby öffnen</b>. Tell your friend the name of the pier. It appears in their list automatically.</li>
+<li>Your friend selects the pier. Compare the temporary guest name, then choose <b lang="de">Gast hereinlassen</b>.</li>
+</ol>
+<details><summary>Who can see my pier?</summary><p>Anyone on this version can see an open pier by its temporary name. Only let in the guest you expect. The public list shows no IP addresses. A Cloudflare relay carries the session over encrypted connections. The pier leaves the list while occupied.</p><p>Select <b lang="de">Verbindung beenden und solo spielen</b> to leave. For a direct local connection, use <kbd>L</kbd> in the friends menu. Solo play stays available offline.</p></details>
+</div>
+<div class="stack"><figure class="photo"><img alt="Two friends sitting on a wooden pier with fishing rods" src="tide/duet.webp" loading="lazy"><figcaption>Our first evening in Clover Bay</figcaption><img class="stamp" src="images/post.svg" alt=""></figure>
+<p>Share a picnic, race to catch the smallest fish or help each other land a giant. Open <b lang="de">Erinnerungen → Zu zweit</b> to look back on your time together.</p></div>
+</section>
+<section id="home"><div class="spread reverse">
+<figure class="cottage"><img loading="lazy" src="tide/tea.webp" alt="Warming both hands around a mug of tea beside the fireplace">
+<img loading="lazy" src="tide/window.webp" alt="Minze next to the aquarium in a sunlit room"></figure>
+<div class="letter"><div class="eyebrow">Back at the cottage</div>
+<h2>By the window,<br>or by the fire?</h2>
+<p>Move your favorite chair a little closer to the hearth. Open the house book, put a record on and watch where Minze decides to curl up.</p>
+<p>Browse <b>30 pieces and upgrades</b> at island shops. Press <kbd>U</kbd> in a shop to see the carpenter’s collection, then use <kbd>U</kbd> back home to arrange your furniture. Use <kbd>Q</kbd> and <kbd>R</kbd> to turn a piece.</p>
+<p>Leave room for a winter garden or save for a second home on the water. Your houseboat stays moored just off the terrace.</p>
+</div></div></section>
+<section id="records" class="spread">
+<div class="letter"><div class="eyebrow">The record shelf</div><h2>Six islands.<br>Six little tunes.</h2>
+<p>Land your first fish on an island to bring its record home. Have a listen before you sail.</p>
+<div class="songs" role="group" aria-label="Choose a record">
+<button aria-pressed="true" data-art="pier">Clover Bay</button><button aria-pressed="false" data-art="coast">Blossom Harbor</button>
+<button aria-pressed="false" data-art="trap">Coral Reef</button><button aria-pressed="false" data-art="winter">Frost Fjord</button>
+<button aria-pressed="false" data-art="meadows">Honeymead</button><button aria-pressed="false" data-art="moon">Moonwood</button>
+</div></div>
+<div class="player"><div class="sleeve"><div class="disc"></div><img id="jacket" src="tide/pier.webp" alt=""><span id="side">01</span></div>
+<div class="console"><div><small>Island recording &nbsp; · &nbsp; Preview</small><h3 id="tune" aria-live="polite" lang="de">Fenster zum Hafen</h3></div>
+<button id="play" aria-label="Play preview"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 5 27 16 10 27Z"/></svg></button></div>
+<audio id="sound" controls preload="none" src="tide/record-0.mp3" aria-label="Listen to the selected island recording"></audio>
+<div id="progress" hidden><label for="point" id="clock">0:00</label><input id="point" type="range" min="0" max="29.5" step="0.05" value="0" aria-label="Playback position"><span id="duration">0:30</span></div>
+<noscript><p>Enable JavaScript to switch records.</p></noscript></div>
+</section>
+<section class="field"><div class="eyebrow">Notes from the islands</div><h2>Worth another visit.</h2>
+<div class="prints">
+<article><img loading="lazy" src="tide/fox.webp" alt="A fox approaching an outstretched hand"><h3>A little trust</h3><p>Some visitors take a while to warm up to you. Come back often enough and a shy fox may take food straight from your hand.</p></article>
+<article><img loading="lazy" src="tide/puffer.webp" alt="A spotted pufferfish on its catch card"><h3>The catch book</h3><p>34 pages, six island legends and 120 color markings to discover. Watch the pufferfish swell up or check a crab pot between casts.</p></article>
+<article><img loading="lazy" src="tide/coast.webp" alt="A boat passing beneath a bridge at Blossom Harbor"><h3>Eight island stories</h3><p>A fishing reel, a long-lost letter and the first cup of tea at Aki’s window. Stop by to see how things have changed since your last visit.</p></article>
+</div></section>
+<section class="end"><img src="tide/winter.webp" alt="" loading="lazy"><div><div class="eyebrow">Cozy Tides &nbsp; / &nbsp; 0.14.0</div>
+<h2>Stay for one more cast.</h2><p>Already playing? Start CozyTides.exe to get the signed update.</p>
+<a class="download" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip">Download for Windows</a>
+<small>Free &nbsp; · &nbsp; Windows 64-bit &nbsp; · &nbsp; Game in German</small></div></section>
+</main>
+<footer><a href="./">← Back to Cozy Tides</a><a href="./#de" lang="de">Kurzstart auf Deutsch</a><a href="light.html">Previous post</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.14.0">Release notes ↗</a></footer>
+</body></html>
