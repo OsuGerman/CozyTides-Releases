@@ -1,0 +1,9 @@
+<svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#80c7b1" stroke-width="1.2">
+<defs><pattern id="grid" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 0H90V90"/></pattern>
+<path id="coast" d="M452-125q-30 65-121 78T235 1t-100 53Q25 88 90 170t14 130Q67 334 98 403t128 92q126 40 170 76t173 45"/>
+<g id="rose"><circle r="66"/><circle r="89"/><circle r="93"/><circle r="98"/><circle r="110"/><circle r="102" stroke-dasharray="1 9" stroke-width="7"/><path d="M0-350V350M-350 0H350M-300-300 300 300M-300 300 300-300M-10-10 0-160 10-10 160 0 10 10 0 160-10 10-160 0Z"/><path fill="#80c7b1" d="M0 0-10-10 0-160zM0 0 160 0 10-10zM0 0 0 160 10 10zM0 0-160 0-10 10z"/></g></defs>
+<rect width="900" height="600" fill="url(#grid)" stroke="none"/>
+<g transform="translate(-76 0)"><use href="#coast"/><use href="#coast" x="-14"/><use href="#coast" x="-37"/><use href="#coast" x="-70"/><use href="#coast" x="-87"/><use href="#coast" x="-131"/></g>
+<use href="#rose" transform="translate(705 318) rotate(-23)"/>
+<path stroke-dasharray="6 10" stroke-width="2.5" d="M-20 240C150 104 317 182 302 318S650 498 730 320s-60-210-66-161 121 77 259-53"/>
+</svg>

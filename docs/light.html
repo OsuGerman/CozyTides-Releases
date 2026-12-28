@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" class="plain"><head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Light for Kleebucht · Cozy Tides 0.13.0</title>
+<meta name="description" content="Meet Lene and follow three letters to the lighthouse in Clover Bay.">
+<meta name="theme-color" content="#092f37">
+<meta property="og:title" content="A Light for Kleebucht · Cozy Tides 0.13.0">
+<meta property="og:type" content="article">
+<meta property="og:description" content="Meet Lene and follow three letters to the lighthouse in Clover Bay.">
+<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/images/night-share.jpg">
+<meta property="og:image:alt" content="The lighthouse at Clover Bay in Cozy Tides">
+<meta property="og:url" content="https://osugerman.github.io/CozyTides-Releases/light.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://osugerman.github.io/CozyTides-Releases/light.html">
+<link rel="icon" type="image/svg+xml" href="images/float.svg">
+<link rel="stylesheet" href="tides.css" fetchpriority="high">
+<link rel="preload" href="images/lantern.svg" as="image">
+<link rel="preload" href="images/night.webp" as="image" imagesrcset="images/compact-night.webp 1440w, images/night.webp 2560w" imagesizes="(max-width: 800px) 100vw, max(100vw, 145vh, 1180px)" fetchpriority="high">
+<script src="tides.js" defer></script>
+</head>
+<body id="top" class="edition">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.5 10 3v8H1zm10.4-1.7L23 1v10H11.4zM1 12.5h9v8l-9-1.4zm10.4 0H23V23l-11.6-2.2z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4a1.7 1.7 0 0 1 2.6-1.4l13 8a1.65 1.65 0 0 1 0 2.8l-13 8A1.7 1.7 0 0 1 6 20z"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M2 12h20m-8-7q3 5 8 7-5 2-8 7"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+<symbol id="day" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1V3m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5M18.5 18.5 20 20M4 20l1.5-1.5M18.5 5.5 20 4"/></symbol>
+<symbol id="sunset" viewBox="0 0 24 24"><path d="M7 14a5 5 0 0 1 10 0M12 3v2M1 14h2m18 0h2M4 6l1.5 1.5M18.5 7.5 20 6M2 17h20M6 21h12"/></symbol>
+<symbol id="night" viewBox="0 0 24 24"><path d="M21 15A9.2 9.2 0 0 1 9 3a9.6 9.6 0 1 0 12 12M18 2v6m-3-3h6m-8 4v2m-1-1h2"/></symbol>
+<symbol id="rain" viewBox="0 0 24 24"><path d="M5 15a4.5 4.5 0 1 1 1-9 6.3 6.3 0 0 1 12 1 4.1 4.1 0 1 1 1 8M9 13l-2 4m7-4-4.5 9m7-4-1.5 3"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="3"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="hook" viewBox="0 0 24 24"><path d="M12 1v15a6 6 0 0 1-12 0l0-4 3 3" transform="translate(6 0)"/><circle cx="18" cy="3" r="2" fill="currentColor"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="2.5"/><path d="m3 6 7 6a3 3 0 0 0 4 0l7-6M3 18l6-6m6 0 6 6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="waves" viewBox="0 0 70 14"><path d="M2 5q6-6 11 0t11 0t11 0t11 0t11 0t11 0M13 11q6-6 11 0t11 0t11 0t11 0"/></symbol>
+<symbol id="star" viewBox="0 0 32 40"><path fill="currentColor" stroke="none" d="M16 0 Q17 19 32 20Q17 21 16 40 Q15 21 0 20 Q15 19 16 0"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2zm14-1q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2zm14 0 6 6m-6 0 6-6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main">
+<a class="brand" href="./#top"><img width="42" height="46" alt="" src="images/float.svg"> Cozy Tides</a>
+<div id="links">
+<a href="./#islands">Islands</a><a href="./#fishing">Fishing</a><a href="./#crew">Co-op</a><a href="./#start">Field guide</a>
+</div>
+<button disabled id="sound" aria-label="Sound off · Harbor sounds" title="Play harbor sounds" aria-pressed="false"><svg><use href="#mute"/></svg><span>Sound off</span></button>
+<a class="news" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#windows"/></svg> Download</a>
+<button disabled id="menuButton" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><svg><use href="#menu"/></svg></button>
+</nav></header>
+
+<main id="main">
+<article>
+<div class="story">
+<div class="landscape waiting" aria-hidden="true">
+<img src="images/night.webp" srcset="images/compact-night.webp 1440w, images/night.webp 2560w" sizes="(max-width: 800px) 100vw, max(100vw, 145vh, 1180px)" width="2560" height="1440" fetchpriority="high" decoding="async" alt="">
+<span class="beacon"></span>
+<div class="spray"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="frame">
+<a class="return" href="./"><svg><use href="#right"/></svg>Back to Cozy Tides</a>
+<p class="overline">Harbor post &nbsp; / &nbsp; Update 0.13.0</p>
+<h1>A Light for<br><em>Kleebucht</em></h1>
+<p class="opening">“When Dad came home through the fog, the lighthouse was dark. Three letters tell the story.”</p>
+<span class="signature">Lene, Clover Bay</span>
+</div>
+<svg class="wave" viewBox="0 0 1600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 31 Q165 0 350 32T706 34T1105 29T1610 16V71H-5Z"/><path d="M-5 20Q140-8 350 22T695 23T1095 19T1610 3" fill="none" stroke="currentColor" opacity=".55" stroke-width="1.5"/></svg>
+</div>
+<div class="letterbox frame" id="letters">
+<div class="heading"><span class="overline">The first island</span>
+<h2>Three letters in the fog.</h2></div>
+<p class="lead">Make your first cast, then press <kbd>W</kbd> to step ashore. Look for the golden dots around Clover Bay. Press <kbd>E</kbd> at each spot to collect Lene’s three letters in any order.</p>
+<div class="station">
+<div class="station-copy">
+<p class="overline">A peek inside</p>
+<h3>Open the mail</h3>
+<p>Read the three letters below to light the little lighthouse on this page.</p>
+<noscript><p>Turn on JavaScript to open the letters.</p></noscript>
+<div class="letters" role="group" aria-label="Preview the story">
+<button disabled aria-pressed="false" aria-controls="reading"><img width="112" height="94" alt="" src="images/post.svg"><span>Daughter</span></button>
+<button disabled aria-pressed="false" aria-controls="reading"><img width="112" height="94" alt="" src="images/post.svg"><span>Mother</span></button>
+<button disabled aria-pressed="false" aria-controls="reading"><img width="112" height="94" alt="" src="images/post.svg"><span>Keeper</span></button>
+</div></div>
+<div class="reading" id="reading" aria-live="polite">
+<div class="tower"><img src="images/lantern.svg" alt="" width="640" height="290"><span class="lamp"></span></div>
+<div class="line1">Choose a letter</div><div class="line2">Read an excerpt in English and German.</div>
+<span id="readout">0 of 3 opened</span>
+</div>
+</div>
+<div class="moments">
+<span class="overline">Inside the game &nbsp; / &nbsp; 0.13.0</span>
+<div class="contact">
+<button disabled data-gallery="0" data-photo="journal" aria-label="01 Open the harbor book. Enlarge photo. A map of Clover Bay and Lene’s first note in the harbor book"><img width="576" height="324" loading="lazy" fetchpriority="low" src="images/preview-journal.webp" alt="A map of Clover Bay and Lene’s first note in the harbor book"><span><small>01</small> Open the harbor book</span><svg><use href="#expand"/></svg></button>
+<button disabled data-gallery="1" data-photo="rods" aria-label="02 Browse rods and bait. Enlarge photo. Fishing rods and bait with prices at the shop"><img width="576" height="324" loading="lazy" fetchpriority="low" src="images/preview-rods.webp" alt="Fishing rods and bait with prices at the shop"><span><small>02</small> Browse rods and bait</span><svg><use href="#expand"/></svg></button>
+<button disabled data-gallery="2" data-photo="ashore" aria-label="03 Follow the golden dots. Enlarge photo. An angler on the path into the village"><img width="576" height="324" loading="lazy" fetchpriority="low" src="images/preview-ashore.webp" alt="An angler on the path into the village"><span><small>03</small> Follow the golden dots</span><svg><use href="#expand"/></svg></button>
+<button disabled data-gallery="3" data-photo="beacon" aria-label="04 Light the beacon. Enlarge photo. A lit lighthouse above a lamppost in the evening"><img width="576" height="324" loading="lazy" fetchpriority="low" src="images/preview-beacon.webp" alt="A lit lighthouse above a lamppost in the evening"><span><small>04</small> Light the beacon</span><svg><use href="#expand"/></svg></button>
+</div></div>
+<div class="departure">
+<div class="print">
+<img width="1280" height="720" loading="lazy" fetchpriority="low" src="images/island-1.webp" alt="The cherry trees and red bridge at Blossom Harbor">
+<div class="page"><span>Blossom Harbor <small lang="de">Blütenhafen</small></span></div>
+</div>
+<div class="onward">
+<p class="overline">The first crossing</p>
+<h3>Beyond the bay</h3>
+<p>Bring the letters to the village lighthouse and press <kbd>E</kbd> at the exclamation mark. To open the route, finish 3 orders and land 15 fish from at least 3 species in Clover Bay.</p>
+<p>Check your orders with <kbd>J</kbd>. When you’re ready, press <kbd>M</kbd> to open the map and choose Blossom Harbor. In co-op, the host picks the island.</p>
+<a class="link" href="./#islands">See all six islands <svg><use href="#right"/></svg></a>
+</div></div></div>
+<div class="farewell"><div class="frame">
+<div><h2>Bring the light back.</h2><p>Free for Windows 64-bit &nbsp; · &nbsp; Game in German<br><a class="local-guide" lang="de" href="./#de">Kurzstart auf Deutsch</a></p></div>
+<a class="button primary" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#windows"/></svg>Download free</a>
+</div></div>
+</article></main>
+<footer><div class="frame"><a class="brand" href="#top"><img width="40" height="44" alt="" src="images/float.svg"> Cozy Tides</a>
+<span>Captured in Unreal Engine 5</span>
+<a href="sounds/credits.txt">Sounds</a><a href="./#start">Field guide</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
+<dialog id="album" aria-label="In-game photos">
+<div class="toolbar"><span id="caption" aria-live="polite"></span><button disabled aria-label="Close photo"><svg><use href="#cross"/></svg></button></div>
+<img id="photo" width="1280" height="720" alt="">
+<button disabled class="round back" aria-label="Previous photo"><svg><use href="#right"/></svg></button>
+<button disabled class="round forward" aria-label="Next photo"><svg><use href="#right"/></svg></button>
+</dialog>
+</body></html>
