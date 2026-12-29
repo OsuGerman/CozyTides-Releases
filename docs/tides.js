@@ -134,7 +134,7 @@ function setUpBay(){
 
 // In-game rarity and a matching basic bait for each species (Species in Tides.h).
 const grades=['Common','Uncommon','Rare','Epic','Legendary','Mythic','Celestial'];
-const baits=['Wurm (worm)','Mais (corn)','Garnele (shrimp)','Leuchtwurm (glowworm)'];
+const baits=['worm','corn','shrimp','glowworm'];
 const angling=[
     [[0,0],[1,1],[2,2],[4,3]], [[0,0],[1,1],[3,3],[5,2]],
     [[1,1],[2,2],[3,3],[6,3]], [[1,0],[2,1],[4,2],[6,3]],
@@ -170,7 +170,7 @@ function setUpFishing(){
         });
     }
     function inspect(idx){
-        const [,local,,...species]=islands[island];
+        const [englishPort,local,,...species]=islands[island];
         all('button',fish).forEach((el,j)=>el.setAttribute('aria-pressed',String(j===idx)));
         const german=species[idx].split('|')[1];
         const [rarity,bait]=angling[island][idx];
@@ -182,7 +182,7 @@ function setUpFishing(){
             return text;
         };
         info.append(gameText(german),' · '+grades[rarity]+' · Try '+baits[bait]+'.');
-        byId('fishnote').replaceChildren(info,document.createElement('br'),'Find it in the ',gameText('Fangbuch'),' under “',gameText(local),'”.');
+        byId('fishnote').replaceChildren(info,document.createElement('br'),'Find it in the Catch Book under “'+englishPort+'” (',gameText(local),').');
     }
     function visit(where){
         clearTimeout(biteTimer);
@@ -346,10 +346,10 @@ function setUpGallery(){
     let slide=0;
     const photos=islands.map(([name],i)=>['island-'+i,name]);
     photos.push(['friends','Fishing together in Clover Bay'],['house','The fisher’s cottage'],
-        ['../evening/nap','Minze asleep under a striped awning'],
-        ['../evening/stairs','Ducklings on the new wooden steps'],
-        ['../evening/frost','Snowflakes on a purple jacket at Frost Fjord'],
-        ['../evening/letter','The mail boat passing the lighthouse at night']);
+        ['../fangwind/rowboat','Rowing out into the turquoise shallows'],
+        ['../fangwind/swordfish','A swordfish leaps into the sunlight at Coral Reef'],
+        ['../fangwind/home','Carved records on a shelf overlooking the bay'],
+        ['../fangwind/fire','Two friends warming up by a campfire in the snow']);
     if(!film){
         photos.length=0;
         all('[data-photo]').forEach(button=>photos.push([button.dataset.photo,one('img',button).alt]));
@@ -673,7 +673,7 @@ function evening(){
         .then(release=>{
             const zip=release.assets.find(asset=>asset.name==='CozyTides-Windows.zip');
             if(zip && /^v[0-9.]+$/.test(release.tag_name)&&Number.isSafeInteger(zip.size)){
-                pkg.textContent=release.tag_name+' · '+Math.round(zip.size/1e6)+' MB · Windows 64-bit · German';
+                pkg.textContent=release.tag_name+' · '+Math.round(zip.size/1e6)+' MB · Windows 64-bit · English & German';
             }
         }).catch(()=>{});
 }
