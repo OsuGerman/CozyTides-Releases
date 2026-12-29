@@ -21,22 +21,21 @@ Minze’s ears twitch just before the float goes under. One quick tug and you’
 
 [**Try a cast in your browser**](https://osugerman.github.io/CozyTides-Releases/#fishing) &nbsp; · &nbsp; [Auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) &nbsp; · &nbsp; [Play together](https://osugerman.github.io/CozyTides-Releases/#two)
 
-## [Follow the Line](https://osugerman.github.io/CozyTides-Releases/fangwind.html) &nbsp; · &nbsp; 0.19.0
+## [Evening Light](https://osugerman.github.io/CozyTides-Releases/abendlicht.html) &nbsp; · &nbsp; 0.21.0
 
-A swordfish jumps clear of the water. Give it some slack. When it dives, pick up the line again. A ray might just settle on the sand and wait you out.
+Back in Clover Bay, the shop windows glow under the eaves again. We’ve brought back the colours and shadows of 0.10.0, right down to the fold under the red ribbon on your hat.
 
 <p align="center">
-<a href="https://osugerman.github.io/CozyTides-Releases/fangwind.html#swordfish"><img src="docs/fangwind/swordfish.webp" width="32%" alt="A swordfish leaping at Coral Reef"></a>
-<a href="https://osugerman.github.io/CozyTides-Releases/fangwind.html#home"><img src="docs/fangwind/home.webp" width="32%" alt="Three carved records by the lighthouse"></a>
-<a href="https://osugerman.github.io/CozyTides-Releases/fangwind.html#home"><img src="docs/fangwind/fire.webp" width="32%" alt="Friends warming up after a day in the snow"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/abendlicht.html#compare"><img src="docs/abendlicht/morning.webp" width="32%" alt="Sunrise in Clover Bay"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/abendlicht.html#fishing"><img src="docs/abendlicht/honey.webp" width="32%" alt="A red boat in Honeymead"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/abendlicht.html#update"><img src="docs/abendlicht/lanterns.webp" width="32%" alt="The lanterns of Blossom Harbor"></a>
 </p>
 
-- **At the reel** &nbsp; Watch the float for 15 different encounters. After your first catch, follow a turn with **A** or **D**. You can let a cue go by and still land your fish.
-- **Back at home** &nbsp; Three small carvings on the shelf above the bed grow with your records. Your earlier prints count toward six research sheets at the Shell House.
-- **On a shared pier** &nbsp; Open the Friendship book and choose **Give** to offer a friend some bait. It stays in your bag until they accept.
-- **In English or German** &nbsp; Switch languages at the title screen with **F2** or **X** on an Xbox controller. You can also change it under **Settings → Language**.
+- **At the reel** &nbsp; A shark tips its fin. A ray stirs up sand. Listen to the line and let a swordfish finish its jump. Missing a cue still leaves time to land the fish.
+- **Around the islands** &nbsp; Follow Grandpa’s questions and see the print a fish will leave before making a museum donation. At the shop, equip bait straight from your bag.
+- **With a friend** &nbsp; Start 0.21.0 on both PCs, choose the same pier in the friends menu and confirm the guest name. No IP address is needed.
 
-[**See all 15 fishing encounters**](https://osugerman.github.io/CozyTides-Releases/fangwind.html#guide) · [Release notes in English and German](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.19.0) · [How to update](https://osugerman.github.io/CozyTides-Releases/fangwind.html#update)
+[**Compare the new light**](https://osugerman.github.io/CozyTides-Releases/abendlicht.html#compare) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.21.0) · [Update guide](https://osugerman.github.io/CozyTides-Releases/abendlicht.html#update) · [15 fishing encounters](https://osugerman.github.io/CozyTides-Releases/fangwind.html#guide)
 
 ## One more cast before dark?
 
@@ -72,9 +71,9 @@ Am Heimsteg wartet schon Minze. Pack die Holzrute ein, wirf die Leine aus und bl
 
 [**Für Windows herunterladen**](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip) · [Kurzstart auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) · [Was ist neu?](https://github.com/OsuGerman/CozyTides-Releases/releases/latest)
 
-## Fangwind · 0.19.0
+## Abendlicht · 0.21.0
 
-Ein Schwertfisch springt, ein Aal schlägt zwei Haken und ein Rochen legt sich auf den Grund. Nach dem ersten Fang kannst du bei 15 besonderen Begegnungen mit der Rute mitgehen. Ein verpasster Hinweis kostet keinen zusätzlichen Köder. Im Freundschaftsbuch kannst du unter **Geben** einen Köder teilen.
+Die Farben von 0.10.0 sind zurück. Achte beim Angeln auf die Flosse und den Klang der Rolle. Wenn der Schwertfisch springt, gib ihm etwas Schnur. Am Ladentisch kannst du Köder aus dem Rucksack direkt an die Angel hängen. Im Museum siehst du vor der Spende, welchen Abdruck ein Fisch hinterlässt.
 
 ## Ankommen
 
@@ -93,7 +92,7 @@ Entpacke das ZIP vollständig in einen eigenen, beschreibbaren Ordner. Starte do
 
 ## Updates
 
-Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.19.0.
+Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.21.0.
 
 Der Starter prüft beim Öffnen, ob es eine neue Ausgabe gibt. Die Datei `Hafenstand.txt` im Release ist dafür gedacht. Du brauchst nur das Windows-ZIP. Bei einer Aktualisierung lädt der Starter das neue Paket und prüft dessen Signatur und Prüfsumme vor der Installation. Ohne Verbindung startet deine vorhandene Version.
 

@@ -346,10 +346,10 @@ function setUpGallery(){
     let slide=0;
     const photos=islands.map(([name],i)=>['island-'+i,name]);
     photos.push(['friends','Fishing together in Clover Bay'],['house','The fisher’s cottage'],
-        ['../fangwind/rowboat','Rowing out into the turquoise shallows'],
-        ['../fangwind/swordfish','A swordfish leaps into the sunlight at Coral Reef'],
-        ['../fangwind/home','Carved records on a shelf overlooking the bay'],
-        ['../fangwind/fire','Two friends warming up by a campfire in the snow']);
+        ['../abendlicht/morning','First light in Clover Bay'],
+        ['../abendlicht/honey','A little red boat under the trees in Honeymead'],
+        ['../abendlicht/reef','Clear water and a stone arch at Coral Reef'],
+        ['../abendlicht/lanterns','Lanterns on the bridge at Blossom Harbor']);
     if(!film){
         photos.length=0;
         all('[data-photo]').forEach(button=>photos.push([button.dataset.photo,one('img',button).alt]));
