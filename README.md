@@ -21,17 +21,17 @@ Minze’s ears twitch just before the float goes under. One quick tug and you’
 
 [**Try a cast in your browser**](https://osugerman.github.io/CozyTides-Releases/#fishing) &nbsp; · &nbsp; [Auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) &nbsp; · &nbsp; [Play together](https://osugerman.github.io/CozyTides-Releases/#two)
 
-## [Fishing Reborn](https://osugerman.github.io/CozyTides-Releases/reborn/) · 0.22.0
+## [Evening Bites](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · 0.23.0
 
-A second shadow approaches your float. Leave the bait where it is, or tease it toward the newcomer. When the line pulls tight, lead the rod with your mouse or left stick. Reel, brake and let the fish run.
+A shoal can be on the bait in seconds. A cautious fish might keep you waiting for over a minute. Let the line twitch and watch for the float to dip.
 
-[![A shark turns on Coral Reef](docs/reborn/still-3.webp)](https://osugerman.github.io/CozyTides-Releases/reborn/)
+[![A warm evening on the pier in Clover Bay](docs/evening-bites/pier.webp)](https://osugerman.github.io/CozyTides-Releases/evening-bites/)
 
-- **At the pier** · Press X to play six island casts. Follow petals, scoop up bottles or guide the tip toward a wisp.
-- **With a fly** · Lift the rod and sweep it down for a soft landing.
-- **With a friend** · Launch 0.22.0 on both PCs, open a pier and confirm the guest name.
+- **At the pier** · Turn the mouse wheel to set your range, hold the left mouse button to aim and release to cast. Press Space to repeat that distance.
+- **Beyond the reef** · Follow two humpbacks east of Coral Reef. Keep your distance and let the calf set the pace.
+- **With a friend** · Launch 0.23.0 on both PCs, open a pier and confirm the guest name.
 
-[Try the rod in your browser](https://osugerman.github.io/CozyTides-Releases/reborn/#practice) · [Watch the trailer](https://osugerman.github.io/CozyTides-Releases/reborn/fishing-reborn.mp4) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.22.0)
+[Read the illustrated harbor post](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · [Fishing Reborn trailer](https://osugerman.github.io/CozyTides-Releases/reborn/fishing-reborn.mp4) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.23.0)
 
 ## One more cast before dark?
 
@@ -53,7 +53,7 @@ Earlier letters from the harbor &nbsp; · &nbsp; [An Evening on the Water](https
 **Already playing?** Close the game and open **CozyTides.exe** again while online. The launcher checks the signed update and keeps your saves. Both players need the same version.
 
 1. [Download the Windows ZIP](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip). Extract the entire folder somewhere writable, then open **CozyTides.exe**. The launcher checks for signed updates. You can play offline.
-2. Press **F2** for English, then choose **Start fishing** or **Continue**. Left-click to cast. When the float dips, click again to set the hook. Guide the pearl into the ring. Hold left to reel, right to brake, or release both buttons to give line.
+2. Press **F2** for English, then choose **Start fishing** or **Continue**. Hold the left mouse button to aim and release to cast. When the float dips, click again to set the hook. Guide the pearl into the ring. Hold left to reel, right to brake, or release both buttons to give line.
 3. Press **W** to step ashore. Try **E** near a neighbor, **B** for the catch book or **Z** by Minze to give her a treat.
 
 For online co-op, choose **Play with friends** on both PCs with the same version. The host selects **Open lobby**. The guest picks the pier that appears automatically. Check the temporary guest name together, then select **Let guest in**. Open piers are public. Accept only the person you expect. No IP entry or port forwarding needed. [Connection and boat guide](https://osugerman.github.io/CozyTides-Releases/#two)
@@ -67,15 +67,15 @@ Am Heimsteg wartet schon Minze. Pack die Holzrute ein, wirf die Leine aus und bl
 
 [**Für Windows herunterladen**](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip) · [Kurzstart auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) · [Was ist neu?](https://github.com/OsuGerman/CozyTides-Releases/releases/latest)
 
-## Fishing Reborn · 0.22.0
+## [Abendbiss](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · 0.23.0
 
-Führe die Rute mit der Maus oder dem linken Stick. Mit **X** kannst du auf jeder Insel einen besonderen Wurf ausprobieren. Selbst wenn die Flaschen davontreiben oder die Blüte entwischt, beißt ein Fisch.
+Stell am Steg mit dem Mausrad die Wurfweite ein. Ein Schwarm findet den Köder in wenigen Sekunden. Manchmal zupft ein Fisch aber auch erst nach einer Minute an der Schnur. Warte, bis die Pose abtaucht. Östlich vom Korallenriff kannst du eine Buckelwalmutter und ihr Kalb begleiten.
 
 ## Ankommen
 
 Entpacke das ZIP vollständig in einen eigenen, beschreibbaren Ordner. Starte dort **CozyTides.exe**. Der Startbildschirm bietet drei Spielstände. **F1** oder **Y** am Controller öffnet dort die kurze Einführung. Mit **F2** wechselst du zwischen Deutsch und Englisch. Das **Hafenhandbuch.html** neben dem Spiel lässt sich auch offline öffnen.
 
-Wirf mit **Linksklick** aus und klicke erneut, sobald die Pose abtaucht. Führe den hellen Punkt in den Ring. Mit der linken Maustaste kurbelst du, mit der rechten bremst du. Lass beide los, um Schnur zu geben.
+Halte die **linke Maustaste** zum Zielen, lass zum Werfen los und klicke erneut, sobald die Pose abtaucht. Führe den hellen Punkt in den Ring. Mit der linken Maustaste kurbelst du, mit der rechten bremst du. Lass beide los, um Schnur zu geben.
 
 | Am Steg | Unterwegs |
 | --- | --- |
@@ -88,7 +88,7 @@ Wirf mit **Linksklick** aus und klicke erneut, sobald die Pose abtaucht. Führe 
 
 ## Updates
 
-Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.22.0.
+Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.23.0.
 
 Der Starter prüft beim Öffnen, ob es eine neue Ausgabe gibt. Die Datei `Hafenstand.txt` im Release ist dafür gedacht. Du brauchst nur das Windows-ZIP. Bei einer Aktualisierung lädt der Starter das neue Paket und prüft dessen Signatur und Prüfsumme vor der Installation. Ohne Verbindung startet deine vorhandene Version.
 

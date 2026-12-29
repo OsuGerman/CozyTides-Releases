@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evening Bites · Cozy Tides 0.23.0</title>
+<meta name="description" content="Set your casting distance, follow two humpbacks and watch a wreck come back to life in Cozy Tides 0.23.0.">
+<link rel="canonical" href="https://osugerman.github.io/CozyTides-Releases/evening-bites/">
+<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/evening-bites/pier.webp">
+<meta property="og:title" content="Evening Bites · Cozy Tides 0.23.0">
+<link rel="icon" href="../images/float.svg"><link rel="stylesheet" href="post.css">
+</head><body>
+<header><nav><a href="../" class="brand"><img src="../images/float.svg" width="32" height="38" alt="">Cozy Tides</a><a href="#update">Get the update ↓</a></nav></header>
+<main>
+<section class="cover"><div class="intro"><span class="ink">Harbor post &nbsp; / &nbsp; 0.23.0</span>
+<h1>Evening Bites</h1>
+<p>One cast close to the pier. One just beyond the ripples. Which one will the fish go for?</p></div>
+<figure><img src="pier.webp" fetchpriority="high" alt="Golden evening light falls on the wooden pier, lighthouse and windmill in Clover Bay."><figcaption>Clover Bay, just before sundown</figcaption></figure></section>
+<article>
+<section class="story"><div><span class="ink">At the pier</span><h2>A little farther out</h2>
+<p>Turn the <b>mouse wheel</b> to move your mark by 35 cm at a time. Hold the left mouse button to aim and release to cast. Found a good spot? Tap <kbd>Space</kbd> for the same distance here.</p>
+<p>A shoal might be on the bait in seconds. A wary fish can take over a minute. Let the line tremble. When the float dips, click to set the hook.</p>
+<details><summary>Fine-tune a cast</summary><p>Hold <kbd>Shift</kbd> and scroll to zoom before you aim. Press <kbd>Esc</kbd> to cancel an adjustment or <kbd>Home</kbd> to reset your range. If a fish makes a last run, tap the right mouse button to brake. Ease off as it turns.</p></details></div>
+<figure><img src="aim.webp" loading="lazy" alt="A cast lined up between the reed beds and the lighthouse."><figcaption>One more turn of the wheel</figcaption></figure></section>
+<section class="story reverse"><div><span class="ink">Beyond Coral Reef</span><h2>Two breaths</h2>
+<p>Row east past the rocks and watch the open channel. Sometimes a humpback breaks the surface. Look beside her for a much smaller splash.</p>
+<p>Leave a little water between the boat and the pair. Row alongside them at their pace and see how far they’ll take you.</p></div>
+<figure><img src="pair.webp" loading="lazy" alt="An angler in a small rowing boat spots a whale surfacing beyond the reef."><figcaption>Room for a mother and her calf</figcaption></figure></section>
+<section class="refit"><span class="ink">Blossom Harbor</span><h2>That old wreck by the falls</h2>
+<p>Drift beside it for a while. With each piece of the sea chart you find, the shipwrights make a little more progress. Come back after you’ve recovered the chest and look for a red sail.</p>
+<figure><div class="split" id="split"><img src="before.webp" loading="lazy" alt="The wreck off Blossom Harbor."><img src="after.webp" loading="lazy" alt="A repaired boat with a red and white sail in the same spot.">
+<div class="handle" aria-hidden="true"></div><input aria-label="Reveal the repaired boat" type="range" min="0" max="100" value="44" hidden></div>
+<figcaption><span>Red sail</span><span id="hint">Two visits to the same spot</span><span>Wreck</span></figcaption></figure></section>
+<section class="story"><div><span class="ink">Last light</span><h2>Stay for the fire</h2><p>Invite a friend to your pier. When you’ve had your fill of fishing, sit down together by the fire.</p><p>On your own tonight? Try bottom fishing at your home pier. Leave the rod in peace for a little while. Someone might bring you a cup of tea.</p></div>
+<figure><img loading="lazy" src="friends.webp" alt="Two friends sitting together beside a small campfire."><figcaption>Two warm seats in Clover Bay</figcaption></figure></section>
+</article>
+<section id="update"><span class="ink">Evening Bites · 0.23.0</span><h2>Meet me at the pier</h2><p>Already playing? Close the game and open <b>CozyTides.exe</b> again while online. Both players need the same version to share a pier.</p>
+<a class="download" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip">Download for Windows ↗</a>
+<p class="small">First visit? Extract the ZIP, then start CozyTides.exe. Press F2 at the title screen to switch languages. These photos were taken in the German edition.</p>
+<a href="https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.23.0">Release notes ↗</a></section>
+</main><footer><a href="../reborn/">← Fishing Reborn</a><a href="../">Back to Cozy Tides ↑</a></footer>
+<script>
+const split=document.getElementById('split'),slider=split.querySelector('input');
+function reveal(){split.style.setProperty('--pos',slider.value+'%');slider.setAttribute('aria-valuetext',slider.value+'% repaired boat visible')}
+reveal();slider.hidden=false;split.classList.add('ready');slider.addEventListener('input',reveal);
+document.getElementById('hint').textContent='Slide to compare';
+</script></body></html>
