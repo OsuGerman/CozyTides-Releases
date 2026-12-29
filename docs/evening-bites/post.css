@@ -49,3 +49,11 @@ body{font-size:17px}.brand{font-size:22px}nav,footer{font-size:14px}
 .refit figcaption{font-size:13px}.refit figure,.story figure{padding:6px 6px 12px}
 .cover img{aspect-ratio:1.45}
 }
+
+#touch{scroll-margin:32px}
+.gear details{border-top:1px solid #d5bd98}
+.gear summary{padding:9px 0}
+.gear details[open] summary{color:#91452a}
+.gear p{margin:0 0 16px}
+#touch figure{align-self:center}
+@media(max-width:780px){#touch figure{width:100%}}

@@ -21,17 +21,17 @@ Minze’s ears twitch just before the float goes under. One quick tug and you’
 
 [**Try a cast in your browser**](https://osugerman.github.io/CozyTides-Releases/#fishing) &nbsp; · &nbsp; [Auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) &nbsp; · &nbsp; [Play together](https://osugerman.github.io/CozyTides-Releases/#two)
 
-## [Evening Bites](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · 0.23.0
+## [A Lighter Touch](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · 0.23.1
 
-A shoal can be on the bait in seconds. A cautious fish might keep you waiting for over a minute. Let the line twitch and watch for the float to dip.
+Try a little lift at the ice hole or sweep a glowing float across the water at night. The hint fades away to leave the view clear. If you feel like sitting still, fish will bite just the same.
 
-[![A warm evening on the pier in Clover Bay](docs/evening-bites/pier.webp)](https://osugerman.github.io/CozyTides-Releases/evening-bites/)
+[![A purple butterfly rests on a water lily](docs/evening-bites/lily.webp)](https://osugerman.github.io/CozyTides-Releases/evening-bites/)
 
 - **At the pier** · Turn the mouse wheel to set your range, hold the left mouse button to aim and release to cast. Press Space to repeat that distance.
-- **Beyond the reef** · Follow two humpbacks east of Coral Reef. Keep your distance and let the calf set the pace.
-- **With a friend** · Launch 0.23.0 on both PCs, open a pier and confirm the guest name.
+- **On the line** · A heavy fish can change direction. Keep the bead inside the ring as it turns to gain more line. The relaxed setting keeps the gentler fight.
+- **With a friend** · Launch 0.23.1 on both PCs, open a pier and confirm the guest name.
 
-[Read the illustrated harbor post](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · [Fishing Reborn trailer](https://osugerman.github.io/CozyTides-Releases/reborn/fishing-reborn.mp4) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.23.0)
+[Read the illustrated harbor post](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · [Fishing Reborn trailer](https://osugerman.github.io/CozyTides-Releases/reborn/fishing-reborn.mp4) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.23.1)
 
 ## One more cast before dark?
 
@@ -67,9 +67,9 @@ Am Heimsteg wartet schon Minze. Pack die Holzrute ein, wirf die Leine aus und bl
 
 [**Für Windows herunterladen**](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip) · [Kurzstart auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) · [Was ist neu?](https://github.com/OsuGerman/CozyTides-Releases/releases/latest)
 
-## [Abendbiss](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · 0.23.0
+## [Mit leichter Hand](https://osugerman.github.io/CozyTides-Releases/evening-bites/) · 0.23.1
 
-Stell am Steg mit dem Mausrad die Wurfweite ein. Ein Schwarm findet den Köder in wenigen Sekunden. Manchmal zupft ein Fisch aber auch erst nach einer Minute an der Schnur. Warte, bis die Pose abtaucht. Östlich vom Korallenriff kannst du eine Buckelwalmutter und ihr Kalb begleiten.
+Am Eisloch genügt ein kurzer Lupfer. Auf hoher See senkst du den Blinker und hebst ihn wieder an. Nachts führst du die Leuchtpose von einer Seite zur anderen. Wenn ein großer Fisch im Drill abdreht, folge ihm mit der Perle. Der Kreis hilft dir jetzt auch im Duell.
 
 ## Ankommen
 
@@ -88,7 +88,7 @@ Halte die **linke Maustaste** zum Zielen, lass zum Werfen los und klicke erneut,
 
 ## Updates
 
-Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.23.0.
+Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.23.1.
 
 Der Starter prüft beim Öffnen, ob es eine neue Ausgabe gibt. Die Datei `Hafenstand.txt` im Release ist dafür gedacht. Du brauchst nur das Windows-ZIP. Bei einer Aktualisierung lädt der Starter das neue Paket und prüft dessen Signatur und Prüfsumme vor der Installation. Ohne Verbindung startet deine vorhandene Version.
 
