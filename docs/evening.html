@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>An Evening on the Water · Cozy Tides 0.18.0</title>
+<meta name="description" content="Listen to a shower pass over Clover Bay, follow a duckling home and find a scrap of an old chart. An illustrated letter from Cozy Tides, a fishing game for one or two.">
+<meta name="theme-color" content="#0b343b">
+<link rel="canonical" href="https://osugerman.github.io/CozyTides-Releases/evening.html">
+<meta property="og:url" content="https://osugerman.github.io/CozyTides-Releases/evening.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="An Evening on the Water · Cozy Tides 0.18.0">
+<meta property="og:description" content="A letter from Clover Bay. Follow a lost duckling, listen to the afternoon rain and set out together at sunset.">
+<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/evening/portrait.webp">
+<meta property="og:image:alt" content="Two anglers at sunset with Minze the cat sitting between them">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/float.svg">
+<link rel="preload" href="fonts/Display.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="evening/water.css">
+<script defer src="evening/water.js"></script>
+</head>
+<body>
+<a class="skip" href="#rain">Skip to the letter</a>
+<header><nav class="wrap" aria-label="Harbor post"><a class="brand" href="./"><img src="images/float.svg" width="40" height="44" alt="">Cozy Tides</a>
+<div class="links"><a href="#rain">The weather</a><a href="#ashore">On shore</a><a href="#together">For two</a></div>
+<a class="download" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M1 4 10 2.8v8.4H1zm10.5-1.4L23 1v10.2H11.5zM1 12.7h9v8.5L1 20zm10.5 0H23V23l-11.5-1.6z"/></svg>Download<span> free</span></a>
+</nav></header>
+<main>
+<section class="cover">
+<div class="wrap opening">
+<div class="lead">
+<div class="eyebrow"><span class="star" aria-hidden="true">✦</span> Harbor post <i></i> 0.18.0</div>
+<h1>An Evening<br>on the Water</h1>
+<p>We set the camera on a post and counted to three. Just as the shutter clicked, Minze squeezed in between us.</p>
+<a class="read" href="#rain">Open the letter <b>↓</b></a>
+</div>
+<figure class="print">
+<img class="hero" src="evening/portrait.webp" alt="Two friends in matching straw hats pose with Minze, a small orange cat, on the pier at dusk." width="1536" height="1024" fetchpriority="high">
+<figcaption>Clover Bay &nbsp; · &nbsp; Just before dark</figcaption>
+<img class="seal" src="images/post.svg" alt="" width="90" height="75">
+</figure>
+</div>
+<svg class="waves" width="1560" height="58" viewBox="0 0 1560 58" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 29Q176-6 388 22T773 29T1167 22T1566 15V66H-5Z"/><path d="M-4 18Q155-16 400 12T778 19T1184 14T1566 5" fill="none" stroke="#fbd397" stroke-opacity=".6"/></svg>
+</section>
+<section class="wrap rain" id="rain">
+<div class="intro">
+<div><div class="eyebrow">01 <i></i> At the pier</div><h2>A shower passes.</h2></div>
+<p>You hear it on the roof first. A few drops find their way through the planks. By the time the sun comes out, a sparrow has claimed the puddle by the shop.</p>
+</div>
+<div class="studio">
+<div id="glass" class="glass">
+<img src="evening/shine.webp" width="1440" height="810" alt="Sun breaking through onto a wooden pier and clear turquoise water">
+<div class="wet"><img src="evening/rain.webp" width="1440" height="810" alt="The same pier moments earlier, under rain with little rings on the water"></div>
+<span class="when early">Rain</span><span class="when late">After the rain</span>
+<div class="needle" aria-hidden="true"><span>‹&nbsp; ›</span></div>
+<input type="range" min="0" max="100" value="44" aria-label="Rain over the pier" aria-describedby="hint" id="weather">
+</div>
+<div class="mixer">
+<button type="button" id="listen" aria-pressed="false" disabled><svg aria-hidden="true" viewBox="0 0 30 24"><path d="M2 9v6m5-9v12m5-16v20m5-15v10m5-13v16m5-11v6"/></svg><span>Listen to the pier</span></button>
+<p id="hint">Slide across the picture to hear the rain give way to the waves. Sound starts when you choose.</p>
+</div></div>
+<noscript>Enable JavaScript to move the divider and play the field recordings.</noscript>
+<section class="fish" id="fishing">
+<figure><img src="evening/line.webp" loading="lazy" width="1920" height="1080" alt="A silver arc and a pink petal beside a fishing float at night"><figcaption>A little moonlight on the line</figcaption></figure>
+<figure><img src="evening/catch.webp" loading="lazy" width="1920" height="1080" alt="An angler trying to balance a long shark while Minze looks on"><figcaption>A little more than we expected</figcaption></figure>
+<div><div class="eyebrow">On the line</div><h3>Was that a bite?</h3>
+<p>Some fish taste the bait first. Watch the float, then listen for the reel. When a big one comes over the rail, you might need a step to steady yourself. Keep an eye on Minze, too.</p>
+<a href="./#fishing">Try a cast in your browser →</a></div>
+</section>
+</section>
+<section class="shore" id="ashore">
+<div class="wrap duck">
+<div><div class="eyebrow">02 <i></i> Along the boards</div>
+<h2>Did that crate<br> just chirp?</h2>
+<p>There’s a loose end to one of Lene’s stories. It has two little feet and a very long way down to the sea.</p>
+<div class="steps" role="group" aria-label="Turn the pages of the duckling story">
+<button type="button" aria-pressed="true" data-page="0"><b>1</b> The crate</button>
+<button type="button" aria-pressed="false" data-page="1"><b>2</b> Three steps</button>
+<button type="button" aria-pressed="false" data-page="2"><b>3</b> The bench</button>
+</div></div>
+<figure class="prints">
+<img width="1440" height="810" loading="lazy" src="evening/crate.webp" alt="A duckling peeking out beside a coil of rope" id="duckshot">
+<figcaption aria-live="polite" id="story">Stay a moment by the crate. Someone’s hiding behind the rope.</figcaption>
+</figure>
+</div>
+</section>
+<section class="wrap crossing" id="together">
+<div class="intro">
+<div><div class="eyebrow">03 <i></i> Out on the water</div><h2>Save me a seat.</h2></div>
+<p>One of you takes the oars. The other can fish or reach for a passing crate. When you get back, pour two cups of tea and set the camera timer.</p></div>
+<div class="crew">
+<figure><img width="1920" height="1080" src="evening/slow-boat.webp" alt="Rowing towards the snow-covered cottages of Frost Fjord" loading="lazy"><figcaption>The quiet way through Frost Fjord</figcaption></figure>
+<figure><img width="1920" height="1080" src="evening/friends.webp" alt="Two anglers showing off a fish aboard a lilac houseboat" loading="lazy"><figcaption>The one that didn’t get away</figcaption></figure>
+</div>
+<div class="charts">
+<figure><img loading="lazy" src="evening/wreck.webp" width="1440" height="810" alt="A broken mast among the rocks in Blossom Harbor"></figure>
+<div><div class="eyebrow">A scrap of paper</div><h3>Half a chart is plenty.</h3>
+<p>Find three letters in Clover Bay and take a walk ashore. Open the diary under <strong lang="de">Erinnerungen &amp; Seekarte</strong> when you’re ready to follow the trail.</p>
+<details><summary>A hint for the next stop</summary><p>Drift beside the broken mast at Blossom Harbor. For the next piece, leave the boat behind and try the reef at low tide.</p><a class="clue" href="evening/chart.webp">See the diary page ↗</a></details>
+</div></div>
+</section>
+<section class="notes"><div class="wrap split">
+<div><div class="eyebrow">In your field guide</div><h2>Back in the village</h2><p>New to the islands? The game is in German. These are the words to look for.</p></div>
+<div class="dictionary">
+<details open><summary>Inselreise <span>Island travel</span></summary><p>Each island now shows your progress towards 100 species. The catch book groups the fish into 24 families across all six islands.</p></details>
+<details><summary>Artenbuch <span>Species guide</span></summary><p>Pick a fish and select its bait to see which shop sells it. You can check the route before you set sail.</p></details>
+<details><summary>Inselkarte <span>Island map</span></summary><p>Choose the carpenter to trace a path across the bridges. Mark a neighbor instead and the route follows them through the village.</p></details>
+<details><summary>Spielhilfe <span>Help</span></summary><p>Open the harbor book and pick a topic. Jump from a fishing tip straight to your gear. The illustrated guide beside the game works offline, too.</p></details>
+<details><summary>Mit Freunden <span>Online co-op</span></summary><p>On separate PCs, use the same release. Open a pier and have your friend select its name. Compare the temporary guest name before letting them in. <a href="./#two">See the steps</a>.</p></details>
+</div></div>
+</section>
+<section id="update">
+<div class="wrap final"><div class="eyebrow">Cozy Tides <i></i> 0.18.0</div>
+<h2>One more evening?</h2>
+<p>Already playing? Close the game and start <strong>CozyTides.exe</strong> online to check for a signed update. For a fresh install, extract the entire Windows ZIP before playing. Keep a copy of <strong>CozyTides/Saved</strong> if you move folders.</p>
+<a class="download" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip">Download for Windows &nbsp; ↓</a>
+<small>Free &nbsp; · &nbsp; Windows 64-bit &nbsp; · &nbsp; German game text</small>
+<a class="read" href="https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.18.0">Release notes ↗</a></div>
+</section>
+</main>
+<footer><nav class="wrap" aria-label="More from the harbor"><a href="./">← Cozy Tides</a><a href="sounds/credits.txt">Field recordings</a><a href="whispers.html">Previous letter · 0.17.0</a></nav></footer>
+</body></html>

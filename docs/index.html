@@ -16,10 +16,10 @@
 <link rel="canonical" href="https://osugerman.github.io/CozyTides-Releases/">
 <link rel="icon" type="image/svg+xml" href="images/float.svg">
 <link rel="stylesheet" href="tides.css" fetchpriority="high">
-<link rel="stylesheet" href="evening.css">
+<link rel="stylesheet" href="evening.css?v=water18">
 <link rel="preload" href="images/lantern.svg" as="image">
 <link rel="preload" href="images/sunset.webp" as="image" imagesrcset="images/compact-sunset.webp 1440w, images/sunset.webp 2560w" imagesizes="(max-width: 800px) 100vw, max(100vw, 145vh, 1180px)" fetchpriority="high">
-<script src="tides.js?v=evening" defer></script>
+<script src="tides.js?v=water18" defer></script>
 </head>
 <body id="top" class="voyage">
 <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -52,7 +52,7 @@
 <a href="#islands">Islands</a><a href="#fishing">Fishing</a><a href="#filmstrip">Trailer</a><a href="#crew">Co-op</a><a href="#start">Field guide</a>
 </div>
 <button disabled id="sound" aria-label="Sound off · Harbor sounds" title="Play harbor sounds" aria-pressed="false"><svg><use href="#mute"/></svg><span>Sound off</span></button>
-<a class="news" aria-label="What’s new" href="whispers.html"><svg><use href="#mail"/></svg> <span>What’s new</span><i></i></a>
+<a class="news" aria-label="What’s new" href="evening.html"><svg><use href="#mail"/></svg> <span>What’s new</span><i></i></a>
 <button disabled id="menuButton" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><svg><use href="#menu"/></svg></button>
 </nav></header>
 
@@ -75,7 +75,7 @@
 </div>
 <small class="meta">Windows 64-bit <b>·</b> 1–2 players <b>·</b> <a href="#de" aria-label="Game in German · Open the German quick start">Game in German</a></small></div></div>
 <div class="frame rail">
-<a class="post" href="whispers.html"><img src="images/post.svg" alt="" width="90" height="75"><span><small>Harbor post &nbsp; / &nbsp; 0.17.0</small>Whispers of the Tide</span><svg><use href="#right"/></svg></a>
+<a class="post" href="evening.html"><img src="images/post.svg" alt="" width="90" height="75"><span><small>Harbor post &nbsp; / &nbsp; 0.18.0</small>An Evening on the Water</span><svg><use href="#right"/></svg></a>
 <a class="scroll" href="#islands" aria-label="Scroll to explore"><svg viewBox="0 0 30 40"><path d="M15 0v34m-8-7 8 8 8-8"/><path d="m9 15 6 6 6-6" opacity=".55"/></svg></a>
 <div class="times" role="group" aria-label="Change the view from the pier">
 <div class="when"><small>Clover Bay</small><span id="time" aria-live="polite">Golden hour</span></div>
@@ -151,19 +151,19 @@
 <section class="journal frame" id="post">
 <div class="dispatch">
 <div class="mailprint">
-<a class="photoletter" href="whispers.html" aria-label="Read the harbor post"><img src="whispers/bench.webp" width="1920" height="1080" loading="lazy" alt="Two friends sharing a bench in Frost Fjord"><img class="stamp" src="images/post.svg" alt="" width="90" height="75"></a></div>
-<div class="words"><span class="overline">Harbor post &nbsp; / &nbsp; 0.17.0</span>
-<h2>Whispers of the Tide.</h2>
-<p>Name a fish and let it go. One morning, it might swim back with its young. Meet 600 species across six islands, or bring a friend along to hold the net.</p>
-<a class="link" href="whispers.html">Read the harbor post <svg><use href="#right"/></svg></a></div>
+<a class="photoletter" href="evening.html" aria-label="Read the harbor post"><img src="evening/portrait.webp" width="1536" height="1024" loading="lazy" alt="Minze taking the middle spot in a picture of two friends at the pier"><img class="stamp" src="images/post.svg" alt="" width="90" height="75"></a></div>
+<div class="words"><span class="overline">Harbor post &nbsp; / &nbsp; 0.18.0</span>
+<h2>An Evening on the Water.</h2>
+<p>A shower passes over the pier. Something stirs behind a coil of rope. Follow a lost duckling home, then take a friend out to find the other half of an old chart.</p>
+<a class="link" href="evening.html">Open the letter <svg><use href="#right"/></svg></a><a class="listen-post" href="evening.html#rain"><svg aria-hidden="true"><use href="#volume"/></svg> Listen to the rain</a></div>
 </div>
 <div id="photos">
-<div class="albumtitle"><h3>From the island album</h3><span>In-game photographs</span></div>
+<div class="albumtitle"><h3>A day in pictures</h3><span>Captured in 0.18.0</span></div>
 <div class="albumprints">
-<button disabled data-gallery="8"><img width="720" height="405" src="images/thumb-minze.webp" alt="Minze having a wash at the pier" loading="lazy"><span>Morning wash</span></button>
-<button disabled data-gallery="9"><img width="720" height="405" src="images/thumb-honig.webp" alt="An angler resting on a bench in Honeymead" loading="lazy"><span>Apple country</span></button>
-<button disabled data-gallery="10"><img width="720" height="405" src="images/thumb-frost.webp" alt="The northern lights over Frost Fjord" loading="lazy"><span>After the snow</span></button>
-<button disabled data-gallery="11"><img width="720" height="405" src="images/thumb-hearth.webp" alt="A fire burning in the cottage hearth" loading="lazy"><span>Last log of the night</span></button>
+<button disabled data-gallery="8"><img width="720" height="405" src="evening/nap.webp" alt="Minze asleep under a striped awning" loading="lazy"><span>Five more minutes</span></button>
+<button disabled data-gallery="9"><img width="720" height="405" src="evening/stairs.webp" alt="Ducklings on the new wooden steps" loading="lazy"><span>Learning to climb</span></button>
+<button disabled data-gallery="10"><img width="720" height="405" src="evening/frost.webp" alt="Snowflakes on a purple jacket at Frost Fjord" loading="lazy"><span>The first flakes</span></button>
+<button disabled data-gallery="11"><img width="720" height="405" src="evening/letter.webp" alt="The mail boat passing the lighthouse at night" loading="lazy"><span>The late post</span></button>
 </div></div></section>
 <section id="start" class="guide frame">
 <div class="intro">
@@ -175,13 +175,16 @@
 <details open><summary>Getting started</summary><p>Extract the full ZIP into a writable folder and run <strong>CozyTides.exe</strong>. Pick a save slot under <strong lang="de">Spielstände</strong>. Choose <strong lang="de">Ab ans Wasser</strong> to start or <strong lang="de">Weiterspielen</strong> to continue. Open <strong>Hafenhandbuch.html</strong> in the same folder for the illustrated guide, even offline.</p></details>
 <details id="de" lang="de"><summary>Kurzstart auf Deutsch</summary>
 <p>Entpacke die ZIP-Datei vollständig in einen Ordner, in dem du Dateien speichern kannst. Starte dort <strong>CozyTides.exe</strong>. Am Titelbild öffnest du mit <kbd>F1</kbd> oder <kbd>Y</kbd> auf dem Controller die Einführung. Wähle unter <strong>Spielstände</strong> einen der drei Plätze und dann <strong>Ab ans Wasser</strong> oder <strong>Weiterspielen</strong>.</p>
-<p>Wirf mit der <kbd>Leertaste</kbd> aus. Taucht der Schwimmer unter, drück noch einmal. Halte die Taste gedrückt und lass zwischendurch los, um den Zeiger im grünen Feld zu halten. Lass nach dem Fang die Taste los. Mit <kbd>N</kbd> kannst du einem passenden Fisch einen Namen geben und ihn freilassen. Im Hafenbuch findest du unter <strong>Mein Buch → Ausrüstung</strong> den Naturmodus und die Option <strong>Entspannt angeln</strong>.</p>
-<p>Mit <kbd>W</kbd> gehst du an Land. Suche die goldenen Punkte auf der Karte und sammle dort mit <kbd>E</kbd> Lenes drei Briefe ein. Am Turm im Dorf kannst du dann das Licht entzünden. <kbd>J</kbd> zeigt deine Aufträge und <kbd>K</kbd> die Inselziele. Für die Reise zum Blütenhafen brauchst du außerdem drei erledigte Aufträge und 15 Fänge aus mindestens drei Arten.</p>
+<p>Wirf mit der <kbd>Leertaste</kbd> aus. Taucht der Schwimmer unter, drück noch einmal. Halte die Taste gedrückt und lass zwischendurch los, um den Zeiger im grünen Feld zu halten. Lass nach dem Fang die Taste los. Mit <kbd>N</kbd> kannst du einem passenden Fisch einen Namen geben und ihn freilassen. Im Hafenbuch findest du unter <strong>Insel → Angelstil</strong> den Naturmodus und die Option <strong>Entspannt angeln</strong>.</p>
+<p>Mit <kbd>W</kbd> gehst du an Land. Suche die goldenen Punkte auf der Karte und sammle dort mit <kbd>E</kbd> Lenes drei Briefe ein. Am Turm im Dorf kannst du dann das Licht entzünden. <kbd>J</kbd> zeigt deine Aufträge und <kbd>K</kbd> die Inselziele. Für die Reise zum Blütenhafen genügen nach dem Anzünden zwei der drei Wege <strong>Angeln</strong>, <strong>Helfen</strong> und <strong>Hüter</strong>.</p>
 <p>Öffnet auf beiden PCs <strong>Mit Freunden</strong> oder drückt am Steg <kbd>F</kbd>. Einer wählt <strong>Lobby öffnen</strong>. Der andere wählt den Stegnamen, der automatisch erscheint. Vergleicht kurz den Gastnamen und wählt <strong>Gast hereinlassen</strong>. Das klappt über unterschiedliche Anschlüsse, ganz ohne IP-Eingabe.</p>
 <p>Deine Solo-Partien und deine Ausflüge als Gastgeber teilen sich einen Spielstand. Als Gast spielst du mit einem eigenen Spielstand auf deinem PC. Alle Schritte findest du auch offline in der Datei <strong>Hafenhandbuch.html</strong> neben dem Spiel.</p>
 </details>
 <details><summary>Catching your first fish</summary><p>On the title screen, press <kbd>F1</kbd> (or <kbd>Y</kbd> on a controller) for a quick lesson. At the pier, press <kbd>Space</kbd> to cast. When the float dips, press again to hook the fish. Hold and release to keep the marker in the green zone. Let go after landing the fish, then choose what to do with it. Check the <strong lang="de">Fangbuch</strong> with <kbd>B</kbd>.</p></details>
-<details><summary>Buying rods and bait</summary><p>Visit the island shop to spend your coins. Look for <strong lang="de">Ruten</strong> for rods and <strong lang="de">Köder</strong> for bait. Try corn (<strong lang="de">Mais</strong>) for river perch or shrimp (<strong lang="de">Garnele</strong>) for rainbow trout. Press <kbd>C</kbd> at the pier to change bait.</p></details>
+<details><summary>Buying rods and bait</summary><p>Visit the island shop to spend your coins. Look for <strong lang="de">Ruten</strong> for rods and <strong lang="de">Köder</strong> for bait. Try corn (<strong lang="de">Mais</strong>) for river perch or shrimp (<strong lang="de">Garnele</strong>) for rainbow trout. Choose the bait in the species guide to find its shop. You can switch between gear and shop at the counter.</p></details>
+<details><summary>Maps, shops and the next island</summary>
+<p>Choose <strong lang="de">Inselkarte</strong> in the harbor book. Pick a shop to trace a walking route or follow a neighbor as they move. Use <strong lang="de">Artenbuch</strong> to look up a fish and its bait. Each island has 100 species. The <strong lang="de">Fangbuch</strong> groups them into 24 families.</p>
+<p>Collect the three letters in Clover Bay and light the beacon. Complete any two paths to reach Blossom Harbor. Look under <strong lang="de">Inselziele</strong> for fishing, helping the village and the island guardian.</p></details>
 <details><summary>Exploring on foot</summary><p>Press <kbd>W</kbd> to step off the pier, then use <kbd>WASD</kbd> to walk. Press <kbd>E</kbd> to talk, <kbd>Tab</kbd> for your backpack and <kbd>Esc</kbd> for the harbor book.</p></details>
 <details id="two"><summary>Fishing together online</summary><p>Use the same game version on both PCs. Choose <strong lang="de">Mit Freunden</strong> or press <kbd>F</kbd> at the pier. The host picks <strong lang="de">Lobby öffnen</strong>. Tell your friend the name on the sign. It appears automatically in their list, even on a different network.</p>
 <p>Your friend selects the pier. Compare the temporary guest name, then choose <strong lang="de">Gast hereinlassen</strong> to let them in. Open piers are visible to everyone on this version. Only accept someone you know. There is no IP address to type or router port to open.</p>
@@ -189,9 +192,9 @@
 <p>At the same pier or in one boat, press <kbd>,</kbd> to offer the landing net. It helps in the last third of a heavy catch when the line is steady.</p>
 <p>Ready to share a boat? You’ll need a rowboat (<strong lang="de">Ruderboot</strong>) or larger. Open the shipyard (<strong lang="de">Werft</strong>) on the same island. The boat owner presses <kbd>F</kbd> to invite, then the passenger presses <kbd>F</kbd> to accept. The owner steers. Press <kbd>V</kbd> at the helm to stop and fish together.</p>
 <p>To visit a friend’s aquarium, meet at the cottage in Clover Bay. One of you chooses <strong lang="de">Nach Hause</strong> and the other chooses <strong lang="de">Einen Freund besuchen</strong>.</p></details>
-<details><summary>Sound, controls and graphics</summary><p>Open <strong lang="de">Einstellungen</strong> to remap keys and adjust the music or footstep volume. Use <strong lang="de">Anzeige testen</strong> to try a display mode for 15 seconds. Press <kbd>F7</kbd> to cycle graphics presets. In <strong lang="de">Bild abstimmen</strong>, compare water reflections, anti-aliasing, brightness and color in the scene. Hardware ray-traced sun shadows are available on supported PCs.</p></details>
-<details><summary>Updates and save files</summary><p>The launcher checks for signed updates at startup. Close the game and start <strong>CozyTides.exe</strong> again while online to get 0.17.0. Offline, it starts the version you have. Each slot shares your progress across solo play and hosting. When you join as a guest, you have a separate save on your own PC.</p>
-<p>If you played the local 0.17.0 preview, <a href="whispers.html#update">follow the preview instructions</a> to join public piers.</p>
+<details><summary>Sound, controls and graphics</summary><p>Between casts, press <kbd>Esc</kbd> and choose <strong lang="de">Insel → Angelstil</strong>. <strong lang="de">Naturmodus</strong> clears the meters. <strong lang="de">Entspannt angeln</strong> gives you longer to react.</p><p>Open <strong lang="de">Einstellungen</strong> to remap keys and adjust the music or footstep volume. Use <strong lang="de">Anzeige testen</strong> to try a display mode for 15 seconds. Press <kbd>F7</kbd> to cycle graphics presets. In <strong lang="de">Bild abstimmen</strong>, compare water reflections, anti-aliasing, brightness and color in the scene. Hardware ray-traced sun shadows are available on supported PCs.</p></details>
+<details><summary>Updates and save files</summary><p>The launcher checks for signed updates at startup. Close the game and start <strong>CozyTides.exe</strong> again while online to get 0.18.0. Offline, it starts the version you have. Each slot shares your progress across solo play and hosting. When you join as a guest, you have a separate save on your own PC.</p>
+<p>Moving to another PC? Keep both games closed while you copy your progress. If you have an earlier private preview and need the public build, <a href="evening.html#update">start here</a>.</p>
 <p>Find your saves in <code>CozyTides/Saved/SaveGames</code>. When moving an installation, back up the entire <code>Saved</code> folder to keep your photos too.</p>
 <p>The pocket logbook on this page remembers which fish you’ve caught here in your browser. Those catches stay separate from the game.</p></details>
 </div></section>
@@ -205,7 +208,7 @@
 </main>
 <footer><div class="frame"><a class="brand" href="#top"><img width="40" height="44" alt="" src="images/float.svg"> Cozy Tides</a>
 <span>Captured in Unreal Engine 5</span>
-<a href="press.html">Press kit</a><a href="sounds/credits.txt">Sounds</a><a href="whispers.html">Update 0.17.0</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
+<a href="press.html">Press kit</a><a href="sounds/credits.txt">Sounds</a><a href="evening.html">Update 0.18.0</a><a href="whispers.html">Earlier letters</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
 <dialog id="pocketbook" aria-labelledby="booktitle">
 <div class="toolbar"><span id="booktitle">Pocket logbook</span><button disabled aria-label="Close logbook"><svg><use href="#cross"/></svg></button></div>
 <div class="spread"></div>

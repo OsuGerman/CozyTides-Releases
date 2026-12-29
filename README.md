@@ -21,30 +21,44 @@ Minze’s ears twitch just before the float goes under. One quick tug and you’
 
 [**Try a cast in your browser**](https://osugerman.github.io/CozyTides-Releases/#fishing) &nbsp; · &nbsp; [Auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) &nbsp; · &nbsp; [Play together](https://osugerman.github.io/CozyTides-Releases/#two)
 
+## [An Evening on the Water](https://osugerman.github.io/CozyTides-Releases/evening.html) &nbsp; · &nbsp; 0.18.0
+
+<p align="center">
+<a href="https://osugerman.github.io/CozyTides-Releases/evening.html#rain"><img src="docs/evening/nest.webp" width="32%" alt="A blue sparrow splashing in a puddle beside the shop"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/evening.html#ashore"><img src="docs/evening/stairs.webp" width="32%" alt="Two ducklings testing the new steps"></a>
+<a href="https://osugerman.github.io/CozyTides-Releases/evening.html#together"><img src="docs/evening/friends.webp" width="32%" alt="Two anglers admiring their catch aboard a lilac boat"></a>
+<br>
+<a href="https://osugerman.github.io/CozyTides-Releases/evening.html#rain">Listen to the rain</a> &nbsp; · &nbsp;
+<a href="https://osugerman.github.io/CozyTides-Releases/evening.html#ashore">Find the duckling</a> &nbsp; · &nbsp;
+<a href="https://osugerman.github.io/CozyTides-Releases/evening.html#together">Take a friend</a>
+</p>
+
+The rain has stopped. A sparrow is taking a bath by the shop, the boards are still wet, and something under that crate just peeped. Start in Clover Bay and see where three letters take you.
+
+- **From the pier** &nbsp; Watch the fish test your bait. A heavy catch can throw you off balance. Keep an eye on Minze when it does.
+- **In the village** &nbsp; Pick a bait in the species guide to find its shop. Follow the map across the bridges. Every island now shows how many of its 100 species you’ve caught.
+- **Out at sea** &nbsp; Follow an old chart from a broken mast to the ice. Take turns spotting driftwood along the way. Your passenger can bring it aboard with **E** or **A**.
+
+[**Read the illustrated harbor post**](https://osugerman.github.io/CozyTides-Releases/evening.html) · [Release notes in English and German](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.18.0) · [How to update](https://osugerman.github.io/CozyTides-Releases/evening.html#update)
+
+## One more cast before dark?
+
+Visit six islands and follow clues to find 600 species. Give your favorite fish a name and let it go. One evening you might meet again.
+
 <p align="center">
 <a href="https://osugerman.github.io/CozyTides-Releases/#islands"><img src="docs/images/ports.svg" width="94%" alt="From left to right — Clover Bay, Blossom Harbor, Coral Reef, Frost Fjord, Honeymead and Moonwood"></a>
 </p>
 
-## One more cast before dark?
+<a href="docs/evening/nap.webp"><img src="docs/evening/nap.webp" width="49%" alt="Minze taking a nap under the awning"></a>
+<a href="docs/evening/ice.webp"><img src="docs/evening/ice.webp" width="49%" alt="A chest tucked into an ice cave"></a>
+<a href="docs/evening/slow-boat.webp"><img src="docs/evening/slow-boat.webp" width="49%" alt="Rowing towards the cottages of Frost Fjord"></a>
+<a href="docs/evening/letter.webp"><img src="docs/evening/letter.webp" width="49%" alt="The mail boat passing the lighthouse"></a>
 
-Visit six islands and follow clues to find 600 species. Stop at a village shop for fresh bait, watch the weather turn or take a friend out in the rowboat. Bring a favorite catch home to the aquarium.
-
-<a href="docs/images/friends.webp"><img src="docs/images/friends.webp" width="49%" alt="Two friends fishing from the same boat"></a>
-<a href="docs/images/hearth.webp"><img src="docs/images/hearth.webp" width="49%" alt="Warming up at the cottage hearth"></a>
-<a href="docs/images/minze.webp"><img src="docs/images/minze.webp" width="49%" alt="Minze taking a break by the water"></a>
-<a href="docs/images/frost.webp"><img src="docs/images/frost.webp" width="49%" alt="The northern lights above Frost Fjord"></a>
-
-## Harbor post  ·  [Whispers of the Tide](https://osugerman.github.io/CozyTides-Releases/whispers.html)
-
-<a href="https://osugerman.github.io/CozyTides-Releases/whispers.html#fishing"><img src="docs/whispers/whale.webp" width="49%" alt="A whale shark circles the pier at Coral Reef"></a>
-<a href="https://osugerman.github.io/CozyTides-Releases/whispers.html#together"><img src="docs/whispers/bench.webp" width="49%" alt="Two friends sitting together in the snow at Frost Fjord"></a>
-
-**0.17.0** lets you name a fish, let it go and watch for its return. There are 100 species around each island. Try a lighter touch on the reel, help a friend land a heavy catch, or follow a little trail of paw prints to your front door.
-
-[Read the illustrated harbor post](https://osugerman.github.io/CozyTides-Releases/whispers.html) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.17.0) · [Updating from the preview](https://osugerman.github.io/CozyTides-Releases/whispers.html#update) · [Previous issue](https://osugerman.github.io/CozyTides-Releases/tide.html)
-
+Earlier letters from the harbor &nbsp; · &nbsp; [Whispers of the Tide](https://osugerman.github.io/CozyTides-Releases/whispers.html) &nbsp; · &nbsp; [What the Tide Brought](https://osugerman.github.io/CozyTides-Releases/tide.html)
 
 ## Your first evening
+
+**Already playing?** Close the game and open **CozyTides.exe** again while online. The launcher checks the signed update and keeps your saves. Both players need the same version.
 
 1. [Download the Windows ZIP](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip). Extract the entire folder somewhere writable, then open **CozyTides.exe**. The launcher checks for signed updates. You can play offline.
 2. Choose **Ab ans Wasser** to begin or **Weiterspielen** to continue. Press **Space** to cast. Press it again when the float dips. Hold and release to keep the marker in the green zone.
@@ -78,7 +92,7 @@ Entpacke das ZIP vollständig in einen eigenen, beschreibbaren Ordner. Starte do
 
 ## Updates
 
-Wenn du die lokale 0.17.0-Vorschau gespielt hast, brauchst du einmal die [öffentliche Fassung](https://osugerman.github.io/CozyTides-Releases/whispers.html#update) für die neuen Internetstege. Bei älteren öffentlichen Versionen reicht ein Neustart mit Internetverbindung.
+Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.18.0. Wer schon mit der identischen Fassung aus **Landgang** spielt, kann direkt weiterspielen.
 
 Der Starter prüft beim Öffnen, ob es eine neue Ausgabe gibt. Die Datei `Hafenstand.txt` im Release ist dafür gedacht. Du brauchst nur das Windows-ZIP. Bei einer Aktualisierung lädt der Starter das neue Paket und prüft dessen Signatur und Prüfsumme vor der Installation. Ohne Verbindung startet deine vorhandene Version.
 

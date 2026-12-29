@@ -346,8 +346,10 @@ function setUpGallery(){
     let slide=0;
     const photos=islands.map(([name],i)=>['island-'+i,name]);
     photos.push(['friends','Fishing together in Clover Bay'],['house','The fisher’s cottage'],
-        ['minze','Minze washing up on the pier'],['honig','A quiet bench in Honeymead'],
-        ['frost','The northern lights over Frost Fjord'],['hearth','A fire at the cottage']);
+        ['../evening/nap','Minze asleep under a striped awning'],
+        ['../evening/stairs','Ducklings on the new wooden steps'],
+        ['../evening/frost','Snowflakes on a purple jacket at Frost Fjord'],
+        ['../evening/letter','The mail boat passing the lighthouse at night']);
     if(!film){
         photos.length=0;
         all('[data-photo]').forEach(button=>photos.push([button.dataset.photo,one('img',button).alt]));
