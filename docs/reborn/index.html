@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fishing Reborn · Cozy Tides 0.22.0</title>
+<meta name="description" content="Cast a fly in Clover Bay, turn a shark on the reef and try the new rod movement in your browser. The December fishing journal from Cozy Tides.">
+<meta property="og:image" content="https://osugerman.github.io/CozyTides-Releases/reborn/still-3.webp">
+<meta name="theme-color" content="#103f40"><link rel="icon" href="../images/float.svg"><link rel="stylesheet" href="water.css">
+<script defer src="water.js"></script></head>
+<body>
+<header><nav><a class="brand" href="../"><img src="../images/float.svg" width="32" height="42" alt="">Cozy Tides</a><a href="#studio">Rod lessons</a><a href="#update">Save guide</a><a class="get" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip">Download <span>for Windows</span> ↓</a></nav></header>
+<main>
+<section class="sunrise">
+ <div class="page intro"><div>
+ <small><i></i>Harbor post &nbsp; / &nbsp; 0.22.0</small>
+ <h1>Fishing<br><em>Reborn.</em></h1>
+ <p>The float dips. A fin breaks the surface. For just a second, let the fish lead.</p>
+ <a href="#practice" class="under">Try the new rod <span>↘</span></a>
+ </div>
+ <figure><div class="print"><video id="film" controls playsinline preload="none" poster="still-0.webp" aria-label="Fishing Reborn gameplay trailer. Water and shore sounds, no speech." src="fishing-reborn.mp4"></video><button id="play" aria-label="Play the trailer"><svg viewBox="0 0 32 32"><path d="M10 6 26 16 10 26Z"/></svg></button></div><figcaption><b>Thirty seconds on the water</b> <span>Game footage · 00:30</span></figcaption><img class="stamp" src="../images/post.svg" alt=""></figure>
+ </div>
+ <svg class="waves" viewBox="0 0 1440 62" preserveAspectRatio="none" aria-hidden="true"><path fill="#317274" d="M0 26 Q180 46 387 27T767 31T1160 19T1440 32V62H0Z"/><path fill="#fbf1db" d="M0 38 Q156 65 376 41T780 40T1199 34T1440 40V62H0Z"/></svg>
+</section>
+<section class="page practice" id="practice">
+ <div class="pool"><img class="swimmer" alt="" src="../images/fish-2.webp">
+ <svg id="rod" tabindex="0" role="group" aria-label="Rod practice. Move the dot into the open ring with your pointer, touch or arrow keys." viewBox="-125 -125 250 250">
+ <circle r="111" class="groove"/><circle r="101" class="rim"/><circle r="101" class="gold" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90)"/>
+ <g class="tide"><path d="M-78 7q12-8 26 0t26 0t26 0t26 0t26 0t26 0 M-61 16q12-8 24 0t24 0t24 0t24 0t24 0"/></g>
+ <path id="line" d="M0 100 Q0 50 0 0"/><g id="aim" transform="translate(0,-62)"><circle r="23"/><circle r="28"/></g><circle id="pin" r="7"/>
+ </svg><span id="score">01 / 03</span></div>
+ <div><small>At the pier &nbsp; / &nbsp; Try it here</small><h2>Follow the ring.</h2><p>Guide the pearl into the ring and stay there for a breath. Use the mouse, arrow keys or a fingertip. Take as long as you like.</p>
+ <p class="note" aria-live="polite" id="cue">Lift the tip. Let the line unroll.</p>
+ <button class="under" id="reset">Start over ↺</button></div>
+</section>
+<section class="lessons" id="studio"><div class="page">
+<small>From the angler’s notebook</small><h2>Read the water.</h2>
+<div class="studies">
+<div class="tabs">
+<button data-show="0" aria-pressed="true"><span>01</span>Lay down a fly</button>
+<button data-show="1" aria-pressed="false"><span>02</span>Turn a shark</button>
+<button data-show="2" aria-pressed="false"><span>03</span>Follow a ghost</button>
+<p id="tip" aria-live="polite">Lift the tip, then sweep it down. If your first cast falls short, try the motion again as the fly drifts.</p>
+</div>
+<video id="study" muted loop playsinline controls preload="none" poster="still-2.webp" aria-label="Fly casting in Clover Bay" src="study-0.mp4"></video></div>
+</div></section>
+<section class="page island"><div><small>Six islands &nbsp; / &nbsp; Six ways to cast</small><h2>What drifts by?</h2>
+<p>Press <kbd>X</kbd> at the pier. In Clover Bay, ease your net under two bottles. In Blossom Harbor, draw an arc with a falling flower. Miss one? The fish will still bite.</p><p>Listen for three echoes on Coral Reef. Lift and dip the rod in Frost Fjord, catch drops of honey in Honeymead and follow a flicker of light in Moonwood.</p>
+</div><figure><img src="still-1.webp" alt="Scooping a drifting bottle in Clover Bay" loading="lazy" width="1280" height="720"><figcaption>A little post from the bay. <span>Special cast · 01</span></figcaption></figure></section>
+<section class="page notes" id="update"><small>Before your next trip</small><h2>Back to your pier.</h2>
+<details open><summary>How do I update?</summary><p>Close the game. With your PC online, run <strong>CozyTides.exe</strong> again. The launcher checks for a signed update. To fish together, you both need 0.22.0. Open the friends menu and pick the same pier.</p></details>
+<details><summary>Where are my saves?</summary><p>Close the game and back up <code>%LOCALAPPDATA%\CozyTides\Hafen</code> as well as your old <code>CozyTides\Saved</code> folder. For a fresh manual install, copy the old Saved folder into the new installation before the first launch. Existing slots in your personal harbor take priority. Visit each album to bring its photographs over. Keep the originals until you’ve checked every slot.</p></details>
+<details><summary>How do I play with less on screen?</summary><p>In the Harbor Book, choose your fishing style. Nature Mode hides the guide during the fight. Relaxed fishing lets the reel give line for you. You can combine them.</p></details>
+</section>
+</main><footer><div class="page"><a href="../">← Back to Cozy Tides</a><a href="../abendlicht.html">Previous letter · Evening Light</a><a href="../sounds/credits.txt">Field recordings</a></div></footer>
+</body></html>

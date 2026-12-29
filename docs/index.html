@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="evening.css?v=water18">
 <link rel="preload" href="images/lantern.svg" as="image">
 <link rel="preload" href="images/sunset.webp" as="image" imagesrcset="images/compact-sunset.webp 1440w, images/sunset.webp 2560w" imagesizes="(max-width: 800px) 100vw, max(100vw, 145vh, 1180px)" fetchpriority="high">
-<script src="tides.js?v=evening21" defer></script>
+<script src="tides.js?v=reborn22" defer></script>
 </head>
 <body id="top" class="voyage">
 <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -52,7 +52,7 @@
 <a href="#islands">Islands</a><a href="#fishing">Fishing</a><a href="#filmstrip">Trailer</a><a href="#crew">Co-op</a><a href="#start">Field guide</a>
 </div>
 <button disabled id="sound" aria-label="Sound off · Harbor sounds" title="Play harbor sounds" aria-pressed="false"><svg><use href="#mute"/></svg><span>Sound off</span></button>
-<a class="news" aria-label="What’s new" href="abendlicht.html"><svg><use href="#mail"/></svg> <span>What’s new</span><i></i></a>
+<a class="news" aria-label="What’s new" href="reborn/"><svg><use href="#mail"/></svg> <span>What’s new</span><i></i></a>
 <button disabled id="menuButton" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><svg><use href="#menu"/></svg></button>
 </nav></header>
 
@@ -68,14 +68,14 @@
 <div class="hero-copy">
 <h1 class="wordmark waiting"><span aria-hidden="true">Cozy<br>Tides</span><img alt="Cozy Tides" src="images/logo.webp" width="640" height="368" fetchpriority="high" decoding="async"></h1>
 <p>One more cast before dark?</p>
-<p>Meet 600 fish across six little islands.<br>Save a spot on the pier for a friend.</p>
+<p>Feel the line pull. Follow the fin.<br>Six islands, 600 fish and room for a friend.</p>
 <div class="actions">
 <a class="button primary" href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><svg><use href="#windows"/></svg>Download free</a>
-<a class="movie" id="watch" data-film="0" href="the-long-way-home.mp4"><i><svg><use href="#play"/></svg></i><span>Watch trailer<small>1:00</small></span></a>
+<a class="movie" id="watch" data-film="0" href="reborn/fishing-reborn.mp4"><i><svg><use href="#play"/></svg></i><span>Watch trailer<small>0:30</small></span></a>
 </div>
 <small class="meta">Windows 64-bit <b>·</b> 1–2 players <b>·</b> <a href="#de" aria-label="English and German · Open the German quick start">English &amp; German</a></small></div></div>
 <div class="frame rail">
-<a class="post" href="abendlicht.html"><img src="images/post.svg" alt="" width="90" height="75"><span><small>Harbor post &nbsp; / &nbsp; 0.21.0</small>Evening Light</span><svg><use href="#right"/></svg></a>
+<a class="post" href="reborn/"><img src="images/post.svg" alt="" width="90" height="75"><span><small>Harbor post &nbsp; / &nbsp; 0.22.0</small>Fishing Reborn</span><svg><use href="#right"/></svg></a>
 <a class="scroll" href="#islands" aria-label="Scroll to explore"><svg viewBox="0 0 30 40"><path d="M15 0v34m-8-7 8 8 8-8"/><path d="m9 15 6 6 6-6" opacity=".55"/></svg></a>
 <div class="times" role="group" aria-label="Change the view from the pier">
 <div class="when"><small>Clover Bay</small><span id="time" aria-live="polite">Golden hour</span></div>
@@ -125,17 +125,17 @@
 </section>
 <section class="cinema" id="filmstrip">
 <div class="frame"><div class="filmheading">
-<div><span class="overline">Gameplay trailer</span><h2>The long way home.</h2></div>
-<a href="the-long-way-home.mp4" data-film="0" class="movie"><i><svg><use href="#play"/></svg></i><span>Play from the start<small>1:00</small></span></a>
+<div><span class="overline">Gameplay trailer</span><h2>Fishing Reborn.</h2></div>
+<a href="reborn/fishing-reborn.mp4" data-film="0" class="movie"><i><svg><use href="#play"/></svg></i><span>Play from the start<small>0:30</small></span></a>
 </div>
 <div class="chapters">
-<a href="the-long-way-home.mp4#t=4" data-film="4"><span class="still"><img src="images/chapter-0.webp" width="720" height="405" loading="lazy" alt="An angler holding a rainbow trout"><em><svg><use href="#play"/></svg>0:04</em></span><strong>From bite to catch</strong></a>
-<a href="the-long-way-home.mp4#t=18" data-film="18"><span class="still"><img src="images/chapter-1.webp" width="720" height="405" loading="lazy" alt="A fox family in Blossom Harbor"><em><svg><use href="#play"/></svg>0:18</em></span><strong>Meet the locals</strong></a>
-<a href="the-long-way-home.mp4#t=31" data-film="31"><span class="still"><img src="images/chapter-2.webp" width="720" height="405" loading="lazy" alt="Two anglers on deck in Clover Bay"><em><svg><use href="#play"/></svg>0:31</em></span><strong>Share a boat</strong></a>
-<a href="the-long-way-home.mp4#t=39" data-film="39"><span class="still"><img src="images/chapter-3.webp" width="720" height="405" loading="lazy" alt="An angler warming up by the fireplace"><em><svg><use href="#play"/></svg>0:39</em></span><strong>Back at the cottage</strong></a>
+<a href="reborn/fishing-reborn.mp4#t=5" data-film="5"><span class="still"><img src="reborn/still-1.webp" width="1280" height="720" loading="lazy" alt="A little net follows a bottle in Clover Bay"><em><svg><use href="#play"/></svg>0:05</em></span><strong>Bottles in the bay</strong></a>
+<a href="reborn/fishing-reborn.mp4#t=9" data-film="9"><span class="still"><img src="reborn/still-2.webp" width="1280" height="720" loading="lazy" alt="The rod tip rises on a fly cast"><em><svg><use href="#play"/></svg>0:09</em></span><strong>A soft landing</strong></a>
+<a href="reborn/fishing-reborn.mp4#t=13" data-film="13"><span class="still"><img src="reborn/still-3.webp" width="1280" height="720" loading="lazy" alt="A shark cuts through the turquoise shallows"><em><svg><use href="#play"/></svg>0:13</em></span><strong>A shark turns</strong></a>
+<a href="reborn/fishing-reborn.mp4#t=21" data-film="21"><span class="still"><img src="reborn/still-4.webp" width="1280" height="720" loading="lazy" alt="An angler lands a trout at Moonwood"><em><svg><use href="#play"/></svg>0:21</em></span><strong>The Moonwood catch</strong></a>
 </div>
-<div class="screenings"><p>Choose a scene to jump straight in.</p>
-<a class="link" data-tour href="heimathafen.mp4"><svg><use href="#play"/></svg>Six islands in 24 seconds</a></div>
+<div class="screenings"><p><a class="link" href="reborn/">Practice the new cast ↗</a></p>
+<a class="link" href="the-long-way-home.mp4">Original trailer ↗</a><a class="link" data-tour href="heimathafen.mp4"><svg><use href="#play"/></svg>Six islands in 24 seconds</a></div>
 </div></section>
 <section class="crew" id="crew">
 <div class="frame">
@@ -151,11 +151,11 @@
 <section class="journal frame" id="post">
 <div class="dispatch">
 <div class="mailprint">
-<a class="photoletter" href="abendlicht.html" aria-label="Read the harbor post"><img src="abendlicht/morning.webp" width="1440" height="810" loading="lazy" alt="The first light of day over the lighthouse and shop in Clover Bay"><img class="stamp" src="images/post.svg" alt="" width="90" height="75"></a></div>
-<div class="words"><span class="overline">Harbor post &nbsp; / &nbsp; 0.21.0</span>
-<h2>Evening Light.</h2>
-<p>Watch the lamps come on across the bay. The colours of 0.10.0 are back, and there’s more to feel at the end of the line. Watch for a turning fin and listen for the reel.</p>
-<a class="link" href="abendlicht.html">Compare the light <svg><use href="#right"/></svg></a><a class="listen-post" href="evening.html#rain"><svg aria-hidden="true"><use href="#volume"/></svg> Listen to the rain</a></div>
+<a class="photoletter" href="reborn/" aria-label="Read the harbor post"><img src="reborn/still-4.webp" width="1280" height="720" loading="lazy" alt="An angler at Moonwood holding a blue trout"><img class="stamp" src="images/post.svg" alt="" width="90" height="75"></a></div>
+<div class="words"><span class="overline">Harbor post &nbsp; / &nbsp; 0.22.0</span>
+<h2>Fishing Reborn.</h2>
+<p>A tiny fly lands on the surface. A fin cuts across the reef. Learn when to brake, when to reel and when to let the line run. Try the new island casts, from floating bottles to a wandering wisp.</p>
+<a class="link" href="reborn/">See how to fish <svg><use href="#right"/></svg></a><a class="listen-post" href="evening.html#rain"><svg aria-hidden="true"><use href="#volume"/></svg> Listen to the rain</a></div>
 </div>
 <div id="photos">
 <div class="albumtitle"><h3>A day in pictures</h3><span>Captured in 0.21.0</span></div>
@@ -175,12 +175,12 @@
 <details open><summary>Getting started</summary><p>Extract the full ZIP into a writable folder and run <strong>CozyTides.exe</strong>. Press <kbd>F2</kbd> or <kbd>X</kbd> on an Xbox controller at the title screen to switch from German to English. Choose a slot under <strong>Save slots</strong>, then <strong>Start fishing</strong> or <strong>Continue</strong>. The illustrated <strong>English-guide.html</strong> in your game folder works offline.</p></details>
 <details id="de" lang="de"><summary>Kurzstart auf Deutsch</summary>
 <p>Entpacke die ZIP-Datei vollständig in einen Ordner, in dem du Dateien speichern kannst. Starte dort <strong>CozyTides.exe</strong>. Mit <kbd>F2</kbd> wechselst du zwischen Deutsch und Englisch. Am Titelbild öffnest du mit <kbd>F1</kbd> oder <kbd>Y</kbd> auf dem Controller die Einführung. Wähle unter <strong>Spielstände</strong> einen der drei Plätze und dann <strong>Ab ans Wasser</strong> oder <strong>Weiterspielen</strong>.</p>
-<p>Wirf mit der <kbd>Leertaste</kbd> aus. Taucht der Schwimmer unter, drück noch einmal. Halte die Taste gedrückt und lass zwischendurch los, um den Zeiger im grünen Feld zu halten. Nach dem ersten Fang kannst du mit <kbd>A</kbd> und <kbd>D</kbd> einer Wende folgen. Lass nach dem Fang die Taste los. Mit <kbd>N</kbd> kannst du einem passenden Fisch einen Namen geben und ihn freilassen. Im Hafenbuch findest du unter <strong>Insel → Angelstil</strong> den Naturmodus und die Option <strong>Entspannt angeln</strong>.</p>
+<p>Wirf mit Linksklick aus. Wenn die Pose abtaucht, klicke erneut. Führe den hellen Punkt mit der Maus in den Ring. Halte die linke Maustaste zum Einholen oder die rechte zum Bremsen. Lass beide Tasten los, um Schnur zu geben. Mit <kbd>X</kbd> probierst du den Spezialwurf deiner Insel aus. Mit <kbd>N</kbd> kannst du einem passenden Fisch einen Namen geben und ihn freilassen. Im Hafenbuch findest du unter <strong>Insel → Angelstil</strong> den Naturmodus und die Option <strong>Entspannt angeln</strong>.</p>
 <p>Mit <kbd>W</kbd> gehst du an Land. Suche die goldenen Punkte auf der Karte und sammle dort mit <kbd>E</kbd> Lenes drei Briefe ein. Am Turm im Dorf kannst du dann das Licht entzünden. <kbd>J</kbd> zeigt deine Aufträge und <kbd>K</kbd> die Inselziele. Für die Reise zum Blütenhafen genügen nach dem Anzünden zwei der drei Wege <strong>Angeln</strong>, <strong>Helfen</strong> und <strong>Hüter</strong>.</p>
 <p>Öffnet auf beiden PCs <strong>Mit Freunden</strong> oder drückt am Steg <kbd>F</kbd>. Einer wählt <strong>Lobby öffnen</strong>. Der andere wählt den Stegnamen, der automatisch erscheint. Vergleicht kurz den Gastnamen und wählt <strong>Gast hereinlassen</strong>. Das klappt über unterschiedliche Anschlüsse, ganz ohne IP-Eingabe.</p>
 <p>Deine Solo-Partien und deine Ausflüge als Gastgeber teilen sich einen Spielstand. Als Gast spielst du mit einem eigenen Spielstand auf deinem PC. Alle Schritte findest du auch offline in der Datei <strong>Hafenhandbuch.html</strong> neben dem Spiel.</p>
 </details>
-<details><summary>Catching your first fish</summary><p>On the title screen, press <kbd>F1</kbd> (or <kbd>Y</kbd> on a controller) for a quick lesson. At the pier, press <kbd>Space</kbd> to cast. When the float dips, press again to hook the fish. Hold and release to keep the marker in the green zone. Let go after landing the fish, then choose what to do with it. Open your <strong>Catch Book</strong> with <kbd>B</kbd>. After your first catch you can follow turns with <kbd>A</kbd> or <kbd>D</kbd>. <a href="fangwind.html#guide">See all 15 encounters</a>.</p></details>
+<details><summary>Catching your first fish</summary><p>On the title screen, press <kbd>F1</kbd> (or <kbd>Y</kbd> on a controller) for a quick lesson. At the pier, press <kbd>Space</kbd> to cast. When the float dips, press again to hook the fish. Use your mouse or left stick to guide the pearl into the ring. Hold the left mouse button or RT to reel, the right button or LT to brake. Release both to give line. Let go after landing the fish, then choose what to do with it. Open your <strong>Catch Book</strong> with <kbd>B</kbd>. Try an island cast with <kbd>X</kbd>. <a href="reborn/#studio">See the three rod lessons</a>.</p></details>
 <details><summary>Buying rods and bait</summary><p>Visit the island shop to spend your coins. Try corn for river perch or shrimp for rainbow trout. Choose the bait in the species guide to find its shop. You can switch between gear and shop at the counter.</p></details>
 <details><summary>Maps, shops and the next island</summary>
 <p>Choose <strong>Island map</strong> in the harbor book. Pick a shop to trace a walking route or follow a neighbor as they move. Use <strong>Species Guide</strong> to look up a fish and its bait. Each island has 100 species. The <strong>Catch Book</strong> groups them into 24 families.</p>
@@ -194,8 +194,8 @@
 <p>Ready to share a boat? You’ll need a rowboat or larger. Open the <strong>Boatyard</strong> on the same island. The boat owner presses <kbd>F</kbd> to invite, then the passenger presses <kbd>F</kbd> to accept. The owner steers. Press <kbd>V</kbd> at the helm to stop and fish together.</p>
 <p>To visit a friend’s aquarium, meet at the cottage in Clover Bay. One of you chooses <strong>Go home</strong> and the other chooses <strong>Visit a friend</strong>.</p></details>
 <details><summary>Sound, controls and graphics</summary><p>Between casts, press <kbd>Esc</kbd> and choose <strong>Island → Fishing style</strong>. <strong>Nature mode</strong> clears the meters. <strong>Relax and fish</strong> gives you longer to react.</p><p>Open <strong>Settings</strong> to change the language, remap keys and adjust the music or footstep volume. Use <strong>Test display</strong> to try a display mode for 15 seconds. Press <kbd>F7</kbd> to cycle graphics presets. In <strong>Fine-tune picture</strong>, compare water reflections, anti-aliasing, brightness and color in the scene. Hardware ray-traced sun shadows are available on supported PCs.</p></details>
-<details><summary>Updates and save files</summary><p>The launcher checks for signed updates at startup. Close the game and start <strong>CozyTides.exe</strong> again while online to get 0.21.0. Offline, it starts the version you have. Each slot shares your progress across solo play and hosting. When you join as a guest, you have a separate save on your own PC.</p>
-<p>Moving to another PC? Keep both games closed while you copy your progress. <a href="abendlicht.html#update">Read the update guide</a>.</p>
+<details><summary>Updates and save files</summary><p>The launcher checks for signed updates at startup. Close the game and start <strong>CozyTides.exe</strong> again while online to get 0.22.0. Offline, it starts the version you have. Back up the entire <strong>%LOCALAPPDATA%\CozyTides\Hafen</strong> folder and keep your previous installation while you check your saves. Each slot shares your progress across solo play and hosting. When you join as a guest, you have a separate save on your own PC.</p>
+<p>Moving to another PC? Keep both games closed while you copy your progress. <a href="reborn/#update">Read the update guide</a>.</p>
 <p>Find your saves in <code>CozyTides/Saved/SaveGames</code>. When moving an installation, back up the entire <code>Saved</code> folder to keep your photos too.</p>
 <p>The pocket logbook on this page remembers which fish you’ve caught here in your browser. Those catches stay separate from the game.</p></details>
 </div></section>
@@ -209,7 +209,7 @@
 </main>
 <footer><div class="frame"><a class="brand" href="#top"><img width="40" height="44" alt="" src="images/float.svg"> Cozy Tides</a>
 <span>Captured in Unreal Engine 5</span>
-<a href="press.html">Press kit</a><a href="sounds/credits.txt">Sounds</a><a href="abendlicht.html">Update 0.21.0</a><a href="fangwind.html">Previous letter</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
+<a href="press.html">Press kit</a><a href="sounds/credits.txt">Sounds</a><a href="reborn/">Fishing Reborn</a><a href="abendlicht.html">Evening Light</a><a href="fangwind.html">Previous letter</a><a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest">Release notes ↗</a><a href="https://github.com/OsuGerman/CozyTides-Releases">GitHub ↗</a></div></footer>
 <dialog id="pocketbook" aria-labelledby="booktitle">
 <div class="toolbar"><span id="booktitle">Pocket logbook</span><button disabled aria-label="Close logbook"><svg><use href="#cross"/></svg></button></div>
 <div class="spread"></div>
@@ -218,10 +218,10 @@
 <button disabled class="forward" aria-label="Next islands"><svg><use href="#right"/></svg></button></div>
 </dialog>
 <dialog id="film" aria-label="Cozy Tides trailer">
-<div class="toolbar"><span>The long way home &nbsp; · &nbsp; Gameplay trailer</span><button disabled aria-label="Close film"><svg><use href="#cross"/></svg></button></div>
-<p hidden id="film-description">An angler casts, explores the islands, meets wildlife, shares a boat and comes home to the aquarium. Piano and natural sounds, no speech.</p>
-<video aria-label="The long way home" aria-describedby="film-description" controls playsinline preload="none"></video>
-<p id="movie-error" hidden role="status">The trailer couldn’t load. <a href="the-long-way-home.mp4">Open the video directly</a></p>
+<div class="toolbar"><span>Fishing Reborn &nbsp; · &nbsp; Gameplay trailer</span><button disabled aria-label="Close film"><svg><use href="#cross"/></svg></button></div>
+<p hidden id="film-description">A float drifts in Clover Bay. An angler collects bottles, casts a fly, follows a shark through a turn and lands a trout in Moonwood. Nature sounds, no speech.</p>
+<video aria-label="Fishing Reborn" aria-describedby="film-description" controls playsinline preload="none"></video>
+<p id="movie-error" hidden role="status">The trailer couldn’t load. <a href="reborn/fishing-reborn.mp4">Open the video directly</a></p>
 </dialog>
 <dialog id="album" aria-label="In-game photos">
 <div class="toolbar"><span id="caption" aria-live="polite"></span><button disabled aria-label="Close photo"><svg><use href="#cross"/></svg></button></div>

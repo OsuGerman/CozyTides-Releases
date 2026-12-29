@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip"><img src="docs/images/link-download.svg" width="32%" alt="Download Cozy Tides for Windows"></a>
-  <a href="https://osugerman.github.io/CozyTides-Releases/the-long-way-home.mp4"><img src="docs/images/link-film.svg" width="32%" alt="Watch the gameplay trailer"></a>
+  <a href="https://osugerman.github.io/CozyTides-Releases/reborn/fishing-reborn.mp4"><img src="docs/images/link-film.svg" width="32%" alt="Watch the gameplay trailer"></a>
   <a href="https://osugerman.github.io/CozyTides-Releases/"><img src="docs/images/link-charted.svg" width="32%" alt="Explore the islands and try fishing in your browser"></a>
 </p>
 <p align="center">
@@ -21,21 +21,17 @@ Minze’s ears twitch just before the float goes under. One quick tug and you’
 
 [**Try a cast in your browser**](https://osugerman.github.io/CozyTides-Releases/#fishing) &nbsp; · &nbsp; [Auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) &nbsp; · &nbsp; [Play together](https://osugerman.github.io/CozyTides-Releases/#two)
 
-## [Evening Light](https://osugerman.github.io/CozyTides-Releases/abendlicht.html) &nbsp; · &nbsp; 0.21.0
+## [Fishing Reborn](https://osugerman.github.io/CozyTides-Releases/reborn/) · 0.22.0
 
-Back in Clover Bay, the shop windows glow under the eaves again. We’ve brought back the colours and shadows of 0.10.0, right down to the fold under the red ribbon on your hat.
+A second shadow approaches your float. Leave the bait where it is, or tease it toward the newcomer. When the line pulls tight, lead the rod with your mouse or left stick. Reel, brake and let the fish run.
 
-<p align="center">
-<a href="https://osugerman.github.io/CozyTides-Releases/abendlicht.html#compare"><img src="docs/abendlicht/morning.webp" width="32%" alt="Sunrise in Clover Bay"></a>
-<a href="https://osugerman.github.io/CozyTides-Releases/abendlicht.html#fishing"><img src="docs/abendlicht/honey.webp" width="32%" alt="A red boat in Honeymead"></a>
-<a href="https://osugerman.github.io/CozyTides-Releases/abendlicht.html#update"><img src="docs/abendlicht/lanterns.webp" width="32%" alt="The lanterns of Blossom Harbor"></a>
-</p>
+[![A shark turns on Coral Reef](docs/reborn/still-3.webp)](https://osugerman.github.io/CozyTides-Releases/reborn/)
 
-- **At the reel** &nbsp; A shark tips its fin. A ray stirs up sand. Listen to the line and let a swordfish finish its jump. Missing a cue still leaves time to land the fish.
-- **Around the islands** &nbsp; Follow Grandpa’s questions and see the print a fish will leave before making a museum donation. At the shop, equip bait straight from your bag.
-- **With a friend** &nbsp; Start 0.21.0 on both PCs, choose the same pier in the friends menu and confirm the guest name. No IP address is needed.
+- **At the pier** · Press X to play six island casts. Follow petals, scoop up bottles or guide the tip toward a wisp.
+- **With a fly** · Lift the rod and sweep it down for a soft landing.
+- **With a friend** · Launch 0.22.0 on both PCs, open a pier and confirm the guest name.
 
-[**Compare the new light**](https://osugerman.github.io/CozyTides-Releases/abendlicht.html#compare) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.21.0) · [Update guide](https://osugerman.github.io/CozyTides-Releases/abendlicht.html#update) · [15 fishing encounters](https://osugerman.github.io/CozyTides-Releases/fangwind.html#guide)
+[Try the rod in your browser](https://osugerman.github.io/CozyTides-Releases/reborn/#practice) · [Watch the trailer](https://osugerman.github.io/CozyTides-Releases/reborn/fishing-reborn.mp4) · [Release notes](https://github.com/OsuGerman/CozyTides-Releases/releases/tag/v0.22.0)
 
 ## One more cast before dark?
 
@@ -57,7 +53,7 @@ Earlier letters from the harbor &nbsp; · &nbsp; [An Evening on the Water](https
 **Already playing?** Close the game and open **CozyTides.exe** again while online. The launcher checks the signed update and keeps your saves. Both players need the same version.
 
 1. [Download the Windows ZIP](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip). Extract the entire folder somewhere writable, then open **CozyTides.exe**. The launcher checks for signed updates. You can play offline.
-2. Press **F2** for English, then choose **Start fishing** or **Continue**. Press **Space** to cast. Press it again when the float dips. Hold and release to keep the marker in the green zone.
+2. Press **F2** for English, then choose **Start fishing** or **Continue**. Left-click to cast. When the float dips, click again to set the hook. Guide the pearl into the ring. Hold left to reel, right to brake, or release both buttons to give line.
 3. Press **W** to step ashore. Try **E** near a neighbor, **B** for the catch book or **Z** by Minze to give her a treat.
 
 For online co-op, choose **Play with friends** on both PCs with the same version. The host selects **Open lobby**. The guest picks the pier that appears automatically. Check the temporary guest name together, then select **Let guest in**. Open piers are public. Accept only the person you expect. No IP entry or port forwarding needed. [Connection and boat guide](https://osugerman.github.io/CozyTides-Releases/#two)
@@ -71,15 +67,15 @@ Am Heimsteg wartet schon Minze. Pack die Holzrute ein, wirf die Leine aus und bl
 
 [**Für Windows herunterladen**](https://github.com/OsuGerman/CozyTides-Releases/releases/latest/download/CozyTides-Windows.zip) · [Kurzstart auf Deutsch](https://osugerman.github.io/CozyTides-Releases/#de) · [Was ist neu?](https://github.com/OsuGerman/CozyTides-Releases/releases/latest)
 
-## Abendlicht · 0.21.0
+## Fishing Reborn · 0.22.0
 
-Die Farben von 0.10.0 sind zurück. Achte beim Angeln auf die Flosse und den Klang der Rolle. Wenn der Schwertfisch springt, gib ihm etwas Schnur. Am Ladentisch kannst du Köder aus dem Rucksack direkt an die Angel hängen. Im Museum siehst du vor der Spende, welchen Abdruck ein Fisch hinterlässt.
+Führe die Rute mit der Maus oder dem linken Stick. Mit **X** kannst du auf jeder Insel einen besonderen Wurf ausprobieren. Selbst wenn die Flaschen davontreiben oder die Blüte entwischt, beißt ein Fisch.
 
 ## Ankommen
 
 Entpacke das ZIP vollständig in einen eigenen, beschreibbaren Ordner. Starte dort **CozyTides.exe**. Der Startbildschirm bietet drei Spielstände. **F1** oder **Y** am Controller öffnet dort die kurze Einführung. Mit **F2** wechselst du zwischen Deutsch und Englisch. Das **Hafenhandbuch.html** neben dem Spiel lässt sich auch offline öffnen.
 
-**Leertaste** wirft aus. Taucht der Schwimmer unter, drück noch einmal. Halte die Taste zum Einholen gedrückt und lass los, wenn die Schnur zu straff wird.
+Wirf mit **Linksklick** aus und klicke erneut, sobald die Pose abtaucht. Führe den hellen Punkt in den Ring. Mit der linken Maustaste kurbelst du, mit der rechten bremst du. Lass beide los, um Schnur zu geben.
 
 | Am Steg | Unterwegs |
 | --- | --- |
@@ -92,11 +88,11 @@ Entpacke das ZIP vollständig in einen eigenen, beschreibbaren Ordner. Starte do
 
 ## Updates
 
-Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.21.0.
+Schließe das Spiel und öffne **CozyTides.exe** mit Internetverbindung. Für eine gemeinsame Bootsfahrt braucht ihr beide 0.22.0.
 
 Der Starter prüft beim Öffnen, ob es eine neue Ausgabe gibt. Die Datei `Hafenstand.txt` im Release ist dafür gedacht. Du brauchst nur das Windows-ZIP. Bei einer Aktualisierung lädt der Starter das neue Paket und prüft dessen Signatur und Prüfsumme vor der Installation. Ohne Verbindung startet deine vorhandene Version.
 
-Deine Spielstände findest du in `CozyTides/Saved/SaveGames`. Als Gast hast du pro Profil einen eigenen Spielstand auf deinem PC. Solo und als Gastgeber nutzt du denselben Stand. Falls du von einer Ausgabe ohne Starter wechselst, kopiere bei geschlossenem Spiel den bisherigen Ordner `CozyTides/Saved` in die neue Installation. Behalte die alte Kopie, bis du deinen Spielstand geprüft hast.
+Deine Spielstände und Alben liegen unter **%LOCALAPPDATA%\\CozyTides\\Hafen**. Bewahre beim Umzug auch den bisherigen Ordner **CozyTides/Saved** auf. Als Gast hast du pro Profil einen eigenen Spielstand auf deinem PC. Solo und als Gastgeber nutzt du denselben Stand. Falls du von einer Ausgabe ohne Starter wechselst, kopiere bei geschlossenem Spiel den bisherigen Ordner `CozyTides/Saved` in die neue Installation. Behalte die alte Kopie, bis du deinen Spielstand geprüft hast.
 
 Die Hinweise zu den Geräuschen, Schriftarten und verwendeten Bibliotheken liegen dem Spiel bei.
 

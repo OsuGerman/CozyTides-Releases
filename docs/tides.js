@@ -389,17 +389,13 @@ function setUpGallery(){
             if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
             event.preventDefault();
             const tour=link.hasAttribute('data-tour');
-            const label=tour?'Heimathafen · Island tour':'The long way home · Gameplay trailer';
+            const label=tour?'Heimathafen · Island tour':'Fishing Reborn · Gameplay trailer';
             title.textContent=label;
             description.textContent=tour?'A view from the pier on each of the six islands. Natural sounds, no speech.':trailer;
             video.setAttribute('aria-label',label);
             const clip=new URL(link.href);
             direct.href=clip.href;
             clip.hash='';
-            // Keep the original link and error fallback in full HD.
-            if(!tour && (conserve || innerWidth<830)){
-                clip.pathname=clip.pathname.replace(/the-long-way-home\.mp4$/, 'the-long-way-home-720.mp4');
-            }
             message.hidden=true;
             video.hidden=false;
             film.showModal();
